@@ -28,12 +28,12 @@ status: done
 | 轮次 | 主题 | 原理 | 实践与迁移 | 案例 |
 | --- | --- | --- | --- | --- |
 | 1 | 找到第一批客户 | @sec-value、@sec-uncertainty | @sec-p-positioning、@sec-p-sales | @sec-c-documents |
-| 2 | 判断每个客户是否赚钱 | @sec-unit | @sec-p-pricing、@sec-p-retention、@sec-p-unit | @sec-c-subscription |
-| 3 | 判断现金能撑多久 | @sec-fixed、@sec-cash | @sec-p-cash、@sec-p-budget | @sec-c-subscription、@sec-c-northvolt |
+| 2 | 判断每个客户是否赚钱 | @sec-unit | @sec-p-pricing、@sec-p-retention、@sec-p-unit | @sec-c-subscription、@sec-c-saizeriya |
+| 3 | 判断现金能撑多久 | @sec-fixed、@sec-cash | @sec-p-cash、@sec-p-budget | @sec-c-subscription、@sec-c-northvolt、@sec-c-pittards |
 | 4 | 读懂自己和别人的报表 | @sec-basics、@sec-accounting | @sec-p-books、@sec-p-reports | @sec-c-anthropic、@sec-c-costco |
-| 5 | 让别人一起工作 | @sec-incentives | @sec-p-contracts、@sec-p-hiring、@sec-p-delegation | @sec-c-wirecard |
+| 5 | 让别人一起工作 | @sec-incentives | @sec-p-contracts、@sec-p-hiring、@sec-p-delegation | @sec-c-wirecard、@sec-c-dominos |
 | 6 | 进入另一个国家 | @sec-value、@sec-competition | @sec-t-method、@sec-t-markets，再读对应地区 | @sec-c-germany-sweden |
-| 7 | 扩大规模和分配资金 | @sec-capital | @sec-p-financing、@sec-t-midsize、@sec-t-large | @sec-c-northvolt、@sec-c-plausible |
+| 7 | 扩大规模和分配资金 | @sec-capital | @sec-p-financing、@sec-t-midsize、@sec-t-large | @sec-c-northvolt、@sec-c-plausible、@sec-c-topglove |
 
 还没有客户的读者从第 1 轮开始。获客成本和流失率要有客户才能计算。
 

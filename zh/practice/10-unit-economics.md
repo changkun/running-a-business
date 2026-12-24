@@ -52,9 +52,19 @@ synopsis: "用三个月的账单和客户名单算出自己公司的五个数字
 
 客户会流失时，每月要花钱补回离开的客户。平均每个客户每月承担的补回费用是月流失率 × 获客成本。先从单客毛利里减去它，再计算保本客户数。
 
+### 拖动滑块试算
+
+下图的起始数字来自[+@sec-c-subscription]。换成自己的五个数字，看哪一个改变最能缩短回本时间。
+
+```{figure}
+//| figure: unit-calculator
+//| label: fig-unit-calculator
+//| fig-cap: "平均每个客户的累计毛利，欧。曲线越来越平，因为客户在逐月离开。虚线是获客成本，圆点是计入流失后的回本时间。拖动滑块可以改变单价、变动成本、流失率、获客成本和固定成本。"
+```
+
 ## 判断标准
 
-常用的经验值有两个：生命周期价值至少是获客成本的 3 倍；面向小企业客户时，回本时间少于 12 个月。客户规模越大，可接受的回本时间越长，中型客户约 18 个月，大型客户约 24 个月（[FE International 的整理](https://www.feinternational.com/blog/ltv-to-cac-ratio-what-benchmark-do-buyers-expect)）。
+常用的经验值有两个：生命周期价值至少是获客成本的 3 倍，获客成本在 12 个月内收回。能查到的最早出处是投资人 David Skok 的博客（[原文](https://www.forentrepreneurs.com/startup-killer/)）。他没有公布数据，12 个月的理由是创业公司的资金贵。合同金额越大，回本时间通常越长（[Benchmarkit 2025 年调查](https://www.benchmarkit.ai/2025benchmarks)），所以卖给大企业的公司和卖给小企业的公司不能用同一个标准。
 
 经验值只是起点，还要和自己的现金比较：
 
