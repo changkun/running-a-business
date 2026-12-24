@@ -77,6 +77,12 @@ In the first 9 months of 2026 there are four items between the two:
 
 The change in fair value is 91% of the net loss. “Other, net” also has mainly to do with valuation. It comes from arrangements in which several partners promised to buy shares and notes in the future (pages 157 to 158).
 
+```{figure}
+//| figure: prospectus-page
+//| label: fig-prospectus-page
+//| fig-cap: "A sketch of the income statement page in the prospectus. The numbers are from page 154, and gray strokes stand for lines this chapter does not quote."
+```
+
 A convertible note is a loan whose lender does not have to ask for the money back, but can exchange it for shares at a price agreed in advance. Why does it bring a larger loss the more the company is worth? A small example shows it. A company has borrowed 100 euros and agreed that the loan can be exchanged for 100 shares at 1 euro each. Later each share is worth 5 euros, and the note in the lender’s hands is worth 500 euros. The company values this debt again at the market price. The debt goes from 100 to 500 euros, and the additional 400 euros are recorded as a loss. The company has not paid out a cent.
 
 In the prospectus it is the same, only with larger numbers. The notes are held by Amazon. The agreed prices are 2.0928 and 5.0478 dollars a share, and if all were converted, they would come to about 1.84 billion shares (page 173). The issue price was 83 dollars a share. The principal of the notes is only 6.203 billion dollars; on September 30 they were on the books at a fair value of 130.502 billion, 21 times the principal (pages 173 and F-6). The prospectus says directly that the change in fair value comes mainly from the rise in the company’s valuation (page 154).
