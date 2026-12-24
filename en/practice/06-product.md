@@ -126,6 +126,12 @@ The first year loses 7,380 euros, and every year after leaves only 120 euros. Ev
 
 Then work out the costs that the table does not show. 150 hours are half of three months’ development time. Automatic checking would be delayed by at least six weeks, and checking by hand for the six regular customers would cost about another 950 euros. At 17 hours per customer won, as in @sec-c-documents, the same 150 hours could bring about 9 new customers.
 
+```{figure}
+//| figure: card-wall
+//| label: fig-card-wall
+//| fig-cap: "The wall for the next three months and the stop list. The height of a card is its development hours. Switch to accepting the large customer’s request to see what changes on the wall. Fictional numbers."
+```
+
 Finally, see whether others need it too. None of the ten trial customers has ever mentioned approval or a server of their own. Once it is built, the company has to maintain two versions, and every later change has to be made twice.
 
 So the answer to the conditions as they stand is no. Give it the same day, and say what you can do:
