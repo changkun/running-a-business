@@ -90,6 +90,12 @@ Then add the other spending. All numbers other than the salary and the charges r
 
 The full cost of the first year is 1.45 times the salary. The cash paid is 6,566 euros more than the budget of 60,000 euros, about 5,550 euros a month on average. The cash forecast has to use this number instead.
 
+```{figure}
+//| figure: new-desk
+//| label: fig-new-desk
+//| fig-cap: "What the position of marketing manager costs, with a tag on each item. Fictional numbers."
+```
+
 **What an hour of usable time costs**. Of 261 working days a year, take off 28 days of vacation, 9 public holidays and 10 sick days, which leaves 214 days or 1,712 hours. Take off another 20% for meetings and waiting, and about 1,370 hours are left. 63,566 ÷ 1,370 = about 46 euros an hour, roughly twice the hourly pay on paper. In the first year, with the first three months counted at half efficiency and with the one-time spending and the owner’s time included, it is about 59 euros an hour.
 
 As of December 2026, the minimum annual vacation under German law is 24 working days. This is written for a week of six working days ([Section 3 of the Federal Vacation Act (BUrlG)](https://www.gesetze-im-internet.de/burlg/__3.html)) and comes to 20 days for a five-day week. When an employee who has been there for at least four weeks falls ill, the employer goes on paying the salary for up to six weeks for the same illness ([Section 3 of the Continued Remuneration Act (EntgFG)](https://www.gesetze-im-internet.de/entgfg/__3.html)).
