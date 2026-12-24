@@ -4,6 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { bundles, GERMANY, hoursPerCustomer, monthLeft, monthsBetween, NORTHVOLT, per100, PLAUSIBLE, SEA, STATEMENT, SWEDEN } from "../src/sim/scene-4.ts";
 import shelf from "../src/figures/shelf-five-countries.ts";
+import planner from "../src/figures/owner-planner.ts";
 import cart from "../src/figures/costco-cart.ts";
 import boxes from "../src/figures/northvolt-boxes.ts";
 
@@ -41,7 +42,7 @@ test("Case 8: nine months, 37 months, and 26 from the article", () => {
   assert.deepEqual([monthsBetween("2019-5", "2020-2"), monthsBetween("2019-5", "2022-6"), monthsBetween("2020-4", "2022-6")], [9, 37, 26]);
   assert.equal(Object.keys(PLAUSIBLE).length, 8);
 });
-const figures = [shelf, cart, boxes];
+const figures = [shelf, planner, cart, boxes];
 for (const f of figures) for (const lang of ["zh", "en"] as const) for (const w of [332, 690]) test(`${f.name} in ${lang} at ${w}`, () => {
   const p = Object.fromEntries(Object.entries(f.params as Record<string, { default: unknown }>).map(([k, v]) => [k, v.default]));
   const out = f.render({ p: p as never, t: 0, w, uid: "t", lang }, lang);

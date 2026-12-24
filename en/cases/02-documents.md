@@ -142,6 +142,12 @@ The work of making appointments is counted under contacts, so each interview cou
 
 Each customer won took 17 hours. If the owner’s time is counted at 50 euros an hour, the cost of a new customer, also called the customer acquisition cost, is 850 euros. That is more than the 560 euros of the invented company in [+@sec-c-subscription].
 
+```{figure}
+//| figure: owner-planner
+//| label: fig-owner-planner
+//| fig-cap: "The 68 hours of the round, divided equally among the 4 customers who paid, 17 hours each. Days of 8 hours and the order of the entries are chosen for the drawing. Fictional numbers."
+```
+
 There are no data on churn for this software yet, so it is not known how many customers will leave each month. Borrow the numbers of that company: what a customer pays each month, minus the spending on serving that customer, leaves 70 euros, which is called the gross margin; 5% of customers leave each month, so a customer stays 20 months on average. The gross margin from one customer then adds up to 1,400 euros, only 1.6 times the cost of a new customer. Getting back the 850 euros takes about 12 months without churn and about 18 months with it. This multiple is below the usual rule of thumb of 3.
 
 In an early stage this number is acceptable, because the interviews also bring an understanding of customers. But it has to be recorded, and you have to watch whether the cost comes down.
