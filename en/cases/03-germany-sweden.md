@@ -212,6 +212,12 @@ The first point changed the development plan. The plan had been to spend 120 hou
 
 The owner wrote a new budget for Germany: until June 30, 2027, at most 6,000 euros and 110 hours; first sell paid trials at 300 euros each with the present version, with the checking still completed by hand; develop the feature that reads electronic invoices only after 3 have been sold; stop if more than 40 hours are spent per customer.
 
+```{figure}
+//| figure: two-folders
+//| label: fig-two-folders
+//| fig-cap: "What was tried in the two countries, and the standard written beforehand. The rules on sales emails are real; the results of contacts, interviews and trials are fictional."
+```
+
 ### Is there still enough cash?
 
 By the end of March 2027, the number of customers at home had grown to 24, and the operating loss over the three months was about 13,600 euros. Minus the 3,300 euros for Sweden and 400 euros for the interviews in Germany, plus the 600 euros of trial fees, about 43,300 euros of cash are left.
