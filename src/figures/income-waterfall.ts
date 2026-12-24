@@ -13,7 +13,7 @@ type P = { customers: number; price: number; research: number; sales: number };
 const ADMIN = 8000, INTEREST = 200;
 const labels = {
   zh: { revenue: "收入", cost: "营业成本", gross: "毛利", research: "研发", sales: "销售与市场", admin: "管理费用", operating: "经营利润", interest: "利息收入", net: "净利润", s: "毛利 {g} 欧，经营{w} {o} 欧，净{w2} {n} 欧。", profit: "利润", loss: "亏损" },
-  en: { revenue: "Revenue", cost: "Cost of sales", gross: "Gross profit", research: "Research", sales: "Sales and marketing", admin: "Administration", operating: "Operating result", interest: "Interest income", net: "Net result", s: "Gross profit {g} €, operating {w} {o} €, net {w2} {n} €.", profit: "profit", loss: "loss" },
+  en: { revenue: "Revenue", cost: "Cost of sales", gross: "Gross margin", research: "Research", sales: "Sales and marketing", admin: "Administration", operating: "Operating profit", interest: "Interest income", net: "Net profit", s: "Gross margin {g} euros, operating {w} {o} euros, net {w2} {n} euros.", profit: "profit", loss: "loss" },
 };
 const sums = (p: P) => { const revenue = p.customers * p.price, cost = p.customers * COMPANY.variable, gross = revenue - cost, operating = gross - p.research * 1000 - p.sales - ADMIN; return { revenue, cost, gross, operating, net: operating + INTEREST }; };
 const sentence = (p: P, lang: Lang) => { const L = labels[lang], q = sums(p), word = (v: number) => (v < 0 ? L.loss : L.profit); return fill(L.s, { g: euro(q.gross), w: word(q.operating), o: euro(Math.abs(q.operating)), w2: word(q.net), n: euro(Math.abs(q.net)) }); };
@@ -38,7 +38,7 @@ function render(st: State<P>, lang: Lang): string {
 }
 export default defineFigure({
   name: "income-waterfall",
-  title: { en: "From revenue to the net result", zh: "从收入到净利润" },
+  title: { en: "From revenue to net profit", zh: "从收入到净利润" },
   labels,
   params: {
     customers: { kind: "range", label: { en: "Customers", zh: "客户数" }, min: 0, max: 600, default: 100, step: 10 },
