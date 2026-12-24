@@ -44,6 +44,16 @@ export const PLANS: Plan[] = [
   { id: "hire", acquire: hired, price: raised, extraChurn: onRaise, extraFixed: (t) => (t >= 4 ? 5_000 : 0) },
 ];
 
+// The fifth way: raise the price and spend less on everything that is fixed, from month 4.
+// `once` is the extra loss of customers in the month of the raise, `lasting` in every month after it.
+export const cutPlan = (less = 5_000, once = 0.05, lasting = 0): Plan => ({
+  id: "cut", acquire: () => 20, price: raised, extraFixed: (t) => (t >= 4 ? -less : 0),
+  extraChurn: (t) => (t === 4 ? once : 0) + (t >= 4 ? lasting : 0),
+});
+// The churn, and the cost of a new customer, at which the steady profit of a plan is zero.
+export const limits = (won: number, m: number, fixed: number, k = acquisitionCost(), churn = COMPANY.churn) =>
+  ({ churn: (won * m) / (fixed + won * k), cost: ((won / churn) * m - fixed) / won });
+
 export interface Month { month: number; customers: number; revenue: number; profit: number; cash: number }
 
 // Month by month: customers leave first, new ones join and pay in the same month, and all
