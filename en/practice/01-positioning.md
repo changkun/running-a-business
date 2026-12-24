@@ -75,6 +75,12 @@ Write these things down on the day of each interview:
 | Who decides, who pays | The owner, in both cases |
 | What the person did | Agreed to look at a proposal next Tuesday |
 
+```{figure}
+//| figure: interview-page
+//| label: fig-interview-page
+//| fig-cap: "A page of notes from the day of the interview. The column on the right says what kind of answer each one is. Fictional numbers."
+```
+
 ### How long the list has to be
 
 The 30 names are there to check whether the kind of customer is specific. They may not be enough for 10 interviews. If 1 person in 5 agrees, 10 interviews take about 50 names. With an introduction, the share who agree is usually higher.
