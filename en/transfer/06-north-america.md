@@ -58,6 +58,12 @@ For a small company, the number of transactions matters most. Suppose the softwa
 
 The customers and the amount are exactly the same, and annual payment means 187 fewer transactions. To reach the amount of 100,000 dollars takes 84 such customers. So offering annual payment first has two advantages in the United States: the cash comes early, and registration is put off. What counts as one transaction may be stated differently from state to state.
 
+```{figure}
+//| figure: state-tiles
+//| label: fig-state-tiles
+//| fig-cap: "The sales tax thresholds of the states, with the same number of customers assumed in each. Illinois has dropped the condition on transactions, and DC is the District of Columbia. Thresholds as of December 2026, from the source of the table above. The numbers of customers are fictional."
+```
+
 ### Is software taxed?
 
 For software used over the internet, commonly called SaaS, the states do opposite things:
