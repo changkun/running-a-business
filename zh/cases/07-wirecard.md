@@ -20,7 +20,7 @@ Wirecard 是一家德国支付公司。2020 年 6 月，它承认账上的 19 �
 | 2017 | 1,489 | 256 | 4,533 |
 | 2018 | 2,016 | 347 | 5,855 |
 
-数字取自欧洲证券监管机构 ESMA [2020 年 11 月的审查报告](https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf)第 37 页。后来的调查说明它们不可信，放在这里，是因为当时的人看到的就是这些。
+数字取自欧洲证券监管机构 ESMA [2020 年 11 月的审查报告](https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf)第 37 页，2017 年是公司后来调整过的数字。后来的调查说明它们不可信，放在这里，是因为当时的人看到的就是这些。
 
 ### 手续费存放在哪里
 

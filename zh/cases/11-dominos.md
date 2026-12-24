@@ -99,7 +99,7 @@ DPE 自己经营一部分店，叫直营店；另一部分由加盟商经营。�
 | 2025 | 1,293 | 3,529 | 29.0 | 95.0 |
 | 2026 | 1,271 | 3,450 | 34.7 | 105.7 |
 
-EBITDA 是扣除利息、税和折旧以前的利润。最后一列是集团各国加盟店的平均数，截至每年第三季度的十二个月，用同一汇率换算。来源：[2026 年度业绩演示](https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03126282-2A1692184&v=undefined)，[2024 年年报](https://static1.squarespace.com/static/66497be5af5f6c38c7dda665/t/670b084b11082255cf976c4e/1728776287143/240821-DMP%2BFY24%2BAnnual%2BReport.pdf)和 2022 年年报。
+经营利润不含公司列为一次性的重大项目。EBITDA 是扣除利息、税和折旧以前的利润。最后一列是集团各国加盟店的平均数，截至每年第三季度的十二个月，用同一汇率换算。来源：[2026 年度业绩演示](https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03126282-2A1692184&v=undefined)，[2024 年年报](https://static1.squarespace.com/static/66497be5af5f6c38c7dda665/t/670b084b11082255cf976c4e/1728776287143/240821-DMP%2BFY24%2BAnnual%2BReport.pdf)和 2022 年年报。
 
 读这张表要小心三点。2021 年度的亚洲只有日本，以后加入了收购来的台湾、马来西亚、新加坡和柬埔寨业务，所以增加的店不全是新开。2022 年度的加盟店利润含疫情补助，偏高。最后一列只包括交了报表的店，2026 年度是 75.4%。
 

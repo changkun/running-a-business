@@ -235,7 +235,7 @@ owner 不需要自己记，但要能读懂一行。例如“借：现金 1,200�
 | 英国 | 有限公司从所属财年结束起 6 年（[GOV.UK](https://www.gov.uk/running-a-limited-company/company-and-accounting-records)） |
 | 美国 | 联邦税一般 3 年，少报收入较多时 6 年，工资税记录至少 4 年（[IRS](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)） |
 
-合同和设备单据要保存到最后一次用它之后。具体期限请当地税务顾问确认。
+合同和设备单据会用很多年，最稳妥的办法是从最后一次用到它的那一年起算保存期。具体期限请当地税务顾问确认。
 
 ## 常见错误
 
