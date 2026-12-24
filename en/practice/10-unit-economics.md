@@ -74,7 +74,7 @@ In March the company also paid the cloud bill for February, 2,600 euros. It belo
 
 ### The five numbers
 
-In the first quarter the company spent 5,600 euros a month on winning customers, 16,800 euros in all, and won 30 new customers. At the start of March it had 100 customers. During the month 5 of them left and 5 new ones came, so at the end of March there were 100 again. Before March the company did not keep a list of the customers who left, so there is only one month of data for churn.
+In the first quarter the company spent 5,600 euros a month on winning customers, 16,800 euros in all, and won 30 new customers. At the start of March it had 100 customers. During the month 5 of them left and 5 new ones came, so at the end of March there were 100 again. Customers do not come evenly: the other 25 came in the first two months. Looking only at March, a new customer costs 1,120 euros; looking only at the first two months, less than 450. That is why the cost of a new customer is calculated over the entire quarter. Before March the company did not keep a list of the customers who left, so there is only one month of data for churn.
 
 | Number | Calculation | Result |
 | --- | --- | --- |
