@@ -64,6 +64,12 @@ The contact rules are as of December 2026. The legal texts and the exceptions ar
 
 Of the four rows, the first changes the practice directly. The company goes to events because Germany does not allow it to write first. That reason does not exist in Sweden, so to copy the events would be to accept Germany’s restriction in Sweden as well.
 
+```{figure}
+//| figure: one-mail-two-rules
+//| label: fig-one-mail-two-rules
+//| fig-cap: "The same sales email reaches two companies. The rules are as of December 2026, and the email is invented."
+```
+
 ### Step 3: go back to the principle and derive again
 
 The principle here is [+@sec-unit]: the money spent on winning a customer has to come back from the gross margin the customer brings.
