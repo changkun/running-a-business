@@ -137,6 +137,12 @@ The parliamentary committee’s conclusion is that the partners’ business did 
 
 EY was an independent auditor, but relied only on documents supplied by the trustee. BaFin’s ban on short selling was based mainly on information passed on by the public prosecutor. It came from Wirecard’s lawyers, and the prosecutor had not verified it first (pages 1685 and 1686). DPR depended on the company’s voluntary cooperation. The supervisory board relied on the audit opinion.
 
+```{figure}
+//| figure: wirecard-sources
+//| label: fig-wirecard-sources
+//| fig-cap: "What each check relied on, drawn from the report of the parliamentary committee. In its audits of 2014 to 2018 the auditor did not ask the banks to confirm the balances."
+```
+
 **Each layer took the one before it as its basis, and none of them looked directly at the money**. So the four layers together were no more reliable than one. Nor was it a special technique that uncovered the matter. The KPMG partner in charge of the investigation testified that they had carried out standard audit procedures, and one of these is to ask third parties for direct confirmation (page 1618).
 
 ### What those who check want
