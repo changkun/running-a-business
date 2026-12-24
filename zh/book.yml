@@ -69,6 +69,10 @@ parts:
       - cases/06-northvolt.md
       - cases/07-wirecard.md
       - cases/08-plausible.md
+      - cases/09-saizeriya.md
+      - cases/10-top-glove.md
+      - cases/11-dominos.md
+      - cases/12-pittards.md
 back:
   - appendix/metrics.md
   - appendix/terms.md
