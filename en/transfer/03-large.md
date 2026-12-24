@@ -94,6 +94,12 @@ There are also losses that are not in the plan. The target company has revenue o
 
 Turned around, this gives the highest price: 25 + 6.07 − 1.5 = 29.57 million euros, a premium of at most 18%. Whoever bids more gives all of the benefit to the seller. Write this number down before the negotiation, because in a bidding contest it is easy to go higher.
 
+```{figure}
+//| figure: buyout-table
+//| label: fig-buyout-table
+//| fig-cap: "How the benefits of joining the two companies are divided, if all planned savings are made and no customers leave. Fictional numbers."
+```
+
 ### What research says
 
 Researchers looked at 12,023 acquisitions by listed companies in the United States from 1980 to 2001. Measured by the change in the share price when the acquisition was announced, the shareholders of the buyers lost 218 billion dollars in all: the shareholders of large companies lost 226 billion, and those of smaller listed companies gained 8 billion ([Moeller et al., 2003](https://www.nber.org/papers/w9523)). A later paper explains that the losses of 1998 to 2001 came mainly from acquisitions announced by a small number of companies with extremely high valuations; without them, the wealth of the buyers’ shareholders increased ([the same authors, 2004](https://www.nber.org/papers/w10200)).
