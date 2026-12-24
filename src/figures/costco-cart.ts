@@ -1,5 +1,5 @@
 // Case 5: a cart with 100 dollars of goods, one carton a dollar, what is left of it after the
-// goods, the stores and the administration are paid, and what the membership card adds.
+// goods, selling and administration are paid, and what the membership card adds.
 import { defineFigure, type Lang } from "bookkit/figures/types.ts";
 import { el, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "bookkit/figures/lib/theme.ts";
@@ -11,8 +11,8 @@ import { para, rect } from "./lib/scene-4.ts";
 import { per100 } from "../sim/scene-4.ts";
 
 const labels = {
-  zh: { s: "一车 100 美元的商品，付完货款、开店和管理的费用，只剩 {l} 美元。会员卡另外带来 {f} 美元。", note: "一个纸箱是 1 美元的商品。绿色的一个半纸箱是商品剩下的，蓝色的来自会员卡。", receipt: "100 美元的去向", sub: "美元", goods: "商品成本", run: "开店和管理的费用", left: "商品剩下", card: "会员卡", fee: "年费，按 100 美元商品平摊", total: "合起来，经营利润 {p} 美元" },
-  en: { s: "Of 100 dollars of goods, {l} are left once the goods, the stores and administration are paid. The membership card adds {f}.", note: "One carton is one dollar of goods. The green carton and a half are left from the goods, and the blue ones come from the card.", receipt: "Where the 100 dollars go", sub: "US dollars", goods: "Cost of the goods", run: "Stores and administration", left: "Left from the goods", card: "Membership card", fee: "The annual fee, spread over each 100 dollars of goods", total: "Operating profit in all: {p} dollars" },
+  zh: { s: "一车 100 美元的商品，付完商品成本、销售和管理费用，只剩 {l} 美元。会员卡另外带来 {f} 美元。", note: "一个纸箱是 1 美元的商品。绿色的一个半纸箱是商品剩下的，蓝色的来自会员卡。", receipt: "100 美元的去向", sub: "美元", goods: "商品成本", run: "销售和管理费用", left: "商品剩下", card: "会员卡", fee: "年费，按 100 美元商品平摊", total: "合起来，经营利润 {p} 美元" },
+  en: { s: "Of 100 dollars of goods, {l} dollars are left after the cost of the goods, selling and administration. The card adds {f} dollars.", note: "One carton is one dollar of goods. The green carton and a half are left from the goods, and the blue ones come from the card.", receipt: "Where the 100 dollars go", sub: "US dollars", goods: "Cost of the goods", run: "Selling and administration", left: "Left from the goods", card: "Membership card", fee: "The annual fee, spread over each 100 dollars of goods", total: "Operating profit in all: {p} dollars" },
 };
 const d1 = (v: number) => v.toFixed(1);
 const texts = (lang: Lang) => { const q = per100(), L = labels[lang], v = { l: d1(q.left), f: d1(q.fee) }; return [fill(L.s, v), L.note]; };
@@ -30,7 +30,7 @@ function cartons(x: number, y: number, cw: number, ch: number, parts: { n: numbe
   return out.join("");
 }
 function render(W: number, lang: Lang): string {
-  const L = labels[lang], q = per100(), says = texts(lang), top = say(says, W), narrow = W < 480, y0 = top.bottom + 16;
+  const L = labels[lang], q = per100(), says = texts(lang), top = say(says, W), narrow = W < 620, y0 = top.bottom + 16;
   // The cart: a basket that narrows downwards, a handle, a frame and two wheels.
   const cw = narrow ? 24 : 27, ch = 15, bw = cw * 10, bx = narrow ? 40 : 48, floor = y0 + 10 * ch + 10, line = { fill: "none", stroke: C.ink2, "stroke-width": 2.4, "stroke-linecap": "round", "stroke-linejoin": "round" };
   const cart = [
