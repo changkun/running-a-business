@@ -209,6 +209,12 @@ The liquidation preference is worth working through once. The investors have put
 
 The existing shareholders hold two thirds of the shares, but at a price of 300,000 euros they receive only one sixth. So if you look only at your share, you overestimate your own part.
 
+```{figure}
+//| figure: sale-piles
+//| label: fig-sale-piles
+//| fig-cap: "What the investors and the existing shareholders receive when the company is sold. The investors put in 250,000 euros, with a liquidation preference equal to that amount. Fictional numbers."
+```
+
 ### Dilution adds up round by round
 
 Suppose the company first gives up one third. Later it raises another round, in which the new investors take 20% and ask for a new option pool of 10%. The existing shareholders are left with 66.7% × (1 − 20% − 10%) = 46.7%, already less than half. If the option pool is carried by the old shareholders, that is like lowering the valuation once more, so the two have to be negotiated together.
