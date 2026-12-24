@@ -77,6 +77,12 @@ Repeat repairs are known only after several weeks, the number of repairs on the 
 
 The number that can be seen has gone up by 40%, and the company has 700 euros less a month. The technician has broken no rule. Their time is limited, and the bonus made them hurry each repair in order to visit more customers.
 
+```{figure}
+//| figure: repair-visit
+//| label: fig-repair-visit
+//| fig-cap: "One technician’s month, seen from the office and from the customer’s home. The money left is before the fixed wage. How the bonus is cut for repeat repairs is explained in the first of the four ways below. Fictional numbers."
+```
+
 Holmström and Milgrom analyzed this situation in 1991: when a person has several tasks and one of them is hard to measure, rewarding another draws effort away from it, so a fixed wage is sometimes better. Their example is paying teachers a bonus by test scores ([paper](https://people.duke.edu/~qc2/BA532/1991%20JLEO%20Holmstrom%20Milgrom.pdf)).
 
 Actual studies show both sides:
