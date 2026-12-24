@@ -3,6 +3,7 @@ title: 企业经营
 subtitle: 原理、实践与案例
 author: 欧长坤
 url: https://changkun.de/running-a-business/
+repo: https://github.com/changkun/running-a-business
 front:
   - index.md
   - preface.md

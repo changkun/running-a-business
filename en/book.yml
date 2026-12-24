@@ -3,6 +3,7 @@ title: Running a Business
 subtitle: Principles, Practice and Cases
 author: Changkun Ou
 url: https://changkun.de/running-a-business/
+repo: https://github.com/changkun/running-a-business
 front:
   - index.md
   - preface.md
