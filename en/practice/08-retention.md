@@ -118,6 +118,12 @@ The company in the example lost 25 customers in four months, and has looked into
 
 Of the 12 new customers who left, 8 never got going. This agrees with the conclusion from the table of groups. 9 out of 25 customers is 36%, with a 95% confidence interval of about 18% to 57%, so do not write that “a third of our customers leave for this reason”. But it is the most frequent reason, and that is enough to decide what to do first.
 
+```{figure}
+//| figure: cancellation-notes
+//| label: fig-cancellation-notes
+//| fig-cap: "The 25 customers who left in four months, one slip each, sorted by reason. The two papers at the top are an example of finding a reason and are not among the 25. Fictional numbers."
+```
+
 There are 4 failed payments. These customers did not decide to leave; their card had expired or reached its limit. This is the cheapest kind to deal with and should be done at the same time: write on the day the payment fails, try again over the next few days, and call after two weeks.
 
 ## What an improvement is worth
