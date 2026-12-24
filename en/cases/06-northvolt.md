@@ -149,6 +149,12 @@ On the day of the filing, cash was in three places (pages 7, 8, 11 and 12 of the
 
 The two project companies together had about 20 times as much cash as was available. Anyone looking only at the group’s total cash would think that it lasted for several more months.
 
+```{figure}
+//| figure: northvolt-boxes
+//| label: fig-northvolt-boxes
+//| fig-cap: "Where the group’s cash was on the day of the filing. Boxes and factories are a sketch, and the amounts come from the company’s declaration."
+```
+
 On the same day the company’s borrowed money came to 5.84 billion dollars, about 64% of it convertible loans (page 21 of the declaration; the share is this book’s arithmetic). This number does not include what it owed suppliers. A large part of the “more than 8 billion dollars raised” that the news often mentioned was debt that had to be repaid or exchanged for shares.
 
 ### How the 86% was judged afterwards
