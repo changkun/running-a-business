@@ -175,7 +175,7 @@ synopsis: "按周列出未来 13 周的收款和付款，找出现金最低的�
 下面的规则截至 2026 年 12 月。走法律程序之前，请当地律师确认。
 
 - **欧盟**：企业之间没有约定期限时，30 天内付款；约定的期限一般不超过 60 天，除非双方明确同意，而且对收款方没有严重不公。债权人可以收利息和至少 40 欧的补偿（[指令 2011/7/EU](https://eur-lex.europa.eu/eli/dir/2011/7/oj)，第 3、4、6 条）
-- **德国**：约定了付款日期的，过了这一天就算逾期，不用先催（[《民法典》第 286 条](https://www.gesetze-im-internet.de/bgb/__286.html)）。企业之间的逾期利率是基准利率加 9 个百分点，另可收 40 欧（[第 288 条](https://www.gesetze-im-internet.de/bgb/__288.html)）。2026 年下半年合计是 10.52%，2027 年上半年是 11.02%（[德国央行](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710)）。对金额确定的欠款，可以申请法院直接发出支付令。对方可以提出异议（[《民事诉讼法》第 688 条](https://www.gesetze-im-internet.de/zpo/__688.html)、[第 694 条](https://www.gesetze-im-internet.de/zpo/__694.html)）。一般的债权在三年后失去诉讼保护，从产生债权并且债权人知道的那一年年末起算（[第 195 条](https://www.gesetze-im-internet.de/bgb/__195.html)、[第 199 条](https://www.gesetze-im-internet.de/bgb/__199.html)），所以每年 12 月要查一遍旧账
+- **德国**：约定了付款日期的，过了这一天就算逾期，不用先催（[《民法典》第 286 条](https://www.gesetze-im-internet.de/bgb/__286.html)）。企业之间的逾期利率是基准利率加 9 个百分点，另可收 40 欧（[第 288 条](https://www.gesetze-im-internet.de/bgb/__288.html)）。2026 年下半年合计是 10.52%，2027 年上半年是 11.02%（[德国央行](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710)）。对金额确定的欠款，可以申请法院直接发出支付令。对方可以提出异议（[《民事诉讼法》第 688 条](https://www.gesetze-im-internet.de/zpo/__688.html)、[第 694 条](https://www.gesetze-im-internet.de/zpo/__694.html)）。一般的债权在三年后失去诉讼保护，从产生债权并且债权人知道的那一年年末起算（[《民法典》第 195 条](https://www.gesetze-im-internet.de/bgb/__195.html)、[第 199 条](https://www.gesetze-im-internet.de/bgb/__199.html)），所以每年 12 月要查一遍旧账
 
 利息本身很少能让客户着急。10,000 欧晚付 45 天，按 10.52% 计算是 130 欧，加上 40 欧补偿也只有 170 欧。预付款、自动扣款和暂停服务的作用更大。
 

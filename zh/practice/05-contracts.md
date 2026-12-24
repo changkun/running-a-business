@@ -154,7 +154,7 @@ synopsis: "谈判前写下目标、底线和谈不成时的替代方案，每次
 
 判决还要能执行。对方的财产在另一个国家，就要先问当地承不承认你选的法院的判决。
 
-未付的钱不能无限期追讨。一般合同债权的时效，德国是三年，从那一年年末起算（[第 195 条](https://www.gesetze-im-internet.de/bgb/__195.html)、[第 199 条](https://www.gesetze-im-internet.de/bgb/__199.html)）；英格兰和威尔士是六年，从违约之日起算（[1980 年《时效法》第 5 条](https://www.legislation.gov.uk/ukpga/1980/58/section/5)）。
+未付的钱不能无限期追讨。一般合同债权的时效，德国是三年，从产生债权、债权人也知道的那一年年末起算（[《民法典》第 195 条](https://www.gesetze-im-internet.de/bgb/__195.html)、[第 199 条](https://www.gesetze-im-internet.de/bgb/__199.html)）；英格兰和威尔士是六年，从违约之日起算（[1980 年《时效法》第 5 条](https://www.legislation.gov.uk/ukpga/1980/58/section/5)）。
 
 ### 对方拿来自己的合同
 
