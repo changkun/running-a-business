@@ -115,6 +115,12 @@ A small company is one that stays within the limits on at least two of these thr
 
 In the same quarter customers pay 15,000 × 3 × 1.19 = 53,550 euros in all. About 40% of this has to be passed on to the tax authority and to social security. If you look only at the bank balance to decide how much you can spend, you will spend this part too.
 
+```{figure}
+//| figure: quarter-calendar
+//| label: fig-quarter-calendar
+//| fig-cap: "The payment days of this UG in the first quarter of 2027, on a wall calendar. Fictional numbers."
+```
+
 ### Keeping back profit, and duties close to insolvency
 
 - **Keeping back profit**: from the net profit of the year, first take off the loss carried forward from the year before; a quarter of the rest goes into a reserve required by law ([section 5a of the GmbHG](https://www.gesetze-im-internet.de/gmbhg/__5a.html)). To take other numbers: with a net profit of 34,000 euros and a loss of 6,000 euros the year before, (34,000 − 6,000) ÷ 4 = 7,000 euros have to be kept, and this part cannot be paid out as a dividend. Once the registered capital has been raised to 25,000 euros, this rule no longer applies
