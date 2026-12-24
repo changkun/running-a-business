@@ -74,6 +74,12 @@ The support tools cost 400 euros a month. If you miss October 2, you pay for ano
 - If you are not sure whether you will go on using it, send the notice of cancellation on time and go on talking. Many suppliers offer a discount only at this point
 - Give notice in the way the contract requires, and keep proof that the other side received it
 
+```{figure}
+//| figure: renewal-calendar
+//| label: fig-renewal-calendar
+//| fig-cap: "The latest day to decide about the support tools, on the calendar of 2027. Choose another notice period, and the dates move with it. Fictional numbers."
+```
+
 ## Usage caps
 
 A service that charges by usage is usually cheap, but when something goes wrong there is no upper limit. In the example the model costs 67 euros a day on average. Suppose that a mistake in one customer’s program makes it send the same requests over and over from Friday evening. Usage rises to 40 times the normal level, and nobody notices until Monday morning:
