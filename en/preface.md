@@ -31,11 +31,11 @@ The text is arranged by part, but it is best learned by topic. Choose one topic 
 | 2 | Judge whether each customer makes money | @sec-unit | @sec-p-pricing, @sec-p-retention, @sec-p-unit | @sec-c-subscription, @sec-c-saizeriya |
 | 3 | Judge how long the cash lasts | @sec-fixed, @sec-cash | @sec-p-cash, @sec-p-budget | @sec-c-subscription, @sec-c-northvolt, @sec-c-pittards |
 | 4 | Understand your own and other companies’ statements | @sec-basics, @sec-accounting | @sec-p-books, @sec-p-reports | @sec-c-anthropic, @sec-c-costco |
-| 5 | Get others to work with you | @sec-incentives | @sec-p-contracts, @sec-p-hiring, @sec-p-delegation | @sec-c-wirecard, @sec-c-dominos |
+| 5 | Get others to work with you | @sec-incentives | @sec-p-contracts, @sec-p-hiring, @sec-p-delegation, @sec-p-partners | @sec-c-plausible, @sec-c-wirecard, @sec-c-dominos |
 | 6 | Enter another country | @sec-value, @sec-competition | @sec-t-method, @sec-t-markets, then the region you need | @sec-c-germany-sweden |
 | 7 | Grow larger and divide up the money | @sec-capital | @sec-p-financing, @sec-t-midsize, @sec-t-large | @sec-c-northvolt, @sec-c-plausible, @sec-c-topglove |
 
-Readers who have no customers yet begin with round 1. The cost of a new customer and the rate at which customers leave can only be calculated once there are customers.
+Readers who have no customers yet begin with round 1. The cost of a new customer and the rate at which customers leave can only be calculated once there are customers. Readers who are about to found a company should first look at [+@sec-p-form], and those with a partner at [+@sec-p-partners] as well. Both are expensive to change once they are settled.
 
 ## How to use it {#sec-pr-use}
 

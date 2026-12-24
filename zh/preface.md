@@ -31,11 +31,11 @@ status: done
 | 2 | 判断每个客户是否赚钱 | @sec-unit | @sec-p-pricing、@sec-p-retention、@sec-p-unit | @sec-c-subscription、@sec-c-saizeriya |
 | 3 | 判断现金能撑多久 | @sec-fixed、@sec-cash | @sec-p-cash、@sec-p-budget | @sec-c-subscription、@sec-c-northvolt、@sec-c-pittards |
 | 4 | 读懂自己和别人的报表 | @sec-basics、@sec-accounting | @sec-p-books、@sec-p-reports | @sec-c-anthropic、@sec-c-costco |
-| 5 | 让别人一起工作 | @sec-incentives | @sec-p-contracts、@sec-p-hiring、@sec-p-delegation | @sec-c-wirecard、@sec-c-dominos |
+| 5 | 让别人一起工作 | @sec-incentives | @sec-p-contracts、@sec-p-hiring、@sec-p-delegation、@sec-p-partners | @sec-c-plausible、@sec-c-wirecard、@sec-c-dominos |
 | 6 | 进入另一个国家 | @sec-value、@sec-competition | @sec-t-method、@sec-t-markets，再读对应地区 | @sec-c-germany-sweden |
 | 7 | 扩大规模和分配资金 | @sec-capital | @sec-p-financing、@sec-t-midsize、@sec-t-large | @sec-c-northvolt、@sec-c-plausible、@sec-c-topglove |
 
-还没有客户的读者从第 1 轮开始。获客成本和流失率要有客户才能计算。
+还没有客户的读者从第 1 轮开始。获客成本和流失率要有客户才能计算。正准备开办公司的读者，先查[+@sec-p-form]；有合伙人的，再查[+@sec-p-partners]。这两件事定下以后再改，代价很高。
 
 ## 怎样用 {#sec-pr-use}
 

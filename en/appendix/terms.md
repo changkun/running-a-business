@@ -95,4 +95,8 @@ Terms that recur in the book, arranged by topic, each with one sentence of expla
 | Limit of liability | The contract states the most that one side has to pay if something goes wrong | @sec-p-contracts |
 | Standard terms | Terms one side has written in advance for many contracts; the law limits them more | @sec-p-contracts |
 | Contractor | A person or company that works independently and invoices by project or by time; the rules differ from those for employees | @sec-p-hiring |
+| Limited liability | The company’s debts are paid from the company’s property, and shareholders usually lose only what they put in | @sec-p-form |
+| Shareholders’ agreement | A contract among the shareholders on how decisions are made, how someone leaves and how shares are priced | @sec-p-partners |
+| Vesting | Shares become one’s own step by step over the time worked; whoever leaves early gives back the rest | @sec-p-partners |
+| Trademark | A name or sign that lets customers tell whose product it is, protected in the countries, and for the goods and services, for which it is registered | @sec-p-form |
 | Withholding tax | Part of a payment that the payer holds back for the tax authority | @sec-t-markets |

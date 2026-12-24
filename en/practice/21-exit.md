@@ -51,7 +51,7 @@ Closing is not the same as failing. An owner retires, nobody takes over, all deb
 - Every contract says whether it can be transferred to the buyer when the company is sold
 - Two people can quote, sign contracts and solve the hardest problems in your place
 - The largest customer’s share is falling, and the five largest customers all have written contracts
-- Trademarks, domain names, code and patents are registered in the company’s name, not in yours
+- Trademarks, domain names, code and patents are registered in the company’s name, not in yours, see [+@sec-p-form]
 - A two-page description that states only facts, without the company’s name
 
 **Handing over to family or employees**
