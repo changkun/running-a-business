@@ -53,7 +53,7 @@ check-bounce:
 check-lines:
 	node tools/lastline.ts
 check-text:
-	python3 tools/check_text.py _site
+	cd $(SNAPSHOT) && python3 tools/check_text.py $(CURDIR)/_site
 
 deploy: check
 	rsync -az --delete _site/ $(HOST):$(DEST)
