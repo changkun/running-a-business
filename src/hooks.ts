@@ -169,7 +169,7 @@ export function frameInContents(): Hooks {
   };
 }
 
-// Each kind of chapter counts from one: Principles 1 to 9, Practice 1 to 21, and so on, so a
+// Each kind of chapter counts from one: Principles 1 to 9, Practice 1 to 23, and so on, so a
 // chapter added to one leaves the numbers of the others alone. A chapter's kind is its
 // folder. The number of a chapter is its name with its number ("原理 3", "Principle 3");
 // the headings, figures and tables inside a chapter show the number alone ("3.2").
