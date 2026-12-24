@@ -29,5 +29,5 @@ test("North America: when a state's threshold is reached", () => {
   assert.deepEqual(yearIn(17, true), { sales: 20_400, count: 204 });
   assert.ok(reached("either", 17, true) && !reached("either", 17, false) && !reached("either", 16, true));
   assert.ok(reached("amount", 84, false) && !reached("amount", 83, false));
-  assert.ok(reached("high", 417, true) && !reached("high", 416, true) && !reached("both", 120, true));
+  assert.ok(reached("high", 417, true) && !reached("high", 416, true) && !reached("both", 120, true) && !reached("none", 120, true));
 });

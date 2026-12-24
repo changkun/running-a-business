@@ -31,9 +31,10 @@ export const deal = (premium: number) => ({ price: OWN * (1 + premium), seller: 
 export const HIGHEST = (TOGETHER - ADVICE) / OWN;
 
 // North America: a year of n customers in one state at 100 dollars a month.
-export type Rule = "amount" | "either" | "high" | "both" | "list";
+export type Rule = "amount" | "either" | "high" | "both" | "list" | "none";
 export const yearIn = (n: number, monthly: boolean) => ({ sales: n * 1200, count: n * (monthly ? 12 : 1) });
 export const reached = (rule: Rule, n: number, monthly: boolean): boolean => {
+  if (rule === "none") return false;
   const { sales, count } = yearIn(n, monthly);
   if (rule === "high") return sales >= 500_000;
   if (rule === "both") return sales > 500_000 && count > 100;
@@ -49,4 +50,5 @@ export const TILES: Record<string, [number, number]> = {
   OK: [4, 6], LA: [5, 6], MS: [6, 6], AL: [7, 6], GA: [8, 6], HI: [0, 7], TX: [4, 7], FL: [9, 7],
 };
 // The states whose rule the chapter gives; for the others it only says that most use 100,000 dollars.
-export const RULES: Record<string, Rule> = { GA: "either", NJ: "either", CA: "high", TX: "high", NY: "both", IL: "amount" };
+// Five states have no sales tax of the state.
+export const RULES: Record<string, Rule> = { GA: "either", NJ: "either", CA: "high", TX: "high", NY: "both", IL: "amount", AK: "none", DE: "none", MT: "none", NH: "none", OR: "none" };

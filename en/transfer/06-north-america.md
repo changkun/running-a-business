@@ -34,7 +34,7 @@ The share of companies that use AI can help you judge whether you need to explai
 
 ## Sales tax: calculated state by state {#sec-t-na-tax}
 
-The United States has no national VAT; the states levy sales tax. A foreign company may have to register even without an office: once its sales in a state reach the threshold, it has to collect tax from customers and pay it to that state. Business customers who use software themselves have to pay it as well; only those who show an exemption or resale certificate are not charged.
+The United States has no national VAT; the states levy sales tax. Five states have no sales tax of their own: Alaska, Delaware, Montana, New Hampshire and Oregon. Of these, only Alaska lets local governments levy one ([Tax Foundation, rates for 2026](https://taxfoundation.org/data/all/state/2026-sales-tax-rates/)). A foreign company may have to register even without an office: once its sales in a state reach the threshold, it has to collect tax from customers and pay it to that state. Business customers who use software themselves have to pay it as well; only those who show an exemption or resale certificate are not charged.
 
 Two questions have to be answered in order: have you reached the threshold, and does this state tax software?
 
