@@ -89,7 +89,7 @@ synopsis: "列出公司全年要申报的事项、日期、负责人和金额，
 | 3、6、9、12 月 10 日 | 公司所得税预缴 | [所得税法第 37 条](https://www.gesetze-im-internet.de/estg/__37.html) |
 | 2、5、8、11 月 15 日 | 营业税预缴 | [营业税法第 19 条](https://www.gesetze-im-internet.de/gewstg/__19.html) |
 
-到期日是周六、周日或法定假日时，顺延到下一个工作日（[《税收通则》第 108 条](https://www.gesetze-im-internet.de/ao_1977/__108.html)）。所以 2027 年 1 月的日期是 11 日，4 月和 7 月是 12 日，10 月是 11 日。5 月的营业税要到 18 日，因为 15 日是周六，17 日是假日。做日历时写算好的日期，不要写“每月 10 日”。
+到期日是周六、周日或法定假日时，顺延到下一个工作日（[《税收通则》第 108 条](https://www.gesetze-im-internet.de/ao_1977/__108.html)）。所以 2027 年 1 月的日期是 11 日，4 月和 7 月是 12 日，10 月是 11 日。5 月的营业税要到 18 日，因为 15 日是周六，17 日是假日；8 月的营业税是 16 日，因为 15 日是周日。做日历时写算好的日期，不要写“每月 10 日”。
 
 ### 一年一次
 
@@ -117,9 +117,9 @@ synopsis: "列出公司全年要申报的事项、日期、负责人和金额，
 
 ### 利润留存和接近破产时的义务
 
-- **利润留存**：年度净利润先扣除上年结转的亏损，余额的四分之一计入法定公积金（[GmbHG 第 5a 条](https://www.gesetze-im-internet.de/gmbhg/__5a.html)）。例如净利润 34,000 欧，上年亏损 6,000 欧，要留 (34,000 − 6,000) ÷ 4 = 7,000 欧，这部分不能分红。注册资本提高到 25,000 欧以后，这条不再适用
+- **利润留存**：年度净利润先扣除上年结转的亏损，余额的四分之一计入法定公积金（[GmbHG 第 5a 条](https://www.gesetze-im-internet.de/gmbhg/__5a.html)）。另举一个数字：净利润 34,000 欧，上年亏损 6,000 欧，要留 (34,000 − 6,000) ÷ 4 = 7,000 欧，这部分不能分红。注册资本提高到 25,000 欧以后，这条不再适用
 - **破产申请**：不得拖延，最迟期限是丧失支付能力后三周，或过度负债后六周（[InsO 第 15a 条](https://www.gesetze-im-internet.de/inso/__15a.html)）。过度负债是指资产不够还债，而且今后 12 个月继续经营的可能性不过半。三周和六周是上限，不是可以用满的等待期
-- **这时付出去的钱**：丧失支付能力以后，管理者继续付款，可能要用个人的钱赔给公司，除非付款符合谨慎管理者的标准（[InsO 第 15b 条](https://www.gesetze-im-internet.de/inso/__15b.html)）。UG 将要丧失支付能力时，还必须立即召集股东会
+- **这时付出去的钱**：丧失支付能力或过度负债以后，管理者继续付款，可能要用个人的钱赔给公司，除非付款符合谨慎管理者的标准（[InsO 第 15b 条](https://www.gesetze-im-internet.de/inso/__15b.html)）。UG 将要丧失支付能力时，还必须立即召集股东会
 
 第一条只适用于 UG。后两条也适用于 GmbH，只是 GmbH 召集股东会的界线是亏掉一半注册资本（[GmbHG 第 49 条](https://www.gesetze-im-internet.de/gmbhg/__49.html)）。
 
@@ -156,12 +156,12 @@ synopsis: "列出公司全年要申报的事项、日期、负责人和金额，
 
 - 增值税按月或按季的，期满后 15 日内申报（[增值税法第 30 条](https://fgk.chinatax.gov.cn/zcfgk/c100009/c5237365/content.html)）
 - 企业所得税在年度结束后 5 个月内结清（[汇算清缴管理办法第 4 条](https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194040/content.html)）
-- 每年 1 月 1 日到 6 月 30 日公示上一年的年度报告，逾期会被列入经营异常名录（[企业信息公示暂行条例第 8 和 18 条](https://zh.wikisource.org/wiki/%E4%BC%81%E4%B8%9A%E4%BF%A1%E6%81%AF%E5%85%AC%E7%A4%BA%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B)）
+- 每年 1 月 1 日到 6 月 30 日公示上一年的年度报告（[《企业信息公示暂行条例》第 8 条](https://zh.wikisource.org/wiki/%E4%BC%81%E4%B8%9A%E4%BF%A1%E6%81%AF%E5%85%AC%E7%A4%BA%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B)），逾期会被列入经营异常名录（[《企业经营异常名录管理办法》第 4 和 6 条](https://www.gov.cn/gongbao/2026/issue_12546/202602/content_7057451.html)）
 
 ### 新加坡的私人公司
 
 - 已登记的公司，消费税在每期结束后 1 个月内申报和付款（[新加坡税务局](https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/filing-gst/due-dates-and-requests-for-extension)）
-- 2026 年度的公司税表最迟 11 月 30 日（[新加坡税务局](https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-filing-season-2026)）
+- 公司税表最迟在次年 11 月 30 日交，例如 2025 年结束的财年，是 2026 年 11 月 30 日。新加坡把后一年叫作评税年度（[新加坡税务局](https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-filing-season-2026)）
 - 年度申报在财年结束后 7 个月内（[会计与企业管制局](https://www.acra.gov.sg/manage/companies/legal-requirements-common-offences/filing-annual-returns-companies/deadline-requirements/)）
 
 向其他国家的客户销售时的消费税，见[+@sec-t-markets]。
@@ -173,7 +173,7 @@ synopsis: "列出公司全年要申报的事项、日期、负责人和金额，
 3. **主动联系税务机关**，提出分期付款，写明每次的日期和金额
 4. **查清原因，改日历**。是没有人负责、资料没有到，还是不知道有这项
 
-德国的例子可以看出代价。税款晚付，每开始一个月加收 1%，按欠款向下取到 50 欧的整数倍计算（[《税收通则》第 240 条](https://www.gesetze-im-internet.de/ao_1977/__240.html)）。2,280 欧晚 40 天，算两个月，加收 2,250 × 2% = 45 欧，数目不大。年报不公开则严重得多，罚款从 2,500 欧起，最高 25,000 欧；小公司在警告后的六周期限过了才补交，可以减到 1,000 欧（[HGB 第 335 条](https://www.gesetze-im-internet.de/hgb/__335.html)）。
+德国的例子可以看出代价。税款晚付，每开始一个月加收 1%，按欠款向下取到 50 欧的整数倍计算（[《税收通则》第 240 条](https://www.gesetze-im-internet.de/ao_1977/__240.html)）。2,280 欧晚 40 天，算两个月，加收 2,250 × 2% = 45 欧，数目不大。年报不公开则严重得多，罚款从 2,500 欧起，最高 25,000 欧；小公司在警告后的六周期限过了才补交，罚款减到 1,000 欧（[HGB 第 335 条](https://www.gesetze-im-internet.de/hgb/__335.html)）。
 
 ## 判断标准
 
