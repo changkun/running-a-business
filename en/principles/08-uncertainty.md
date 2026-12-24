@@ -28,7 +28,7 @@ Suppose the true share is 30% and you ask 10 people at random. Even if everyone 
 | 2 to 4 | 70% |
 | 5 or more | 15% |
 
-In other words, there is a chance of about one in seven that you will see half of the people or more with the problem, and wrongly believe that this market is good. There is also a chance of one in seven that you will see almost nobody with the problem, and wrongly believe that you should give up. The real situation is exactly the same. The difference comes only from whom you happened to ask. This difference, caused by chance, is called sampling error.
+So there is a chance of about one in seven that you will see half of the people or more with the problem, and wrongly believe that this market is good. There is also a chance of one in seven that you will see almost nobody with the problem, and wrongly believe that you should give up. The real situation is exactly the same. The difference comes only from whom you happened to ask. This difference, caused by chance, is called sampling error.
 
 ### Step 2: show reliability as an interval
 

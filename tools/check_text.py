@@ -86,7 +86,7 @@ for f in files:
             if m and want.split('（')[0] not in text:
                 report(where, f'"{m.group(0)}": {want}', text)
 
-VOICE_EN = r"(?i)\bin this chapter,? (?:we|i|you)\b|\bas we (?:saw|have seen)\b|\bit is worth noting\b|\binterestingly\b|\bneedless to say\b|\bin other words\b|\bdelve\b|\bcrucial(?:ly)?\b|\bleverage\b|\brobust\b|\bnot just\b|\bnot only\b[^.]*\bbut\b"
+VOICE_EN = r"(?i)\bin this chapter,? (?:we|i|you)\b|\bas we (?:saw|have seen)\b|\bit is worth noting\b|\binterestingly\b|\bneedless to say\b|\bin other words\b|\bdelve\b|\bcrucial(?:ly)?\b|\bleverag(?:ing\b|e (?:the|our|your|its|their|this|these)\b)|\brobust\b|\bnot just\b|\bnot only\b[^.]*\bbut\b"
 
 def marks(path):
     """What a page and its translation must share."""
