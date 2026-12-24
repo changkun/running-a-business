@@ -13,7 +13,7 @@ status: done
 
 Every customer of a company earns back what it cost to win them, and still the company runs out of cash in the seventh month. Which step did it get wrong?
 
-This book is for people who own and run a company, and it asks for no background in finance. It judges questions like this one with a few principles and then turns the judgment into things to do. It has three parts: the principles explain why, practice and transfer explain how to do it and how to change it when conditions change, and the cases tell what particular companies decided and what came of it. Many figures can be worked again with the numbers of your own company. [@sec-preface] shows how to read by topic; there is no need to go from the first page to the last.
+This book is for people who own and run a company, and it asks for no background in finance. It judges questions like this one with a few principles and then turns the judgment into things to do. It has three parts: the principles explain why, practice and transfer explain how to do it and how to change it when conditions change, and the cases tell what particular companies decided and what came of it. Many figures can be worked again with the numbers of your own company. How to read by topic is in the [@sec-preface]; there is no need to go from the first page to the last.
 
 <!--UPDATED-->
 

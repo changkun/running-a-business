@@ -2,7 +2,7 @@
 status: done
 synopsis: "The roles in a company, what twelve basic terms mean, how one equation records every transaction, and a few common calculations."
 ---
-# Groundwork: Basic Knowledge {#sec-basics}
+# Basic Knowledge {#sec-basics}
 
 This chapter gives the terms, one equation and a few calculations that all later chapters use. If you can already answer the questions at the end, go straight to @sec-value.
 
