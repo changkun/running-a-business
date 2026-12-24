@@ -90,6 +90,12 @@ The two possible mistakes do not cost the same. Waiting a year costs at most one
 
 ### More stores, less profit in each
 
+```{figure}
+//| figure: dominos-stores
+//| label: fig-dominos-stores
+//| fig-cap: "Stores and operating profit of the head office in Asia, from the table below. In the two pale years the number of stores was falling."
+```
+
 | Fiscal year | Stores in Asia at year end | Stores in the group at year end | Operating profit (EBIT) in Asia (million Australian dollars) | Average EBITDA of franchised stores (thousand Australian dollars) |
 | --- | --- | --- | --- | --- |
 | 2021 | 800 | 2,949 | 110.5 | No number on the same basis |
