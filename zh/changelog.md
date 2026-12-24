@@ -5,6 +5,18 @@ status: done
 
 这里按日期列出读者看得到的改动，最新的在最前面。发现错误时，可以通过[作者的主页](https://changkun.de)告诉作者。
 
+## 2026 年 12 月 25 日 {.unnumbered}
+
+- **更正**：[@sec-t-na] 原来说各州征收销售税，没有提到五个州没有州销售税：阿拉斯加、特拉华、蒙大拿、新罕布什尔和俄勒冈。现在写明了，并注明来源。
+- **补充**：[@sec-t-europe] 的付款规则表原来只写了瑞典的迟付利息。企业之间迟付时，瑞典法律还规定另付 450 瑞典克朗。
+- **新增**：原来没有图的 34 章各加了一张图，现在每章至少有一张。多数画的是经营中会看到的东西和场面：
+  - 单据和纸页：[@sec-p-books]的银行流水和账本、[@sec-t-others]的巴西账单、[@sec-p-contracts]改过的合同、[@sec-p-positioning]的访谈笔记、[@sec-p-rhythm]的决策记录、[@sec-t-europe]的两份报价、[@sec-c-anthropic]的利润表
+  - 日历和计划本：[@sec-p-tax]的付款日、[@sec-p-suppliers]的最晚取消日期、[@sec-c-documents]的 17 小时、[@sec-c-plausible]的四年收入
+  - 店铺、货架和价签：[@sec-competition]的一条街、[@sec-p-pricing]的三张收据、[@sec-t-midsize]的三种产品、[@sec-t-sea]的五国价格、[@sec-p-reports]的仓库、[@sec-c-costco]的购物车
+  - 人和场面：[@sec-incentives]的上门修理、[@sec-p-marketing]的讲座和广告、[@sec-p-delegation]的柜台、[@sec-p-hiring]的新员工座位、[@sec-p-retention]离开的 25 个客户、[@sec-t-eastasia]的三个柜台、[@sec-t-method]的一封推销邮件、[@sec-c-germany-sweden]的两个文件夹
+  - 钱和决定：[@sec-p-financing]卖公司时各拿多少、[@sec-t-large]收购的好处归谁、[@sec-p-form]有限责任挡住什么、[@sec-p-product]的功能卡片、[@sec-c-northvolt]的三个钱箱、[@sec-t-na]各州的门槛
+  - 需要比较数字时仍用图表：[@sec-p-budget]预算差额的原因、[@sec-c-wirecard]每项检查依靠谁提供的材料、[@sec-c-dominos]门店数和利润
+
 ## 2026 年 12 月 24 日 {.unnumbered}
 
 第一次发布以后，当天晚上的改动：

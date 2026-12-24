@@ -5,6 +5,18 @@ status: done
 
 This page lists by date the changes that readers can see, the latest first. If you find an error, you can tell the author through the [home page](https://changkun.de).
 
+## December 25, 2026 {.unnumbered}
+
+- **Corrected**: [@sec-t-na] used to say that the states levy sales tax, without saying that five states have none of their own: Alaska, Delaware, Montana, New Hampshire and Oregon. The chapter now names them and gives the source.
+- **Clarified**: the table of payment rules in [@sec-t-europe] gave only the interest on late payment for Sweden. Between businesses, Swedish law adds a fixed 450 kronor.
+- **New**: each of the 34 chapters that had no figure now has one, so every chapter has at least one. Most of them show things and scenes that you meet when you run a company:
+  - Documents: the bank statement and the books in [@sec-p-books], the Brazilian invoice in [@sec-t-others], the changed contract in [@sec-p-contracts], the interview notes in [@sec-p-positioning], the decision record in [@sec-p-rhythm], the two offers in [@sec-t-europe] and the income statement in [@sec-c-anthropic]
+  - Calendars and planners: the payment days in [@sec-p-tax], the last day to give notice in [@sec-p-suppliers], the 17 hours in [@sec-c-documents] and four years of revenue in [@sec-c-plausible]
+  - Shops, shelves and price tags: the street in [@sec-competition], the three receipts in [@sec-p-pricing], the three products in [@sec-t-midsize], the prices in five countries in [@sec-t-sea], the stockroom in [@sec-p-reports] and the shopping cart in [@sec-c-costco]
+  - People at work: the repair visit in [@sec-incentives], the talk and the search ad in [@sec-p-marketing], the counter in [@sec-p-delegation], the new employee’s desk in [@sec-p-hiring], the 25 customers who left in [@sec-p-retention], the three counters in [@sec-t-eastasia], one sales email in [@sec-t-method] and the two folders in [@sec-c-germany-sweden]
+  - Money and decisions: who gets what when a company is sold in [@sec-p-financing], who gets the benefits of an acquisition in [@sec-t-large], what limited liability protects in [@sec-p-form], the feature cards in [@sec-p-product], the three boxes of cash in [@sec-c-northvolt] and the thresholds of the states in [@sec-t-na]
+  - Charts, where numbers have to be compared: the causes of the budget difference in [@sec-p-budget], who supplied the material for each check in [@sec-c-wirecard], and the stores and the profit in [@sec-c-dominos]
+
 ## December 24, 2026 {.unnumbered}
 
 Changes made in the evening, after the first publication:
