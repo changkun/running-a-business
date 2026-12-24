@@ -84,6 +84,12 @@ In a year, standard parts take 200 setups and 1,000 orders; custom parts 650 set
 
 If you take the total of the second row, 4,200,000 euros, and subtract the 3,000,000 euros of shared expenses, you get the same 1,200,000 euros. The company’s total profit has not changed; what has changed is the view of each kind of product. Custom parts make up almost 40% of revenue, but contribute only 284,000 euros to the shared expenses, because their orders are small and varied.
 
+```{figure}
+//| figure: shelf-tags
+//| label: fig-shelf-tags
+//| fig-cap: "What each kind of product leaves of 100 euros of sales. The money left still has to pay for the expenses shared by the whole company. Fictional numbers."
+```
+
 ### Step 3: what to decide after the breakdown
 
 The first idea that comes to mind when you see this table is to stop making custom parts. Do the calculation first. If they are stopped, the company loses 2,520,000 euros and saves only the spending that really disappears. The people who do the setups and take the orders will not all leave at once. Suppose half of it can be saved within a year, which is 1,118,000 euros. Profit then falls by 1,402,000 euros, from a gain of 1,200,000 euros to a loss of 202,000 euros.
