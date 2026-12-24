@@ -109,6 +109,12 @@ The company loses 2,394 euros more than budgeted. In this table, the largest ite
 | Administration 600 euros higher | −(8,600 − 8,000) | −600 |
 | Total |  | −2,394 |
 
+```{figure}
+//| figure: budget-causes
+//| label: fig-budget-causes
+//| fig-cap: "From the budgeted to the actual profit, in euros. Each bar is one cause. A bar to the left lowers profit, and a bar to the right raises it. Switch to the view by line to compare the two. Fictional numbers."
+```
+
 The 12,000 euros brought only 16 new customers, at 750 euros each, one third more than the 560 euros in the budget. The total does not show this, because with fewer new customers the company should have spent 2,240 euros less, and the two largely cancel out. The positive 2,240 euros is not good news either; it comes from missing the target.
 
 The three largest unfavorable variances are the cost per new customer, administration and the price agreed.

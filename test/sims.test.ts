@@ -7,6 +7,7 @@ import { KINDS, groupChurn, measuredChurn, monthly, paybackMixed, soFar, steady,
 import { funnel, ROUND } from "../src/sim/funnel.ts";
 import { SIX } from "../src/sim/ledger.ts";
 import { HOLDERS, kept } from "../src/sim/vesting.ts";
+import { ACTUAL, BUDGET, byCause, byLine, profit } from "../src/sim/budget.ts";
 import { growthCash, thirteenWeeks } from "../src/sim/cash.ts";
 
 const near = (a: number, b: number, tol: number) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
@@ -95,6 +96,11 @@ test("Principle 3: the last customers and a changing margin", () => {
 test("Practice 22: shares kept by the month of leaving", () => {
   const at = (t: number) => HOLDERS.map((h) => kept(h, t));
   assert.deepEqual([6, 11, 12, 24, 30, 36, 48, 60].map(at), [[1800, 320, 1400], [1800, 320, 1400], [2700, 1040, 1400], [3600, 1760, 1400], [4050, 2120, 1400], [4500, 2480, 1400], [5400, 3200, 1400], [5400, 3200, 1400]]);
+});
+test("Practice 13: the difference by line and by cause", () => {
+  assert.deepEqual([profit(BUDGET), profit(ACTUAL)], [-23150, -25544]);
+  assert.deepEqual(byLine(), [-748, -246, -800, -600]);
+  assert.deepEqual(byCause(), [-210, -448, -336, 2240, -3040, -600]);
 });
 test("exact intervals", () => {
   const [a, b] = interval(5, 100); near(a, 0.016, 0.0006); near(b, 0.113, 0.0006);
