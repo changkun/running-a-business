@@ -51,6 +51,7 @@ export function footerAuthor(names: Record<string, string>): Hooks {
 //   - a short cross-reference ("Section 2.4", "第 2.4 节") does not break inside;
 //   - a block that ends in a Han character keeps its last two characters on one line,
 //     and one that ends in a word of one or two characters keeps it with the word before.
+//   - the same holds where the block ends in a link, with or without a closing mark.
 //   - a locator keeps its number ("p. 3", "Theorem 2", "第 3 页", "定理 2");
 //   - a closing mark after mathematics stays on the line of the mathematics.
 // A Chinese title that wraps breaks after a punctuation mark before it breaks inside a
@@ -128,7 +129,7 @@ export function lines(): Hooks {
       const withClass = /\sclass="/.test(attrs) ? attrs.replace(/\sclass="/, ' class="cell-short ') : `${attrs} class="cell-short"`;
       return `<${tag}${withClass}>${body}</${tag}>`;
     })
-    .replace(new RegExp(`([^<>]+)(</(?:${BLOCK})>)`, "g"), (m, text: string, close: string) => {
+    .replace(new RegExp(`([^<>]+)((?:</a>[）」”。]?)?</(?:${BLOCK})>)`, "g"), (m, text: string, close: string) => {
       const at = tail(text);
       return at < 0 ? m : `${text.slice(0, at)}<span class="nb">${text.slice(at)}</span>${close}`;
     });
