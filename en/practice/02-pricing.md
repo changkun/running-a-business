@@ -43,7 +43,7 @@ Units can be combined. For example, a fixed monthly fee includes a certain amoun
 
 ## A worked example
 
-The invented subscription software company now charges 100 euros a month. Its variable cost is 30 euros, its cost of a new customer 560 euros, its monthly churn 5% and its monthly fixed cost 20,000 euros, and it wins 20 new customers a month. The company is losing money and is thinking of raising the price. The background is in [+@sec-c-subscription].
+The invented subscription software company now charges 100 euros a month. Its variable cost is 30 euros, its cost of a new customer 560 euros, its monthly churn 5% and its monthly fixed cost 20,000 euros, and it plans to win 20 new customers a month. The company is losing money and is thinking of raising the price. The background is in [+@sec-c-subscription].
 
 ### The floor
 
