@@ -27,4 +27,4 @@ function render(W: number, lang: Lang): string {
     curve(f, YEARS, PROFIT, { stroke: R.loss, "stroke-width": 2.4 }), dots(f, YEARS.map((y, i) => [y, PROFIT[i]]), { fill: R.loss }),
     text((f.left + f.right) / 2, f.bottom + 34, L.x, { "text-anchor": "middle", "font-size": TYPE.small, fill: C.ink2 }));
 }
-export default defineFigure({ name: "topglove-boom", title: { en: "Top Glove's boom", zh: "Top Glove 的高峰" }, labels, params: {}, render: (st, lang) => render(st.w, lang), describe: (_st, lang) => `${labels[lang].s} ${labels[lang].note}` });
+export default defineFigure({ name: "topglove-boom", title: { en: "Top Glove’s boom", zh: "Top Glove 的高峰" }, labels, params: {}, render: (st, lang) => render(st.w, lang), describe: (_st, lang) => `${labels[lang].s} ${labels[lang].note}` });

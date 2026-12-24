@@ -9,7 +9,7 @@ import { R } from "./lib/roles.ts";
 export const YEARS = [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021], REVENUE = [37.0, 35.8, 34.7, 30.5, 27.0, 30.3, 28.5, 22.3, 15.2, 19.7], STOCK = [14.3, 15.4, 17.8, 18.9, 17.4, 15.3, 16.3, 17.3, 15.0, 15.3];
 const labels = {
   zh: { x: "年份", y: "百万英镑", rev: "全年收入", stock: "年末库存", cut: "减值 4.3", s: "2012 到 2021 年，收入少了 47%，库存反而多了 7%。", note: "2020 年的库存和一整年的收入差不多。" },
-  en: { x: "year", y: "£ million", rev: "revenue of the year", stock: "stock at year's end", cut: "written down by 4.3", s: "From 2012 to 2021 revenue fell by 47% while stock rose by 7%.", note: "In 2020 the stock was worth about a whole year's revenue." },
+  en: { x: "year", y: "£ million", rev: "revenue of the year", stock: "stock at year’s end", cut: "written down by 4.3", s: "From 2012 to 2021 revenue fell by 47% while stock rose by 7%.", note: "In 2020 the stock was worth about a whole year’s revenue." },
 };
 function render(W: number, lang: Lang): string {
   const L = labels[lang], top = say([L.s, L.note], W), key = legend(4, top.bottom + 14, W - 8, [{ kind: "line", color: R.cash, label: L.rev }, { kind: "line", color: R.other, label: L.stock }]);

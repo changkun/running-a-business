@@ -12,7 +12,7 @@ export const BEFORE = [7, 9, 4, 1, 5, 2, 2], AFTER = [0, 1, 2, 1, 0, 0, 2], OURS
 const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
 const labels = {
   zh: { was: "原来", now: "改后", total: "{n} 天", wait: "等待", ours: "我方设置和导入", x: "签约后的天数", s: "从签约到首次使用，从 {a} 天减到 {b} 天。", note: "条里的数字是上表的步骤。改后等待少了，我方工作的那一步没有变。" },
-  en: { was: "before", now: "after", total: "{n} days", wait: "waiting", ours: "our set-up and import", x: "days since signature", s: "From signature to first use: {a} days became {b}.", note: "The numbers in the bars are the steps of the table. The waiting shrank; the step we work on is the same." },
+  en: { was: "before", now: "after", total: "{n} days", wait: "waiting", ours: "our setup and import", x: "days since signature", s: "From signature to first use: {a} days became {b}.", note: "The numbers in the bars are the steps of the table. The waiting shrank; the step we work on is the same." },
 };
 function render(W: number, lang: Lang): string {
   const L = labels[lang], s = fill(L.s, { a: sum(BEFORE), b: sum(AFTER) }), top = say([s, L.note], W);

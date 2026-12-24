@@ -27,7 +27,7 @@ function render(st: State<P>, lang: Lang): string {
       return [el("line", { x1: x, x2: x, y1: f.y(q.lo), y2: f.y(q.hi), ...a }), el("line", { x1: x - 7, x2: x + 7, y1: f.y(q.lo), y2: f.y(q.lo), ...a }), el("line", { x1: x - 7, x2: x + 7, y1: f.y(q.hi), y2: f.y(q.hi), ...a }),
         el("circle", { cx: x, cy: f.y(q.share), r: 4.6, fill: C.ink, stroke: C.paper, "stroke-width": 1.8 }),
         text(x + 11, f.y(q.hi) + 4, pct(q.hi), side), text(x + 11, f.y(q.lo) + 4, pct(q.lo), side),
-        text(x, f.bottom + 18, fill(L.n, { n: q.n }), { "text-anchor": "middle", "font-size": TYPE.body }), text(x, f.bottom + 34, fill(L.of, { k: q.k }), { "text-anchor": "middle", "font-size": TYPE.small, class: "fig-t-muted" })].join("");
+        text(x, f.bottom + 18, fill(L.n, { n: q.n }), { "text-anchor": "middle", "font-size": W < 480 ? TYPE.small : TYPE.body }), text(x, f.bottom + 34, fill(L.of, { k: q.k }), { "text-anchor": "middle", "font-size": TYPE.small, class: "fig-t-muted" })].join("");
     }));
 }
 export default defineFigure({

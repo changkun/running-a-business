@@ -26,7 +26,7 @@ function render(st: State<P>, lang: Lang): string {
 const rate = (en: string, zh: string, def: number) => ({ kind: "range" as const, label: { en, zh }, min: 0, max: 0.4, default: def, step: 0.01, percent: true });
 export default defineFigure({
   name: "discounting",
-  title: { en: "Later money, today's value", zh: "以后的钱，今天的价值" },
+  title: { en: "Later money, today’s value", zh: "以后的钱，今天的价值" },
   labels,
   params: { years: { kind: "range", label: { en: "Years until it is received", zh: "多少年后收到" }, min: 0, max: 18, default: 10, step: 1 }, a: rate("First rate", "第一条线的年回报", 0.05), b: rate("Second rate", "第二条线的年回报", 0.1), c: rate("Third rate", "第三条线的年回报", 0.2) },
   render: (st, lang) => render(st as State<P>, lang),

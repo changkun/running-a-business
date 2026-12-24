@@ -57,7 +57,7 @@ export default defineFigure({
   labels,
   params: {
     saving: { kind: "range", label: { en: "Saved a month (€)", zh: "每月省下的花费（欧）" }, min: 50, max: 500, default: 250, step: 10 },
-    belief: { kind: "range", label: { en: "Customer's confidence", zh: "客户的把握" }, min: 0.3, max: 1, default: 1, step: 0.05, percent: true },
+    belief: { kind: "range", label: { en: "Customer’s confidence", zh: "客户的把握" }, min: 0.3, max: 1, default: 1, step: 0.05, percent: true },
     months: { kind: "range", label: { en: "Months of use", zh: "预计使用的月数" }, min: 3, max: 36, default: 12, step: 1 },
     variable: { kind: "range", label: { en: "Variable cost a month (€)", zh: "每月变动成本（欧）" }, min: 0, max: 200, default: 60, step: 10 },
     price: { kind: "range", label: { en: "Price a month (€)", zh: "每月价格（欧）" }, min: 10, max: 400, default: 150, step: 10 },

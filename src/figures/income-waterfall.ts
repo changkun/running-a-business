@@ -28,7 +28,7 @@ function render(st: State<P>, lang: Lang): string {
   return svg(W, y0 + rows.length * step + 4, sentence(p, lang), top.svg,
     ...rows.map((r, i) => {
       const y = y0 + i * step, x1 = Math.min(x(r.from), x(r.to)), w = Math.max(1.5, Math.abs(x(r.to) - x(r.from))), down = r.to < r.from, v = r.to - r.from;
-      const label = (v < 0 ? euro(v) : r.sum ? euro(v) : `+${euro(v)}`), side = down ? { x: x1 - 5, "text-anchor": "end" } : { x: x1 + w + 5, "text-anchor": "start" };
+      const label = (v < 0 ? euro(v) : r.sum ? euro(v) : `+${euro(v)}`), tight = down && x1 >= x(0) && x1 - 5 - labelWidth(label) < x(0) + 4, side = down && !tight ? { x: x1 - 5, "text-anchor": "end" } : { x: x1 + w + 5, "text-anchor": "start" };
       return [text(left - 8, y + bar / 2 + 4, r.t, { "text-anchor": "end", "font-size": TYPE.body, class: r.sum ? "fig-t-strong" : "" }),
         el("rect", { x: x1, y, width: w, height: bar, rx: 2, fill: r.sum ? (r.to < 0 ? R.loss : R.cash) : down ? R.loss : R.gain, "fill-opacity": r.sum ? 0.95 : 0.45 }),
         text(side.x, y + bar / 2 + 4, label, { "text-anchor": side["text-anchor"], "font-size": TYPE.small, class: "fig-t-halo" }),
