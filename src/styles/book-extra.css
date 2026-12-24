@@ -90,3 +90,9 @@ html[lang="zh"] .article blockquote { font-style: normal; }
 .nav-num { min-width: 3.4em; margin-right: .5em; color: var(--ink-3); white-space: nowrap; }
 .bt-n, .part-ch-num { width: 3.5em; min-width: 3.5em; text-align: left; white-space: nowrap; }
 html[lang="en"] :is(.nav-num, .bt-n, .part-ch-num) { width: 5.6em; min-width: 5.6em; }
+
+/* A reference with its title ("原理 3 单位经济") is part of a sentence here, one link that
+   breaks like text; the engine sets it as a row of a list. */
+.article .xref-titled { display: inline; color: var(--accent-ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-underline-offset: 3px; }
+.article .xref-titled > span { display: inline; width: auto; min-width: 0; color: inherit; text-align: inherit; }
+.article .xref-titled .xref-num { white-space: nowrap; }
