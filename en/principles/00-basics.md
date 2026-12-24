@@ -28,7 +28,7 @@ The examples come from the case that runs through the whole book: an invented su
 | --- | --- | --- |
 | Revenue | Amount earned by providing services or delivering goods | 10,000 euros this month |
 | Cost of sales | Spending that goes directly into providing the product | 3,000 euros for servers and payment fees |
-| Expenses | Spending to keep the company going and develop it | 25,600 euros for research, sales and administration |
+| Expenses | Spending to keep the company going and develop it | 25,600 euros for research and development, sales and administration |
 | Profit | Revenue minus costs and expenses | An operating loss of 18,600 euros this month |
 | Cash | Money that can be used at once | A bank balance of 130,000 euros |
 | Assets | Things the company owns that can bring in a return | Cash, equipment, receivables |

@@ -99,19 +99,19 @@ Only when revenue and expenses are arranged in levels by their nature can you se
 | --- | --- | --- |
 | Revenue | Services provided or goods delivered in this period | How much customers want the product |
 | Gross margin | Revenue − cost of sales | Whether the product itself makes money |
-| Operating profit | Gross margin − research − sales and marketing − administration | Whether the main business makes money |
+| Operating profit | Gross margin − research and development (R&D) − sales and marketing − administration | Whether the main business makes money |
 | Net profit | Operating profit ± interest, gains and losses on investments and change in fair value − tax | What the shareholders end up with |
 
 Change in fair value is the amount by which investments the company holds, or debts it owes, go up or down when they are valued again at market prices. Often no cash comes in or goes out with it.
 
-Here is the calculation for an invented subscription software company. Its background is in [+@sec-c-subscription]: it has 100 customers who pay by the month, each paying 100 euros, and each costs 30 euros a month in servers and payment fees. The fixed cost of 20,000 euros a month is split into 12,000 euros of research and 8,000 euros of administration. For the cost of winning new customers, the monthly average of the last quarter is used: 16,800 ÷ 3 = 5,600 euros. Interest income is assumed to be 200 euros, and tax is left out.
+Here is the calculation for an invented subscription software company. Its background is in [+@sec-c-subscription]: it has 100 customers who pay by the month, each paying 100 euros, and each costs 30 euros a month in servers and payment fees. The fixed cost of 20,000 euros a month is split into 12,000 euros of R&D and 8,000 euros of administration. For the cost of winning new customers, the monthly average of the last quarter is used: 16,800 ÷ 3 = 5,600 euros. Interest income is assumed to be 200 euros, and tax is left out.
 
 | Item | Calculation | This month (€) |
 | --- | --- | --- |
 | Revenue | 100 × 100 | 10,000 |
 | Cost of sales | 100 × 30 | −3,000 |
 | **Gross margin** |  | **7,000** |
-| Research |  | −12,000 |
+| R&D |  | −12,000 |
 | Sales and marketing | 16,800 ÷ 3 | −5,600 |
 | Administration |  | −8,000 |
 | **Operating loss** |  | **−18,600** |
@@ -124,7 +124,7 @@ Here is the calculation for an invented subscription software company. Its backg
 //| fig-cap: "One month’s income statement of the invented subscription software company, in euros. Starting from revenue, each row takes off one cost or expense; the four rows in a darker color are revenue and the levels of profit. Move the sliders to see how many customers it takes to make a profit."
 ```
 
-The gross margin covers only 27% of the spending on research, sales and administration (7,000 ÷ 25,600). The product itself makes money. The loss comes from not yet having enough customers to share the other expenses, see [+@sec-fixed].
+The gross margin covers only 27% of the spending on R&D, sales and administration (7,000 ÷ 25,600). The product itself makes money. The loss comes from not yet having enough customers to share the other expenses, see [+@sec-fixed].
 
 ### Step 7: cash gets a statement of its own
 
@@ -146,7 +146,7 @@ Suppose four more things happen in the same month:
 | --- | --- | --- | --- |
 | 20 customers change to paying for a year in advance, 1,200 euros each | 0 | +22,000 | Revenue but no payments in the 11 months that follow |
 | Buys equipment for 36,000 euros, to be used for 3 years | −1,000 | −36,000 | Depreciation of 1,000 euros a month, for 36 months in all |
-| Capitalizes 6,000 euros of research wages, amortized over 3 years | +6,000 | 0 | Amortization of about 167 euros a month from next month |
+| Capitalizes 6,000 euros of R&D wages, amortized over 3 years | +6,000 | 0 | Amortization of about 167 euros a month from next month |
 | Grants employees equity worth 48,000 euros, for which they have to stay 4 years | −1,000 | 0 | An expense of 1,000 euros a month, for 48 months in all |
 | **Total** | **+4,000** | **−14,000** |  |
 
@@ -166,7 +166,7 @@ The cash flow statement starts from the net loss, adds back the items that used 
 | Rise in payments received in advance, the money came first | +22,000 |
 | **Operating cash flow** | **+9,600** |
 | Equipment bought | −36,000 |
-| Capitalized research wages | −6,000 |
+| Capitalized R&D wages | −6,000 |
 | **Investing cash flow** | **−42,000** |
 | **Change in cash** | **−32,400** |
 
@@ -185,7 +185,7 @@ Two numbers connect the three statements:
 - **Net profit goes into equity**. The last line of the income statement is added to equity in the balance sheet. Share-based pay is an expense on one side and raises equity on the other, so it uses no cash and adds no liability
 - **The change in cash equals the difference between the cash in the two balance sheets**. 148,400 − 32,400 = 116,000 euros
 
-The example also shows how dangerous it is to look at one number alone. Operating cash flow is plus 9,600 euros, as if the daily business could already support itself. But 22,000 euros of it are money that customers paid in advance, and another 6,000 euros of research wages were moved to the investing section. Without these two, operating cash flow is −18,400 euros, the same as before.
+The example also shows how dangerous it is to look at one number alone. Operating cash flow is plus 9,600 euros, as if the daily business could already support itself. But 22,000 euros of it are money that customers paid in advance, and another 6,000 euros of R&D wages were moved to the investing section. Without these two, operating cash flow is −18,400 euros, the same as before.
 
 ## How transactions affect the three statements
 
