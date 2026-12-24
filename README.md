@@ -17,7 +17,7 @@ from its principle through the method to a case.
 | Volume | What it holds |
 |---|---|
 | Principles | A chapter of groundwork and nine principles, from value and competition to cash, capital, uncertainty and incentives, each derived from its starting facts with the conditions under which it holds |
-| Practice | 21 methods with templates, worked examples and exercises, and 11 chapters on what changes with size, industry, country and the use of AI |
+| Practice | 23 methods with templates, worked examples and exercises, and 11 chapters on what changes with size, industry, country and the use of AI |
 | Cases | Decisions with the numbers known at the time, what happened, and what does not carry over |
 
 Two appendices list the measures and the terms.
