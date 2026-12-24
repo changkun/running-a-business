@@ -3,6 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { COMPANY, PLANS, acquisitionCost, breakEven, breakEvenWithChurn, criticalChurn, lifetimeValue, margin, payback, run, summary } from "../src/sim/company.ts";
 import { interval } from "../src/sim/stats.ts";
+import { funnel, ROUND } from "../src/sim/funnel.ts";
 
 const near = (a: number, b: number, tol: number) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -44,4 +45,12 @@ test("exact intervals", () => {
   const [a, b] = interval(5, 100); near(a, 0.016, 0.0006); near(b, 0.113, 0.0006);
   const [c, d] = interval(4, 10); near(c, 0.12, 0.002); near(d, 0.74, 0.003);
   const [e, f] = interval(1, 8); near(e, 0.003, 0.0005); near(f, 0.53, 0.005);
+});
+test("Case 2: a round of sales and which step to improve first", () => {
+  const base = funnel(ROUND.contacts, ROUND.rates);
+  assert.deepEqual(base.stages.map((v) => Math.round(v * 1000) / 1000), [120, 24, 10, 8, 4]);
+  near(base.hours, 68, 1e-9); near(base.perCustomer, 17, 1e-9);
+  const calls = funnel(120, { ...ROUND.rates, interview: 0.4 }), list = funnel(120, { ...ROUND.rates, qualified: 0.6 });
+  near(calls.stages[4], 8, 1e-9); near(calls.hours, 116, 1e-9); near(calls.perCustomer, 14.5, 1e-9);
+  near(list.hours, 78.6, 0.05); near(list.perCustomer, 13.6, 0.05);
 });
