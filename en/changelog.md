@@ -7,6 +7,22 @@ This page lists by date the changes that readers can see, the latest first. If y
 
 ## December 24, 2026 {.unnumbered}
 
+Changes made in the evening, after the first publication:
+
+- **Corrected**: the table of suppliers in [@sec-p-suppliers] used to give 700 euros for the cloud servers, 300 euros for the payment company, 600 euros for the tax adviser and 1,000 euros for office supplies and other, which did not agree with the books of the same company in [@sec-p-books]. The amounts are 800, 200, 400 and 1,200 euros, and the total is unchanged. The cloud servers account for 10% of the payments to suppliers; the text used to say 9%.
+- **Corrected**: [@sec-p-pricing] used to say that the company in the example wins 20 new customers a month. That is its plan; last quarter it won 10 a month.
+- **Corrected**: [@sec-p-unit] used to say that the cost of a new customer should be back within 12 months because capital is expensive for young companies. The reason given in the source is that a company with a slower payback needs too much capital to grow.
+- **Corrected**: [@sec-basics] used to give equipment for 36,000 euros as its example of capital expenditure, which did not agree with the books of the same company. It bought two computers for 3,600 euros in all.
+- **Clarified**: the decision record in [@sec-p-rhythm] gives a loss of 13,000 euros a month, and now says that this is before the cost of winning customers. [@sec-p-financing] recommends having 73,000 euros ready, and now states the condition: a new customer still costs 560 euros.
+- **New**: [+@sec-p-partners], on whether to take a partner, how to turn what each person puts in into shares, what happens to shares and their price when someone leaves, who decides what, and a list to take to a lawyer.
+- **New**: [+@sec-p-form], on trading in your own name or founding a company, the main legal forms and fees in seven countries, how to check a name and register a trademark, and how to make sure that the company owns its rights.
+- **Rewritten**: [+@sec-unit] derives the formulas from numbers and adds three steps: some customers leave quickly and others slowly, new customers cost more and more, and monthly revenue changes. It has two new figures with sliders.
+- **Rewritten**: [+@sec-p-unit] starts from one month of bills and goes through to the written conclusion. It adds doubtful items, the cost of the last customers added, and three exercises.
+- **Rewritten**: [+@sec-c-subscription] adds the full calculation of one month, what happens if the assumptions are wrong, a fifth plan, the decision in writing and two questions. The numbers it had before are unchanged.
+- **Extended**: [+@sec-basics] adds who is paid first when a company closes, the difference between revenue, money received and profit, tax collected for the state, and how to read a number.
+
+Earlier the same day:
+
 - **New**: first publication of the book, in Chinese and in English.
 
 The Chinese edition came out a little less than half an hour before the English one. Its text was then corrected in the places below. The English edition has contained these corrections from the start:
