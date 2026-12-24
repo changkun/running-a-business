@@ -69,6 +69,12 @@ The operating profit of 8,114 million comes from two parts:
 
 So it is wrong to say that Costco makes money only with membership fees. Selling the goods also leaves a surplus, though a thin one. Without the membership fees, however, more than half of the profit would be gone. The company does not publish what it costs to serve its members, so the fees cannot all be counted as profit.
 
+```{figure}
+//| figure: costco-cart
+//| label: fig-costco-cart
+//| fig-cap: "Where each 100 dollars of net sales went in fiscal 2023, from the totals in the annual report. The company does not publish what it costs to serve its members, so the fee cannot all be counted as profit."
+```
+
 ### The gross margin rate is low, and expenses are lower still
 
 A low gross margin rate leaves a surplus only if expenses take an even smaller share. In the same period (the fiscal year ended January 31, 2024), Walmart had a gross margin rate of 23.7% and expenses of 20.4% of net sales (three-year comparison in [Walmart’s annual report for fiscal 2026](https://stock.walmart.com/_assets/_5bb4b0137bcb7c329b4b74e982c643dd/walmart/db/950/9988/annual_report/Walmart+2026+Annual+Report.pdf)). Costco’s gross margin rate was about 13 percentage points lower and its share of expenses about 11 percentage points lower. The two differ in business and in cost categories, so only a rough comparison is possible.
