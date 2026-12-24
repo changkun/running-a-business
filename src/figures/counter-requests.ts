@@ -58,6 +58,6 @@ function render(st: State<P>, lang: Lang): string {
 }
 export default defineFigure({
   name: "counter-requests", title: { en: "Requests at the counter and on the owner’s phone", zh: "柜台上的请求和 owner 的手机" }, labels,
-  params: { ask: { kind: "choice", label: { en: "Request", zh: "客户的请求" }, options: [{ value: "prepaid", label: { en: "discount, a year in advance", zh: "预付一年的折扣" } }, { value: "month", label: { en: "refund, one month", zh: "退一个月的费用" } }, { value: "more", label: { en: "refund, more than a month", zh: "退得更多" } }, { value: "two", label: { en: "discount, two years", zh: "签两年的折扣" } }, { value: "clause", label: { en: "change to the contract", zh: "改合同条款" } }], default: "more", control: "buttons" } },
+  params: { ask: { kind: "choice", label: { en: "Request", zh: "客户的请求" }, options: [{ value: "prepaid", label: { en: "yearly discount", zh: "预付一年的折扣" } }, { value: "month", label: { en: "one-month refund", zh: "退一个月的费用" } }, { value: "more", label: { en: "larger refund", zh: "退得更多" } }, { value: "two", label: { en: "two-year discount", zh: "签两年的折扣" } }, { value: "clause", label: { en: "contract change", zh: "改合同条款" } }], default: "more", control: "buttons" } },
   render: (st, lang) => render(st as State<P>, lang), describe: (st, lang) => says((st as State<P>).p, lang).join(" "),
 });
