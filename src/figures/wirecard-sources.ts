@@ -23,23 +23,25 @@ const LINKS: Record<Lang, Link[]> = {
 };
 function render(W: number, uid: string, lang: Lang): string {
   const L = labels[lang], top = say([L.s, L.note], W), gapX = W < 480 ? 12 : 34, bw = (W - 8 - 2 * gapX) / 3, cx = (c: number) => 4 + bw / 2 + c * (bw + gapX);
+  // On a phone the arrows stand left of the middle, so that their labels have room.
+  const ax = (c: number) => cx(c) - (W < 480 ? bw * 0.24 : 0);
   const lines = (n: Node): Line[] => [{ s: n.name, kind: "name", size: W < 480 ? TYPE.body : undefined }, { s: n.note ?? "", kind: "note", size: TYPE.small }];
   const set = NODES[lang].map((n) => ({ n, set: setLines(lines(n), bw - 2 * PAD_X) }));
   const height = [0, 1, 2].map((row) => Math.max(...set.filter((s) => s.n.row === row).map((s) => boxHeight(s.set))));
   // The space between two rows holds the label of the arrow, wrapped beside it.
-  const beside = bw / 2 + (W < 480 ? gapX / 2 : 0) - 10, wrapped = LINKS[lang].map((l) => ({ l, t: wrap(l.label, beside, TYPE.small) }));
+  const beside = W < 480 ? bw * 0.74 - 6 : bw / 2 - 10, wrapped = LINKS[lang].map((l) => ({ l, t: wrap(l.label, beside, TYPE.small) }));
   const between = Math.max(...wrapped.filter((x) => x.l.to - x.l.from === 1).map((x) => x.t.length * 14)) + 24;
   const y0 = top.bottom + 34, y = [y0, y0 + height[0] + between, y0 + height[0] + between + height[1] + between];
   const bandTop = y[2] - 10, bandEnd = y[2] + height[2] + 26, bankY = bandEnd + 50;
   const bank = setLines([{ s: L.bank, kind: "name" }, { s: L.bankNote, kind: "note" }], W - 40), bankH = boxHeight(bank);
-  const dashed = (c: number) => el("line", { x1: cx(c), x2: cx(c), y1: bandEnd + 4, y2: bandEnd + 18, stroke: EDGE, "stroke-width": 1.4, "stroke-dasharray": "3 3" });
+  const dashed = (c: number) => el("line", { x1: ax(c), x2: ax(c), y1: bandEnd + 4, y2: bandEnd + 18, stroke: EDGE, "stroke-width": 1.4, "stroke-dasharray": "3 3" });
   return svg(W, bankY + bankH + 6, `${L.s} ${L.note}`, markers(uid, { e: EDGE }), top.svg,
     text(4, y0 - 12, L.check, { "font-size": TYPE.small, class: "fig-t-muted" }),
     el("rect", { x: 0.5, y: bandTop, width: W - 1, height: bandEnd - bandTop, rx: 9, fill: R.other, "fill-opacity": 0.13 }),
     text(W / 2, bandEnd - 9, L.source, { "text-anchor": "middle", "font-size": TYPE.small, class: "fig-t" }),
     ...wrapped.map(({ l, t }) => {
       const a = y[l.from] + height[l.from] + 2, b = y[l.to] - 3, mid = (a + b) / 2 - (t.length * 14) / 2 + 10;
-      return arrow(cx(l.col), a, cx(l.col), b, uid, "e", EDGE, 1.5) + t.map((s, i) => text(cx(l.col) + 7, mid + i * 14, s, { "font-size": TYPE.small, class: "fig-t-muted" })).join("");
+      return arrow(ax(l.col), a, ax(l.col), b, uid, "e", EDGE, 1.5) + t.map((s, i) => text(ax(l.col) + 7, mid + i * 14, s, { "font-size": TYPE.small, class: "fig-t-muted" })).join("");
     }),
     ...set.map(({ n, set: s }) => box(cx(n.col) - bw / 2, y[n.row], bw, height[n.row], s, { stroke: n.row === 2 ? R.other : R.cash, fill: C.paper, valign: "middle", sw: 1.4 })),
     dashed(0), dashed(1), dashed(2),
