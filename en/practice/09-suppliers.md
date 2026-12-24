@@ -37,22 +37,22 @@ The second number minus the first is the number of days customers are affected. 
 
 ### A worked example
 
-The invented subscription software company has 100 customers and charges 100 euros a month; its background is in [+@sec-c-subscription]. It uses an AI model to process customers’ content. The variable cost there is 30 euros per customer. Here it is assumed that 20 euros of it are for the model, 7 euros for the cloud servers and 3 euros for payments. The 5,000 euros a month of fixed cost without wages are also split into particular suppliers:
+The invented subscription software company has 100 customers and charges 100 euros a month; its background is in [+@sec-c-subscription]. It uses an AI model to process customers’ content. The variable cost there is 30 euros per customer. Here it is assumed that 20 euros of it are for the model, 8 euros for the cloud servers and 2 euros for payments. The 5,000 euros a month of fixed cost without wages are also split into particular suppliers:
 
 | Supplier | Per month (€) | Days until customers are affected | Estimated days to replace | Gap |
 | --- | --- | --- | --- | --- |
 | Model supplier | 2,000 | Same day | 3 | 3 |
-| Cloud servers | 700 | Same day | 20 | 20 |
-| Payment company | 300 | 30, at the next charge | 15 | None |
+| Cloud servers | 800 | Same day | 20 | 20 |
+| Payment company | 200 | 30, at the next charge | 15 | None |
 | Office | 2,500 | Not affected | 60 | None |
-| Tax adviser | 600 | Not affected, but tax returns have deadlines | 30 | Depends on the deadline |
+| Tax adviser | 400 | Not affected, but tax returns have deadlines | 30 | Depends on the deadline |
 | Email and support tools | 400 | 2 | 5 | 3 |
 | Insurance | 400 | Not affected | 30 | None |
 | Bookkeeping software | 100 | Not affected | 20 | None |
-| Office supplies and other | 1,000 | Not affected | Varies | None |
+| Office supplies and other, including depreciation of computers | 1,200 | Not affected | Varies | None |
 | Total | 8,000 |  |  |  |
 
-The office gets the most money, but it does not affect customers. The cloud servers account for only 9% of the payments to suppliers, yet they have the largest gap. If you rank by amount alone, your attention goes to the wrong place.
+The office gets the most money, but it does not affect customers. The cloud servers account for only 10% of the payments to suppliers, yet they have the largest gap. If you rank by amount alone, your attention goes to the wrong place.
 
 The second table keeps track of dates and money:
 
