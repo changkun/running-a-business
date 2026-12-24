@@ -73,6 +73,12 @@ New customers see the second number, so use 142 euros. The method is in [+@sec-v
 
 The possible range is 108 to 142 euros. The price has to leave customers a clear benefit, or they will choose to stay as they are. It also has to be above the floor, or the company earns nothing. The company chooses 120 euros. New customers have a benefit of about 22 euros a month, and customers who have used the software and are sure that it works have 60 euros. If churn stays the same, the company makes a profit of 400 × 12 = 4,800 euros a month with 400 customers.
 
+```{figure}
+//| figure: price-receipts
+//| label: fig-price-receipts
+//| fig-cap: "What one price leaves the customer and the company. The customer is 80% sure that the software works, and the company has 400 customers. Fictional numbers."
+```
+
 gross margin rate = (revenue − direct cost) ÷ revenue. At 100 euros it is 70%, at 120 euros 75%. The price rises by only 20%, while the gross margin per customer goes from 70 to 90 euros, a rise of 29%.
 
 Do not set your price by other companies’ gross margin rates. Companies differ in what they count as direct cost. In the data on listed companies in the United States compiled by Damodaran at New York University for January 2026, the gross margin rate is 71.7% for system and application software and 26.3% for food and grocery retail ([data table](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html)). A difference like this comes from the nature of the business and does not show who sets prices well.

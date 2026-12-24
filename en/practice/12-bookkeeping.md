@@ -103,6 +103,12 @@ Of the 100 customers, 71 are charged automatically, 28 pay after they receive an
 
 After these entries, cash in the books is 129,800 euros and the bank statement says 130,000 euros, a difference of 200 euros. Going through the items one by one, you find the interest on a fixed deposit that has matured. The bank has credited it, and the company has not recorded it. Add “Debit: cash 200; credit: interest income 200”, and the two sides agree.
 
+```{figure}
+//| figure: bank-gap
+//| label: fig-bank-gap
+//| fig-cap: "The cash book and the bank statement for March, line by line. Fictional numbers."
+```
+
 However small a difference is, find the reason. A difference of 200 euros may be one missing entry of 200 euros. It may also be one entry of 5,000 euros too many and one missing entry of 5,200 euros.
 
 ### Four month-end adjustments

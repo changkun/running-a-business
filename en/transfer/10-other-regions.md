@@ -122,6 +122,12 @@ Suppose you want to receive 1,000 dollars and the customer bears the tax:
 | CIDE paid by the customer in addition | 1,176.47 × 10% | 117.65 |
 | Total cost to the customer | Sum of the two | 1,294.12 |
 
+```{figure}
+//| figure: brazil-invoice
+//| label: fig-brazil-invoice
+//| fig-cap: "To receive 1,000 dollars: how the invoice reads, and the three payments the customer makes."
+```
+
 Before any other tax is counted, the customer already pays about 30% more. Customers will compare local software with 1,294 dollars, not with your quote of 1,000 dollars. So the question to ask in interviews in Brazil is: “At a total cost of 1,300 dollars a year, would you buy it?” If not, you have to lower the price, or sell through a local company, or stay out.
 
 ### Getting paid
