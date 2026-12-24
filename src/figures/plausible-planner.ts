@@ -17,7 +17,7 @@ const labels = {
 };
 const texts = (lang: Lang) => { const L = labels[lang]; return [fill(L.s, { a: PLAUSIBLE["2020-2"], b: euro(PLAUSIBLE[LAST]), n: monthsBetween(ARTICLE, LAST) }), L.note]; };
 function render(W: number, lang: Lang): string {
-  const L = labels[lang], says = texts(lang), top = say(says, W), narrow = W < 480, months = L.months.split("|"), years = [2019, 2020, 2021, 2022];
+  const L = labels[lang], says = texts(lang), top = say(says, W), narrow = W < 620, months = L.months.split("|"), years = [2019, 2020, 2021, 2022];
   // Months run across on a desktop and down on a phone.
   const left = narrow ? 34 : 38, y0 = top.bottom + 24, cols = narrow ? 4 : 12, rows = narrow ? 12 : 4, cw = (W - left - 2) / cols, ch = narrow ? 48 : 69, d = narrow ? 4.7 : 4.8, per = Math.floor((cw - 5) / d);
   const cells = years.flatMap((y, yi) => months.map((_m, mi) => {
