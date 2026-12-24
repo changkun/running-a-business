@@ -18,7 +18,7 @@ const labels = {
 // The Chinese edition counts in 100 million dollars, with two decimals.
 const amount = (k: (typeof KEYS)[number], lang: Lang) => { if (!k) return ""; const v = STATEMENT[k], sign = k === "interest" ? "+" : v < 0 ? "−" : ""; return sign + (lang === "zh" ? (Math.abs(v) / 100).toFixed(2).replace(/\B(?=(\d{3})+\.)/g, ",") : euro(Math.abs(v))); };
 function render(W: number, lang: Lang): string {
-  const L = labels[lang], top = say([L.s, L.note], W), narrow = W < 480, m = narrow ? 8 : 16, desk = top.bottom + 12, px = m, py = desk + m, pw = narrow ? W - 2 * m : 350, row = 26, y1 = py + 74, rows = L.rows.split("|"), ph = 74 + rows.length * row + 30;
+  const L = labels[lang], top = say([L.s, L.note], W), narrow = W < 620, m = narrow ? 8 : 16, desk = top.bottom + 12, px = m, py = desk + m, pw = narrow ? W - 2 * m : 350, row = 26, y1 = py + 74, rows = L.rows.split("|"), ph = 74 + rows.length * row + 30;
   const pad = narrow ? 34 : 38, yy = (i: number) => y1 + i * row, marks = [4, 6, 9], hand = R.loss;
   const badge = (x: number, y: number, n: number) => el("circle", { cx: x, cy: y, r: 9, fill: hand }) + text(x, y + 4, n, { "font-size": TYPE.body, "text-anchor": "middle", fill: C.paper });
   const paper = [
