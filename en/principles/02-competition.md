@@ -85,6 +85,12 @@ extra you can charge = cost of changing over once ÷ months the customer expects
 
 An example: changing over costs 600 euros, and the customer expects to go on for 24 months. You can charge about 25 euros more a month. For 500 customers that is 150,000 euros a year.
 
+```{figure}
+//| figure: street-prices
+//| label: fig-street-prices
+//| fig-cap: "The companies of the example drawn as shops on a street, in four situations from top to bottom. The number of shops and people is only for illustration; prices and profits follow the example. Fictional numbers."
+```
+
 The cost of changing over has two limits:
 
 - **It protects only the customers you already have**. Customers who have never used any of the companies are not bound by it. So companies compete for new customers with low prices, and spend part of their later profit in advance
