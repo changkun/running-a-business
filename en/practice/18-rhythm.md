@@ -155,7 +155,7 @@ The subscription software company decides to raise the price for its existing cu
 
 | Item | Written on March 1 |
 | --- | --- |
-| 1 Background and problem | A loss of 13,000 euros a month. The present price of 100 euros a month is below the long-run floor of 108 euros |
+| 1 Background and problem | A loss of 13,000 euros a month before the cost of winning customers. The present price of 100 euros a month is below the long-run floor of 108 euros |
 | 2 Options | No increase; an increase only for new customers; 120 euros for all customers; 110 euros for all customers |
 | 3 Based on | 20 existing customers were notified, 1 left. The competitor’s price is about 125 euros |
 | Uncertain | 20 are too few; the true share who leave may be anywhere from close to 0 to 25%. The large customers have not been asked yet |

@@ -131,7 +131,7 @@ There is another way that does not take as much money: raise the price, and at t
 | First profit | Month 35 | Month 21 |
 | Monthly profit once steady (€) | 4,800 | 9,800 |
 
-A loan of 85,000 euros is then enough: at 8% a year, 567 euros of interest a month in the first two years, then 1,723 euros a month for five years, and about 32,000 euros of interest in all. From month 30 the monthly profit is above 3,800 euros, so it can be repaid. But there is very little room. The company makes its first profit only in month 21, and until then the interest has to be paid out of its savings. At the lowest point there are about 42,000 euros in cash, just above the floor. If monthly churn is 6%, cash runs out in month 32.
+A loan of 85,000 euros is then enough: at 8% a year, 567 euros of interest a month in the first two years, then 1,723 euros a month for five years, and about 32,000 euros of interest in all. From month 30 the monthly profit is above 3,800 euros, so it can be repaid. But there is very little room. The company makes its first profit only in month 21, and until then the interest has to be paid out of its savings. At the lowest point there are about 42,000 euros in cash, just above the floor. If monthly churn is 6%, cash runs out in month 32. These numbers also assume that a new customer still costs 560 euros. At 650 euros the company is short by up to about 72,000 euros, and the 73,000 euros are almost used up, see [+@sec-c-subscription].
 
 A bank that sees interest being paid out of savings for the first two years will very likely ask for a personal guarantee, and may not lend at all. If you cannot borrow, there are two ways: the owner puts in 73,000 euros, or the company cuts more. With savings of 10,000 euros a month, the additional cash needed falls to about 11,000 euros, but then only half of the fixed cost is left.
 
@@ -194,7 +194,7 @@ A company that intends to run steadily and pay a dividend every year may be a ve
 | Liquidation preference | When the company is sold, the investors first get back the money they put in | Whether it is the amount put in or a multiple of it, and whether they also share in the rest afterwards |
 | Consent rights | Major decisions need their consent | Which matters, and above what amount |
 | Board seats | Taking part in decisions | How the seats are divided, and whether the owner still has a majority |
-| Founder vesting | Someone who leaves early has to give back part of the shares | How many years, and what counts as leaving |
+| Founder vesting | Someone who leaves early has to give back part of the shares | How many years, and what counts as leaving, see @sec-p-partners |
 | Anti-dilution | If the valuation falls later, they are given additional shares | How it is calculated |
 | Drag-along | When a majority of shareholders agrees to a sale, the others have to sell too | Who can start it, and the lowest price |
 
