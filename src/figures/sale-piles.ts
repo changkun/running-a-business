@@ -11,7 +11,7 @@ import { person, table } from "./lib/things.ts";
 import { bundle, para } from "./lib/scene-2.ts";
 import { THIRD, saleSplit } from "../sim/scene-2.ts";
 
-type P = { price: number };
+type P = { price: number }; // thousand euros
 const UNIT = 50_000;
 const labels = {
   zh: { inv: "投资人", own: "原股东", invShare: "占三分之一", ownShare: "占三分之二的股份", gets: "{n} 欧", none: "公司卖 {p} 欧，全部归投资人，原股东一分也拿不到。", first: "公司卖 {p} 欧，原股东持有三分之二的股份，只拿到 {o} 欧，是卖价的 {q}。", share: "公司卖 {p} 欧，投资人改按三分之一分，原股东拿到 {o} 欧，正好三分之二。", note: "每捆 50,000 欧。虚线是只按股份分时应有的捆数。拖动价格，看虚线什么时候填满。" },
@@ -22,7 +22,7 @@ const sentence = (p: number, lang: Lang) => {
   return fill(s.owners < 1 ? L.none : s.byShare ? L.share : L.first, { p: euro(p), o: euro(s.owners), q: pct1(s.owners / p) });
 };
 function render(st: State<P>, lang: Lang): string {
-  const W = st.w, L = labels[lang], p = st.p.price, s = saleSplit(p), top = say([sentence(p, lang), L.note], W), narrow = W < 480;
+  const W = st.w, L = labels[lang], p = st.p.price * 1000, s = saleSplit(p), top = say([sentence(p, lang), L.note], W), narrow = W < 480;
   const bw = narrow ? 31 : 62, bh = narrow ? 19 : 24, gap = narrow ? 3 : 6, y0 = top.bottom + 10, head = narrow ? 66 : 64, base = y0 + head + 18 + 3 * bh, edge = narrow ? 6 : 14, wide = (n: number) => n * bw + (n - 1) * gap;
   // The place of bundle i: rows of `wide`, the lowest row first.
   const place = (cx: number, n: number, i: number) => ({ x: cx - wide(n) / 2 + (i % n) * (bw + gap), y: base - Math.floor(i / n) * bh });
@@ -41,6 +41,6 @@ function render(st: State<P>, lang: Lang): string {
 }
 export default defineFigure({
   name: "sale-piles", title: { en: "The price of the company in bundles of notes", zh: "公司卖出后的钱，一捆一捆分" }, labels,
-  params: { price: { kind: "range", label: { en: "Price of the company (€)", zh: "公司卖出的价格（欧）" }, min: 200_000, max: 1_200_000, default: 300_000, step: 50_000 } },
-  render: (st, lang) => render(st as State<P>, lang), describe: (st, lang) => sentence((st as State<P>).p.price, lang),
+  params: { price: { kind: "range", label: { en: "Price of the company (€ thousand)", zh: "公司卖出的价格（千欧）" }, min: 200, max: 1200, default: 300, step: 50 } },
+  render: (st, lang) => render(st as State<P>, lang), describe: (st, lang) => sentence((st as State<P>).p.price * 1000, lang),
 });
