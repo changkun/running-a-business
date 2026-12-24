@@ -12,11 +12,11 @@ import { para, paraHeight, type Para } from "./lib/scene-3.ts";
 const labels = {
   zh: {
     s: "同一份报价放到德国和瑞典，六条里有三条不能照抄。", note: "画了底色的是要改或要查的，没有底色的两国相同。最危险的是最后一条，照抄模板可能等于没有上限。", de: "给德国客户的报价", se: "给瑞典客户的报价", pen: "整条可能无效。客户损失 50,000 欧，就可能要求赔 50,000 欧。", fix: "改法：写明故意、重大过失、人身伤害除外。", ask: "本书没有核对瑞典的规则，请当地律师看。",
-    k: "语言|增值税|付款期限|每月价格|迟付利息|责任上限", dv: "法律没有要求，问客户|客户自己申报|没有约定时 30 天|100 欧|基准利率加 9 个百分点，另加 40 欧|赔偿以最近 12 个月的费用为上限，共 1,200 欧", sv: "法律没有要求，问客户|客户自己申报|没有约定时 30 天|约 114.5 欧，按价格水平换算，作为起点|参考利率加 8 个百分点|赔偿以最近 12 个月的费用为上限",
+    k: "语言|增值税|付款期限|每月价格|迟付利息|责任上限", dv: "法律没有要求，问客户|客户自己申报|没有约定时 30 天|100 欧|基准利率加 9 个百分点，另加 40 欧|赔偿以最近 12 个月的费用为上限，共 1,200 欧", sv: "法律没有要求，问客户|客户自己申报|没有约定时 30 天|约 114.5 欧，按价格水平换算，作为起点|参考利率加 8 个百分点，另加 450 瑞典克朗|赔偿以最近 12 个月的费用为上限",
   },
   en: {
     s: "Of the six lines of one offer, three cannot be copied between Germany and Sweden.", note: "The shaded lines have to be changed or checked, and the others are the same in both countries. The last is the most dangerous: a copied template may leave you with no limit at all.", de: "Offer to a German customer", se: "Offer to a Swedish customer", pen: "May be void as a whole. A customer who loses 50,000 euros may claim 50,000 euros.", fix: "Change: state that intent, gross negligence and personal injury are not limited.", ask: "This book has not checked the Swedish rules. Ask a local lawyer.",
-    k: "Language|VAT|Payment term|Price a month|Interest on late payment|Limit of liability", dv: "Not set by law, ask the customer|Declared by the customer|30 days if nothing is agreed|100 euros|Base rate plus 9 points, plus 40 euros|Liability is limited to the fees of the last 12 months, 1,200 euros", sv: "Not set by law, ask the customer|Declared by the customer|30 days if nothing is agreed|About 114.5 euros, from the price level|Reference rate plus 8 points|Liability is limited to the fees of the last 12 months",
+    k: "Language|VAT|Payment term|Price a month|Interest on late payment|Limit of liability", dv: "Not set by law, ask the customer|Declared by the customer|30 days if nothing is agreed|100 euros|Base rate plus 9 points, plus 40 euros|Liability is limited to the fees of the last 12 months, 1,200 euros", sv: "Not set by law, ask the customer|Declared by the customer|30 days if nothing is agreed|About 114.5 euros, from the price level|Reference rate plus 8 points, plus 450 Swedish kronor|Liability is limited to the fees of the last 12 months",
   },
 };
 function render(W: number, lang: Lang): string {

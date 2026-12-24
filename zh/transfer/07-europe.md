@@ -109,7 +109,7 @@ synopsis: "欧洲哪些规则统一、哪些要逐国处理：比较德国和瑞
 | 国家 | 没有约定时 | 最长可以约定 | 迟付利息 |
 | --- | --- | --- | --- |
 | 德国 | 到期并收到账单后 30 天自动算迟延（[第 286 条](https://www.gesetze-im-internet.de/bgb/__286.html)） | 超过 60 天要明确约定，且不严重不公（[第 271a 条](https://www.gesetze-im-internet.de/bgb/__271a.html)） | 基准利率加 9 个百分点，另加 40 欧（[第 288 条](https://www.gesetze-im-internet.de/bgb/__288.html)） |
-| 瑞典 | 提出付款要求后 30 天 | 更长要债权人明确同意 | 参考利率加 8 个百分点（[利息法](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/rantelag-1975635_sfs-1975-635/)） |
+| 瑞典 | 提出付款要求后 30 天 | 更长要债权人明确同意 | 参考利率加 8 个百分点（[利息法](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/rantelag-1975635_sfs-1975-635/)），另加 450 瑞典克朗（[催款费用法](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1981739-om-ersattning-for-inkassokostnader_sfs-1981-739/)） |
 | 法国 | 30 天 | 开票后 60 天，或月底加 45 天，不得更长（[政府说明](https://entreprendre.service-public.gouv.fr/vosdroits/F23211)） | 违反期限可处行政罚款 |
 | 英国 | 30 天 | 超过 60 天要对双方公平（[政府说明](https://www.gov.uk/late-commercial-payments-interest-debt-recovery)） | 英格兰银行基准利率加 8% |
 
