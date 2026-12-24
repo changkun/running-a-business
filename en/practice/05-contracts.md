@@ -208,6 +208,12 @@ So the owner puts the terms on the table together:
 
 For the limit on data leaks, the owner first has to ask the insurance company. Suppose that raising the cover to 100,000 euros costs 600 euros more a year. This money is already included in the price of 90 euros.
 
+```{figure}
+//| figure: contract-changes
+//| label: fig-contract-changes
+//| fig-cap: "The contract page after the talks. Each clause gives only the main point and is not wording to copy. Fictional numbers."
+```
+
 ### The result
 
 |  | What the other side first asked for | Terms agreed |
