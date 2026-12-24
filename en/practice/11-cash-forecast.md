@@ -183,7 +183,7 @@ Interest by itself rarely makes a customer hurry. For 10,000 euros paid 45 days 
 
 Payments need an order too. When there is not enough money, do not simply pay whoever presses hardest.
 
-1. **Wages, social security and taxes withheld**. If you pay wages late, you lose employees. If you pay taxes and social security late, managers may be personally liable. In Germany, for example, it is a crime to keep back the employees’ share of social security contributions and not pay it over ([Section 266a of the German Criminal Code (StGB)](https://www.gesetze-im-internet.de/stgb/__266a.html))
+1. **Wages, social security and taxes withheld**. If you pay wages late, you lose employees. If you pay taxes and social security late, managing directors may be personally liable. In Germany, for example, it is a crime to keep back the employees’ share of social security contributions and not pay it over ([Section 266a of the German Criminal Code (StGB)](https://www.gesetze-im-internet.de/stgb/__266a.html))
 2. **Suppliers whose failure for one day would affect customers**, see [+@sec-p-suppliers]
 3. **Loans with collateral or a guarantee**
 4. **Other suppliers**. Get in touch before the due date and propose a new one. It is easier to get agreement by speaking up early than by explaining after a late payment
@@ -212,7 +212,7 @@ Factoring means passing an invoice that is not yet due to another company and re
 | Below the floor in the plan | This week, put off all spending that can wait, and begin collecting debts and raising money |
 | Below zero in the plan | Contact a lawyer and a tax adviser the same day |
 
-The last row allows no delay. When a company cannot pay what is due, its managers may be obliged to file for insolvency within a time limit, and the rules differ from country to country. In Germany the limit is at most three weeks after the company becomes unable to pay; if its assets do not cover its debts and it will probably not be able to carry on through the coming year, it is at most six weeks. These are upper limits, and not waiting periods that may be used in full ([Section 15a of the German Insolvency Code (InsO)](https://www.gesetze-im-internet.de/inso/__15a.html), [Section 19](https://www.gesetze-im-internet.de/inso/__19.html)). Managers of German companies also have to keep watching for developments that could threaten the company’s existence ([Section 1 StaRUG, the act on restructuring companies](https://www.gesetze-im-internet.de/starug/__1.html)). A cash forecast updated every week is a suitable tool for this.
+The last row allows no delay. When a company cannot pay what is due, its managing directors may be obliged to file for insolvency within a time limit, and the rules differ from country to country. In Germany the limit is at most three weeks after the company becomes unable to pay; if its assets do not cover its debts and it will probably not be able to carry on through the coming year, it is at most six weeks. These are upper limits, and not waiting periods that may be used in full ([Section 15a of the German Insolvency Code (InsO)](https://www.gesetze-im-internet.de/inso/__15a.html), [Section 19](https://www.gesetze-im-internet.de/inso/__19.html)). Managing directors of German companies also have to keep watching for developments that could threaten the company’s existence ([Section 1 StaRUG, the act on restructuring companies](https://www.gesetze-im-internet.de/starug/__1.html)). A cash forecast updated every week is a suitable tool for this.
 
 ## Common mistakes
 

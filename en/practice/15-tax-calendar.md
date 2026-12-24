@@ -55,13 +55,13 @@ Dates can only remind you of what is fixed. Filings are missed more often when s
 | Hiring the first employee | Register as an employer, begin to file payroll tax and social security | What has to be done before the first day of work, see [+@sec-p-hiring] |
 | First sale to a customer in another country | Look up the consumption tax and the registration threshold in the customer’s country | Is the customer a business or a private person, and who declares the tax, see [+@sec-t-markets] |
 | Revenue or number of employees goes over a limit | File at different intervals, lose the relief for small businesses, or begin to need an audit | Which limit will be crossed this year, and in which month |
-| Shareholders, managers, address or financial year change | Report to the company register and the tax authority | Within how many days, and is a notary needed |
+| Shareholders, managing directors, address or financial year change | Report to the company register and the tax authority | Within how many days, and is a notary needed |
 | Dividend | First approved annual accounts and a shareholders’ resolution, then the payment | Does withholding tax have to be held back |
 | Accumulated losses come close to half of the registered capital | Some countries require a shareholders’ meeting or special accounts | Where is the limit, and who is responsible for noticing |
 | Money that is due cannot be paid | File for insolvency within the time limit | Ask a lawyer today |
 | The business is closed down | Filings go on as usual until the company is removed from the register | On which day is the last filing due |
 
-Remember above all the two rows on losses of more than half and on money due that cannot be paid. If they are handled wrongly, managers may have to pay compensation out of their own pockets.
+Remember above all the two rows on losses of more than half and on money due that cannot be paid. If they are handled wrongly, managing directors may have to pay compensation out of their own pockets.
 
 ## A worked example: a German UG in 2027
 
@@ -119,7 +119,7 @@ In the same quarter customers pay 15,000 × 3 × 1.19 = 53,550 euros in all. Abo
 
 - **Keeping back profit**: from the net profit of the year, first take off the loss carried forward from the year before; a quarter of the rest goes into a reserve required by law ([section 5a of the GmbHG](https://www.gesetze-im-internet.de/gmbhg/__5a.html)). To take other numbers: with a net profit of 34,000 euros and a loss of 6,000 euros the year before, (34,000 − 6,000) ÷ 4 = 7,000 euros have to be kept, and this part cannot be paid out as a dividend. Once the registered capital has been raised to 25,000 euros, this rule no longer applies
 - **Filing for insolvency**: it must not be delayed, and the latest time is three weeks after the company becomes unable to pay, or six weeks after it becomes overindebted ([section 15a of the InsO](https://www.gesetze-im-internet.de/inso/__15a.html)). Overindebted means that the assets do not cover the debts and that the company is not more likely than not to carry on for the next 12 months. Three and six weeks are upper limits; they are not a waiting period that may be used in full
-- **Money paid out at this time**: if a manager goes on making payments after the company has become unable to pay or overindebted, the manager may have to pay them back to the company personally, unless the payments meet the standard of a careful manager ([section 15b of the InsO](https://www.gesetze-im-internet.de/inso/__15b.html)). When a UG is about to become unable to pay, a shareholders’ meeting also has to be called at once
+- **Money paid out at this time**: if a managing director goes on making payments after the company has become unable to pay or overindebted, the managing director may have to pay them back to the company personally, unless the payments meet the standard of a careful managing director ([section 15b of the InsO](https://www.gesetze-im-internet.de/inso/__15b.html)). When a UG is about to become unable to pay, a shareholders’ meeting also has to be called at once
 
 The first rule applies only to the UG. The other two apply to the GmbH as well, except that for a GmbH the limit for calling a shareholders’ meeting is the loss of half of the registered capital ([section 49 of the GmbHG](https://www.gesetze-im-internet.de/gmbhg/__49.html)).
 
@@ -235,6 +235,6 @@ Events:
 | Hiring |  |  |  |
 | Entering a new country |  |  |  |
 | Going over a limit for revenue or number of employees |  |  |  |
-| Change of shareholders, managers or address |  |  |  |
+| Change of shareholders, managing directors or address |  |  |  |
 
 **Done when**: every filing of the year has a date, one person responsible and an expected amount, and your tax adviser has checked the list. The taxes due in the next 90 days are in the cash forecast, and the money collected and held back for others is in a separate account.
