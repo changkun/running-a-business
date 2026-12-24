@@ -17,6 +17,8 @@ export default defineBook({
   original: "zh",
   cover: "src/cover.ts",
   css: ["src/styles/book-extra.css"],
+  // The subtitle on the preview image keeps to one line, as on the landing page.
+  ogCss: { en: ".bc-sub { max-width: none; white-space: nowrap; }" },
   titleNumber: true,
   math: { mark: 24 },
   tables: { keep: 8 },
