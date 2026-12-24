@@ -34,7 +34,7 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 数据来自 [Bitkom 2026 年半年报告](https://www.bitkom.org/sites/main/files/2026-08/bitkom-studienbericht-halbjahreskonjunktur-2026.pdf)。欧盟和英国合计约 18.5%，中国和日本合计约 15.5%。图中没有单列韩国、加拿大和东南亚，按分类它们应在“其余地区”里。印度的份额只有 2.6%，但增长 10.1%，仅次于美国。
 
-东南亚可以参考另一个口径：2026 年数字经济交易额预计为 3,680 亿美元，增长 17%（[e-Conomy SEA 2026](https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf)）。这是十个国家的电商、出行等交易额，不包括企业买软件的钱，不能与上图直接比较。
+东南亚只查到消费者线上交易额的估计，口径不同，不能与上图比较，见 @sec-t-sea。
 
 这些数字说明整个行业的规模，不能代替对自己细分市场的估算。你要数的是符合条件的客户有多少家。
 
@@ -92,17 +92,19 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 | 现在花的钱 | 3 | 3 | 还不知道，两国都给中间分 |
 | 合计 | 19 | 20 |  |
 
-两国只差 1 分，总分不能决定先后。真正有区别的是介绍人：公司现在就能在新加坡约到访谈。所以先在新加坡做 5 次访谈，同时在美国找介绍人，再做 5 次。最后一行“现在花的钱”是访谈的第一个问题。
+两国只差 1 分，总分不能决定先后。差别最大的是介绍人：公司现在就能在新加坡约到访谈。所以先在新加坡做 5 次访谈，同时在美国找介绍人，再做 5 次。最后一行“现在花的钱”是访谈的第一个问题。
 
 ### 进入一个国家要多少客户才值得
 
 设进入一个国家要一次性支付 9,000 欧，用于翻译、合同和税务咨询，此后每月多付 1,500 欧，用于当地顾问和支持。这两个数字是假设，要换成你自己的报价。
 
-- 不计流失，每月多付的 1,500 欧需要 1,500 ÷ 70 = 22 个客户来覆盖
-- 按案例 1 的数字计入流失，每个客户只剩 42 欧，需要 1,500 ÷ 42 = 36 个客户
+- 不计流失，每月多付的 1,500 欧需要 1,500 ÷ 70 = 21.4，也就是 22 个客户来覆盖
+- 按案例 1 的数字计入流失，每个客户只剩 42 欧，需要 1,500 ÷ 42 = 35.7，也就是 36 个客户
 - 第一年一共要付 9,000 + 12 × 1,500 = 27,000 欧
 
-36 个客户是这个国家单独要达到的数字，不能和本国的客户合在一起算。写不出 36 个以上符合条件的名字，就先不要进入。
+36 个客户是这个国家单独要达到的数字，不能和本国的客户合在一起算。它只够付每月的 1,500 欧，一次性的 9,000 欧还要另外赚回。
+
+名单要比 36 长得多，因为大多数联系不会成交。30 个名字足够做访谈和试探；付固定成本之前，先用试探得到的成交比例，算出要联系多少家才有 36 个客户。列不出这么多家，就不要付。
 
 试探阶段不需要付全部固定成本。可以先写下上限，例如 3,000 欧现金和 40 小时，时间按每小时 50 欧计算，一共 5,000 欧。用完仍没有客户付款，就停止。
 
@@ -132,16 +134,10 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 增值税和销售税通常看客户在哪里，不看公司在哪里。先问两个问题：客户是企业还是个人，客户有没有在当地登记增值税。
 
-| 客户 | 通常怎么处理 | 所以怎么做 |
-| --- | --- | --- |
-| 另一个欧盟国家的企业，有有效增值税号 | 由买方申报增值税（[欧盟说明](https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm)） | 核对税号，在发票上注明由买方申报 |
-| 欧盟国家的个人 | 按客户所在国税率收取，可以集中申报（[一站式申报](https://vat-one-stop-shop.ec.europa.eu/index_en)） | 结账页收集客户所在国，按国家算税 |
-| 美国客户 | 各州规则不同。在一个州的年销售额超过门槛，多数州是 100,000 美元，就可能要登记并收税，企业客户也不自动免税（[各州清单](https://www.streamlinedsalestax.org/for-businesses/remote-seller-faqs/remote-seller-state-guidance)） | 按州记录销售额和订单数 |
-| 其他国家 | 多数按客户所在地征收，逐国核对 | 用下面的总表 |
+- **已登记的企业**，多数国家由买方申报，这叫反向征收：卖方开不含税的发票，买方自己把税报给税务机关。你要核对并保存对方的登记号，在发票上注明由买方申报（[欧盟说明](https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm)）
+- **个人和未登记的企业**，多数国家由卖方收税并申报。结账页要收集客户所在的国家。卖给欧盟各国的个人，可以在一个国家集中申报（[一站式申报](https://vat-one-stop-shop.ec.europa.eu/index_en)）
 
-由买方申报的做法叫反向征收：卖方开不含税的发票，买方自己把税报给税务机关。对卖方最省事，前提是保存对方登记号的证明。
-
-记住四个例外：美国没有“企业买方自动申报”的规则；马来西亚对企业和个人都由卖方收；日本把网站上谁都能买的软件当作面向消费者；中国和越南由买方在付款时代扣。
+有四个例外：美国对企业买方也要收税，要按州记录销售额和订单数（[各州清单](https://www.streamlinedsalestax.org/for-businesses/remote-seller-faqs/remote-seller-state-guidance)）；马来西亚对企业和个人都由卖方收；日本把网站上谁都能买的软件当作面向消费者；中国和越南由买方在付款时代扣。
 
 ### 各国的税率和登记
 
@@ -149,7 +145,7 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 | 国家 | 税率 | 已登记的企业客户 | 个人或未登记的客户 | 外国卖方何时登记 |
 | --- | --- | --- | --- | --- |
-| 欧盟 | 标准税率 17% 到 27%（[税率表](https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm)） | 买方申报 | 卖方收，按客户所在国税率 | 欧盟外的卖方没有免登记的金额；欧盟内的小卖方每年 10,000 欧以下可以用本国税率 |
+| 欧盟 | 标准税率 17% 到 27%（[税率表](https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm)） | 买方申报 | 卖方收，按客户所在国税率 | 欧盟外的卖方没有免登记的金额；欧盟内的小卖方，跨境卖给个人合计每年 10,000 欧以下可以用本国税率 |
 | 英国 | 20%（[英国税务局](https://www.gov.uk/guidance/vat-place-of-supply-of-services-notice-741a)） | 买方申报 | 卖方收 | 没有门槛（[登记规则](https://www.gov.uk/register-for-vat)） |
 | 美国 | 各州不同 | 卖方收，除非有免税或转售证明 | 卖方收 | 多数州 100,000 美元，见 @sec-t-na |
 | 加拿大 | 联邦 5%，部分省合并后 13% 到 15%（[PwC](https://taxsummaries.pwc.com/canada/corporate/other-taxes)） | 不收，凭对方登记号 | 卖方收 | 任意 12 个月 30,000 加元（[加拿大税务局](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/digital-economy-gsthst/find-out-need-register/cross-border-threshold-amounts.html)） |
@@ -191,35 +187,36 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 ## 开发邮件：能不能先联系 {#sec-t-markets-email}
 
-开发邮件是给没有来往的公司发推销邮件。这类规则决定获客渠道，从而决定获客成本。它通常看收件人在哪里，不看发件人在哪里。截至 2026 年 12 月：
+开发邮件是给没有来往的公司发推销邮件。这类规则决定获客渠道，从而决定获客成本。它通常看收件人在哪里，发件人所在国的规则也可能同时适用。截至 2026 年 12 月：
 
-| 经济体 | 国家 | 是否需要事先同意 | 主要要求 | 来源 |
-| --- | --- | --- | --- | --- |
-| 北美 | 美国 | 不需要，企业之间也适用同一部法律 | 发件人信息真实，写明邮寄地址，提供退订并在 10 个工作日内处理 | [联邦贸易委员会](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) |
-| 北美 | 加拿大 | 需要，可以是默示同意 | 对方自己公开了邮箱、没有声明拒收，内容与其职务有关。名录网站上的地址不算 | [政府说明](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en/node/7)、[Torys 对判决的说明](https://www.torys.com/en/our-latest-thinking/publications/2020/06/fca-confirms-casl-is-constitutional-but-limits-business-communications-exemption) |
-| 欧洲 | 英国 | 发给公司时不需要 | 个体经营者和没有法人资格的合伙按个人处理，需要同意 | PECR [第 22 条](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22)、[第 2 条](https://www.legislation.gov.uk/uksi/2003/2426/regulation/2) |
-| 欧洲 | 瑞典 | 发给公司时不需要，发给自然人需要 | 每封都要有可以要求停止的有效地址，发给公司也一样 | [营销法第 19、20 条](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/marknadsforingslag-2008486_sfs-2008-486/) |
-| 欧洲 | 法国 | 发给专业人士不需要 | 内容与对方职业有关，事先告知用途，能简单、免费地反对 | [CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique) |
-| 欧洲 | 德国 | 需要明确同意，企业也一样 | 当地商会认为平台私信也需要；打给企业的电话至少要能推定对方同意 | [反不正当竞争法第 7 条](https://www.gesetze-im-internet.de/uwg_2004/__7.html)、[斯图加特工商会](https://www.ihk.de/stuttgart/f%C3%BCr-unternehmen/recht-und-steuern/wettbewerbsrecht/richtig-werben/was-ist-erlaubt-684868) |
-| 东亚 | 日本 | 需要，有例外 | 按规定公开了邮箱的企业是例外；必须写明发件人，对方拒绝后停止 | [总务省法条英译](https://www.soumu.go.jp/main_sosiki/joho_tsusin/eng/Resources/laws/Specified-E-mail-index.pdf) |
-| 东亚 | 韩国 | 需要明确同意 | 从交易中直接取得联系方式的客户，可以在规定期限内收到同类产品的广告 | [信息通信网法第 50 条](https://www.law.go.kr/LSW/lsBdyPrint.do?joNo=0050%3A00&chrClsCd=010201&efYd=20150421&lsiSeq=167388) |
-| 东亚 | 中国 | 需要明确同意 | 标题前注明“广告”或“AD”，提供拒收方式 | [互联网电子邮件服务管理办法第 13、14 条](https://ocac.pku.edu.cn/gzzd/gjzcfg/121574.htm) |
-| 东南亚 | 新加坡 | 不需要 | 批量发送时标题加 `<ADV>`，并提供退订。批量指同类内容 24 小时超过 100 封，30 天超过 1,000 封，或一年超过 10,000 封 | [垃圾邮件控制法](https://sso.agc.gov.sg/Act/SCA2007)、[IMDA](https://www.imda.gov.sg/infocomm-regulation-and-guides/unsolicited-communications/best-practices-for-organisations) |
-| 东南亚 | 马来西亚 | 禁令已经立法，没有查到生效日期 | 先按需要同意准备 | [The Vibes 报道](https://www.thevibes.com/articles/news/111509/mcmc-opens-public-consultation-on-proposed-anti-spam-regulatory-framework) |
-| 东南亚 | 越南 | 需要明确同意 | 广告邮件要加标识，并提供退订 | [Tilleke](https://www.tilleke.com/insights/vietnams-new-decree-91-sets-out-stricter-anti-spam-regulations/) |
-| 东南亚 | 印度尼西亚 | 没有查到专门的邮件规则 | 用到个人数据时先按需要同意准备 | 向当地律师确认 |
-| 其他 | 印度 | 没有查到专门的邮件规则 | 本人自己公开的数据不受数据保护法约束，其他数据要有同意或法定用途 | [数字个人数据保护法第 3、4 条](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) |
-| 其他 | 澳大利亚 | 需要，可以推定 | 对方的职务邮箱明显公开，没有声明拒收，内容与其职务有关 | [Spam Act 2003 附表二](https://www.legislation.gov.au/C2004A01214/latest/text) |
-| 其他 | 阿联酋 | 按需要同意处理 | 电信监管机构的政策以事先同意为原则 | [Al Tamimi，2010 年](https://www.mondaq.com/telecoms-mobile-cable-communications/111212/new-electronic-marketing-consent-regime-for-the-uae) |
-| 其他 | 沙特阿拉伯 | 需要 | 现行条例对已有往来的人有例外，2026 年 10 月的草案打算取消 | [Clyde & Co](https://www.clydeco.com/en/insights/2026/10/sdaia-publishes-draft-amendments-to-the-pdpl) |
-| 其他 | 巴西 | 没有查到专门的邮件法 | 可以用“正当利益”作依据，但只用必要的数据，并尊重对方的合理期待 | [数据保护法第 7、10 条](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) |
-| 其他 | 墨西哥 | 没有查到专门的同意规则 | 广告要写明供应商；已登记拒收的消费者不得再发 | [消费者保护法第 17、18 条](https://docs.mexico.justia.com/federales/ley_federal_de_proteccion_al_consumidor.pdf) |
+| 国家 | 是否需要事先同意 | 主要要求 | 来源 |
+| --- | --- | --- | --- |
+| 美国 | 不需要，企业之间也适用同一部法律 | 写明是广告，发件人信息真实，写明邮寄地址，提供退订并在 10 个工作日内处理 | [联邦贸易委员会](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) |
+| 加拿大 | 需要，可以是默示同意 | 对方自己公开了邮箱、没有声明拒收，内容与其职务有关。名录网站上的地址不算 | [政府说明](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en/node/7)、[Torys 对判决的说明](https://www.torys.com/en/our-latest-thinking/publications/2020/06/fca-confirms-casl-is-constitutional-but-limits-business-communications-exemption) |
+| 英国 | 发给公司时不需要 | 个体经营者和没有法人资格的合伙按个人处理，需要同意 | PECR [第 22 条](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22)、[第 2 条](https://www.legislation.gov.uk/uksi/2003/2426/regulation/2) |
+| 瑞典 | 发给公司时不需要，发给自然人需要 | 每封都要有可以要求停止的有效地址，发给公司也一样 | [营销法第 19、20 条](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/marknadsforingslag-2008486_sfs-2008-486/) |
+| 法国 | 发给专业人士不需要 | 内容与对方职业有关，事先告知用途，能简单、免费地反对。info@ 这类公司公用地址不受这些要求限制 | [CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique) |
+| 德国 | 需要明确同意，企业也一样 | 已成交的客户有一项窄的例外。当地商会认为平台私信也需要；打给企业的电话至少要能推定对方同意 | [反不正当竞争法第 7 条](https://www.gesetze-im-internet.de/uwg_2004/__7.html)、[斯图加特工商会](https://www.ihk.de/stuttgart/f%C3%BCr-unternehmen/recht-und-steuern/wettbewerbsrecht/richtig-werben/was-ist-erlaubt-684868) |
+| 日本 | 需要，有例外 | 按规定公开了邮箱的企业是例外；必须写明发件人，对方拒绝后停止 | [总务省法条英译](https://www.soumu.go.jp/main_sosiki/joho_tsusin/eng/Resources/laws/Specified-E-mail-index.pdf) |
+| 韩国 | 需要明确同意 | 从交易中直接取得联系方式的客户，可以在规定期限内收到同类产品的广告 | [信息通信网法第 50 条](https://www.law.go.kr/LSW/lsBdyPrint.do?joNo=0050%3A00&chrClsCd=010201&efYd=20150421&lsiSeq=167388) |
+| 中国 | 需要明确同意 | 标题前注明“广告”或“AD”，提供拒收方式 | [互联网电子邮件服务管理办法第 13、14 条](https://ocac.pku.edu.cn/gzzd/gjzcfg/121574.htm) |
+| 新加坡 | 不需要 | 批量发送时标题加 `<ADV>`，并提供退订。批量指同类内容 24 小时超过 100 封，30 天超过 1,000 封，或一年超过 10,000 封 | [垃圾邮件控制法](https://sso.agc.gov.sg/Act/SCA2007)、[IMDA](https://www.imda.gov.sg/infocomm-regulation-and-guides/unsolicited-communications/best-practices-for-organisations) |
+| 马来西亚 | 禁令已经立法，没有查到生效日期 | 先按需要同意准备 | [The Vibes 报道](https://www.thevibes.com/articles/news/111509/mcmc-opens-public-consultation-on-proposed-anti-spam-regulatory-framework) |
+| 越南 | 需要明确同意 | 广告邮件要加标识，并提供退订 | [Tilleke](https://www.tilleke.com/insights/vietnams-new-decree-91-sets-out-stricter-anti-spam-regulations/) |
+| 印度尼西亚 | 没有查到专门的邮件规则 | 用到个人数据时先按需要同意准备 | 向当地律师确认 |
+| 印度 | 没有查到专门的邮件规则 | 本人自己公开的数据不受数据保护法约束，其他数据要有同意或法定用途 | [数字个人数据保护法第 3、4 条](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) |
+| 澳大利亚 | 需要，可以推定 | 对方的职务邮箱明显公开，没有声明拒收，内容与其职务有关 | [Spam Act 2003 附表二](https://www.legislation.gov.au/C2004A01214/latest/text) |
+| 阿联酋 | 按需要同意处理 | 电信监管机构的政策以事先同意为原则 | [Al Tamimi，2010 年](https://www.mondaq.com/telecoms-mobile-cable-communications/111212/new-electronic-marketing-consent-regime-for-the-uae) |
+| 沙特阿拉伯 | 需要 | 现行条例对已有往来的人有例外；2026 年 10 月的草案要求，对这些人也要能证明有效的同意 | [Clyde & Co](https://www.clydeco.com/en/insights/2026/10/sdaia-publishes-draft-amendments-to-the-pdpl) |
+| 巴西 | 没有查到专门的邮件法 | 可以用“正当利益”作依据，但只用必要的数据，并尊重对方的合理期待 | [数据保护法第 7、10 条](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) |
+| 墨西哥 | 没有查到专门的同意规则 | 广告要写明供应商；已登记拒收的消费者不得再发 | [消费者保护法第 17、18 条](https://docs.mexico.justia.com/federales/ley_federal_de_proteccion_al_consumidor.pdf) |
 
-用这张表做三个决定：
+用这张表把国家分成四类：
 
 - **可以先联系的国家**，美国、新加坡、英国和瑞典的公司地址，以及法国的职务邮箱：把逐个写信作为第一个渠道，每封都给出退订方式
 - **对方公开了职务邮箱才能联系的国家**，加拿大、日本、澳大利亚：从对方自己的网站取地址，保存网页截图、日期和网址。买来的名单不能用
 - **先取得同意的国家**，德国、韩国、中国、越南、阿联酋、沙特阿拉伯，马来西亚也按此准备：预算要放在介绍、活动和内容上，获客成本按这些渠道重新估计
+- **没有查到专门规则的国家**，印度、印度尼西亚、巴西、墨西哥：先问当地律师“给没有来往的公司写推销邮件，要不要事先同意”。得到答案之前，靠介绍和活动
 
 邮件规则之外还有一层。`zhang@公司名` 这样的地址能认出具体的人，属于个人数据。邮件规则允许你发，收集和保存这个地址仍要符合数据保护规则。销售过程本身见[+@sec-p-sales]。
 
@@ -233,17 +230,19 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 | 方式 | 哪些国家承认 | 什么时候用 |
 | --- | --- | --- |
-| 法院判决 | 2019 年《海牙判决公约》在欧盟和英国之间已经生效。美国只签了字，中国、日本、韩国、新加坡和印度不在表上（[缔约表](https://www.hcch.net/en/instruments/conventions/status-table/?cid=137)，2026 年 12 月） | 双方都在承认范围内 |
+| 法院判决 | 同在一项海牙公约里的国家，见表下的说明 | 双方都在同一公约范围内 |
 | 仲裁裁决，由双方选定的仲裁员作出 | 1958 年《纽约公约》有 172 个缔约方，本书写到的国家都在内（[缔约表](https://www.newyorkconvention.org/contracting-states)） | 金额大，对方在公约国 |
 | 不靠诉讼 | 任何国家 | 金额小 |
 
-第三行对小公司最重要。一年 1,200 欧的合同，去国外打官司或仲裁的费用会远远超过欠款。这时应该用收款条件来保护自己：预付年费，逾期若干天后暂停服务，不续约就停止访问。
+海牙公约有两项，以下是 2026 年 12 月的情况。合同写明只由某国法院管辖时，看 2005 年《选择法院公约》：在欧盟、英国、新加坡和墨西哥等地生效，中国和美国只签了字（[缔约表](https://www.hcch.net/en/instruments/conventions/status-table/?cid=98)）。没有这样约定时，看 2019 年《判决公约》：在欧盟和英国之间生效，美国只签了字，中国、日本、韩国、新加坡和印度不在表上（[缔约表](https://www.hcch.net/en/instruments/conventions/status-table/?cid=137)）。
+
+表中最后一行对小公司最重要。一年 1,200 欧的合同，去国外打官司或仲裁的费用会远远超过欠款。这时应该用收款条件来保护自己：预付年费，逾期若干天后暂停服务，不续约就停止访问。
 
 合同还要写清币种、价格是否含税、扣税由谁承担、付款期限和责任上限。责任上限是合同约定的最高赔偿金额，它在不同国家的效力差别很大，见 @sec-t-na 和 @sec-t-europe。合同模板怎样准备，见[+@sec-p-contracts]。
 
 ## 数据保护：数据放在哪里，谁能看 {#sec-t-markets-data}
 
-软件里只要有客户员工或客户的客户的姓名、邮箱，就在处理个人数据。它影响两件事：客户的采购部门会不会放行，以及你能不能用某个国家的团队和云服务。
+软件里只要有客户的员工或顾客的姓名、邮箱，就在处理个人数据。它影响两件事：客户的采购部门会不会放行，以及你能不能用某个国家的团队和云服务。
 
 欧盟的 GDPR 适用范围最广，先按它准备：
 
@@ -264,7 +263,7 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 用客户的货币报价，客户容易比较，汇率的风险由你承担。用自己的货币报价，风险转给客户，也多一个不买的理由。
 
-汇率能改变多少，可以看真实的数字。按欧洲央行的参考汇率，1 欧等于 1.0198 美元（2025 年 1 月 13 日）、1.1974 美元（2026 年 1 月 28 日）和 1.0678 美元（2026 年 12 月 23 日）（[欧洲央行](https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A)）。这三天分别是 2025 年的最低点，以及 2026 年到 12 月 24 日为止的最高点和最低点。
+汇率能改变多少，可以看真实的数字。按欧洲央行的参考汇率，1 欧等于 1.0198 美元（2025 年 1 月 13 日）、1.1974 美元（2026 年 1 月 28 日）和 1.0678 美元（2026 年 12 月 23 日）（[欧洲央行](https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A)）。第一个是 2025 年的最低点，后两个是 2026 年到 12 月 24 日为止的最高点和最低点。
 
 一份每年 1,200 美元的合同，变动成本每月 30 欧：
 
@@ -287,16 +286,7 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 
 ### 当地怎样付款
 
-付款方式不合当地习惯，客户可能在最后一步放弃。下表只列要查什么，细节在各地区的章里。
-
-| 地区 | 除了信用卡，还要准备 |
-| --- | --- |
-| 美国 | 银行账户之间的 ACH 转账 |
-| 德国 | 发票加银行转账，或 SEPA 直接扣款 |
-| 东亚 | 账单加银行转账；中国客户常要求当地发票 |
-| 印度尼西亚 | 二维码支付 QRIS、本地转账 |
-| 印度 | UPI；自动扣款有金额上限 |
-| 巴西 | Pix |
+付款方式不合当地习惯，客户可能在最后一步放弃。除了信用卡，美国常用银行账户之间的 ACH 转账；德国常用发票加转账，或 SEPA 直接扣款；东亚常用账单加转账，中国客户还常要当地发票；印度尼西亚有二维码支付 QRIS，印度有 UPI，巴西有 Pix。细节在各地区的章里。
 
 付款期限也要重算进现金预测。如果当地企业平均 63 天才付款，月费 500 欧的一个客户任何时候都欠你约 500 × 12 ÷ 365 × 63 = 1,036 欧。预付年费可以消除这笔占用。做法见[+@sec-p-cash]。
 
@@ -305,9 +295,11 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 | 阶段 | 做什么 | 什么时候进入下一阶段 |
 | --- | --- | --- |
 | 1 访谈 | 两国各 5 次，查联系规则和许可 | 至少一国听到同样的问题，也有人采取行动 |
-| 2 远程销售 | 从本国签约，合同写清税和币种，只卖给已登记的企业 | 有客户付款，并按时续约 |
-| 3 补齐手续 | 登记消费税，签数据处理协议，准备当地付款方式 | 客户数接近该国的保本数 |
+| 2 远程销售 | 从本国签约，合同写清税和币种，签数据处理协议，先卖给已登记的企业 | 有客户付款，并按时续约 |
+| 3 补齐手续 | 登记消费税，准备当地付款方式 | 客户数接近该国的保本数 |
 | 4 设公司或雇人 | 注册当地公司，招第一名员工 | 大客户、雇佣或许可确实要求 |
+
+登记消费税以法律的门槛为准，达到时不论在哪个阶段都要先办。只卖给已登记的企业，在美国和马来西亚也不能免去这项义务，在日本还要看是不是逐家签约。
 
 多数国家不要求先设公司才能向企业客户卖软件，但有例外：日本对持续交易的外国公司有登记要求，中国的一部分软件服务要许可。所以第 1 阶段就要查清。
 
@@ -316,9 +308,7 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 | 错误 | 后果 | 正确做法 |
 | --- | --- | --- |
 | 按行业总规模选国家 | 选中最大的市场，却列不出一个客户 | 先数能联系到的具体客户 |
-| 同时进入四五个国家 | 每国都不到保本数，固定成本加倍 | 一次两个国家，先访谈再选一个 |
-| 换了国家，也换了客户类型 | 不知道结果不同是哪个原因 | 客户类型保持不变 |
-| 报价不写是否含税 | 到手少 6% 到 20% | 写明不含税，扣税由付款方承担 |
+| 同时进入四五个国家 | 每国都不到保本数，固定成本却要付四五份 | 一次两个国家，先访谈再选一个 |
 | 把代收的税当作收入 | 申报日付不出 | 单独存放，见 @sec-p-cash |
 | 先翻译全部材料 | 花了钱才知道客户接受英语 | 先在访谈里问 |
 
@@ -345,6 +335,6 @@ synopsis: "换一个国家卖同样的产品，哪些做法要改：用排除、
 1. **到手 1,920 美元，应报 3,000 美元**。2,400 × 0.8 = 1,920；2,400 ÷ 0.8 = 3,000。报价之前先问税务顾问两件事：这笔付款是否属于要扣税的种类，两国的税收协定能否降低税率。
 2. **先去乙国访谈，但要先检查数量够不够**。36 个客户才能覆盖每月多付的 1,500 欧，占乙国 200 家的 18%。这个比例很高，所以乙国适合用来验证，不一定适合长期投入。甲国只需要 1.2%，但一个客户都联系不到时，这个比例没有意义。合理的安排是在乙国做访谈和第一批销售，同时在甲国找介绍人。
 3. **总收入下降 4%，毛利下降约 5.7%**。收入从 100 降到 96，成本仍是 30，毛利从 70 降到 66。4 ÷ 70 = 5.7%。
-4. **只有美国的可以，而且要给出退订方式和真实的邮寄地址**。德国需要对方事先明确同意，买来的名单不能证明同意。加拿大只有对方自己公开的职务邮箱才算默示同意，第三方的名单不算。姓名和邮箱是个人数据；公司设在欧盟时，保存美国人的名单也要符合 GDPR。
+4. **只有美国的可以，而且要写明是广告，给出退订方式和真实的邮寄地址**。德国需要对方事先明确同意，买来的名单不能证明同意。加拿大只有对方自己公开的职务邮箱才算默示同意，第三方的名单不算。姓名和邮箱是个人数据；公司设在欧盟时，保存美国人的名单也要符合 GDPR。
 
 **完成标志**：你写下了两个候选国家和选它们的依据，算出了每国的保本客户数和一份报价的到手金额，并写明最多花多少钱、到哪一天、看到什么结果就停止。同一款软件进入两个国家的例子见[+@sec-c-germany-sweden]。
