@@ -32,6 +32,12 @@ As of December 2026:
 
 The price level says what percentage of the American price the same basket of goods costs locally. Software that sells for 100 dollars in the United States would, converted at this ratio, cost about 65 dollars in Japan, about 57 dollars in South Korea and about 47 dollars in China. It is an average for the whole economy. It can only serve as a starting point before the interviews, not as the price customers are willing to pay.
 
+```{figure}
+//| figure: three-counters
+//| label: fig-three-counters
+//| fig-cap: "What to have ready before the first sale when selling software to the three countries from abroad. As of December 2026; the details are in the sections on each country below."
+```
+
 ## Who sells: you or a partner {#sec-t-eastasia-partner}
 
 A local partner can be a reseller, a systems integrator, or a software company that already serves the same type of customer. It brings the language, the customer relationships and the licenses, and takes part of the revenue in return.
