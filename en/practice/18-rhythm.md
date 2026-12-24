@@ -182,6 +182,12 @@ If you look only at the result, the conclusion is “raising the price was right
 
 So the conclusion reads: “The way we decided was sound. The result was better than expected, and part of that was luck. Next time we can’t assume that the competitor will raise its price too.”
 
+```{figure}
+//| figure: decision-page
+//| label: fig-decision-page
+//| fig-cap: "Some entries of the decision record, written on March 1, with remarks added on July 1. Fictional numbers."
+```
+
 This sentence is more useful than “it was right”, because it changes what you do the next time.
 
 ## Tell judgment from luck
