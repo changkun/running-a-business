@@ -1,0 +1,75 @@
+# 中文版的结构。每一类章节单独编号（src/hooks.ts, kinds）；每章的 front matter 写明状态。
+title: 企业经营
+subtitle: 原理、实践与案例
+author: 欧长坤
+url: https://changkun.de/running-a-business/
+front:
+  - index.md
+  - preface.md
+parts:
+  - id: principles
+    title: "原理"
+    intro: principles/index.md
+    chapters:
+      - principles/00-basics.md
+      - principles/01-value.md
+      - principles/02-competition.md
+      - principles/03-unit-economics.md
+      - principles/04-fixed-cost.md
+      - principles/05-accounting.md
+      - principles/06-cash.md
+      - principles/07-capital.md
+      - principles/08-uncertainty.md
+      - principles/09-incentives.md
+  - id: practice
+    title: "实践与迁移"
+    intro: practice/index.md
+    chapters:
+      - practice/01-positioning.md
+      - practice/02-pricing.md
+      - practice/03-marketing.md
+      - practice/04-sales.md
+      - practice/05-contracts.md
+      - practice/06-product.md
+      - practice/07-delivery.md
+      - practice/08-retention.md
+      - practice/09-suppliers.md
+      - practice/10-unit-economics.md
+      - practice/11-cash-forecast.md
+      - practice/12-bookkeeping.md
+      - practice/13-budget.md
+      - practice/14-financing.md
+      - practice/15-tax-calendar.md
+      - practice/16-hiring.md
+      - practice/17-delegation.md
+      - practice/18-rhythm.md
+      - practice/19-risk.md
+      - practice/20-reading-reports.md
+      - practice/21-exit.md
+      - transfer/01-method.md
+      - transfer/02-midsize.md
+      - transfer/03-large.md
+      - transfer/04-industries.md
+      - transfer/05-markets.md
+      - transfer/06-north-america.md
+      - transfer/07-europe.md
+      - transfer/08-east-asia.md
+      - transfer/09-southeast-asia.md
+      - transfer/10-other-regions.md
+      - transfer/11-ai.md
+  - id: cases
+    title: "案例"
+    intro: cases/index.md
+    chapters:
+      - cases/01-subscription.md
+      - cases/02-documents.md
+      - cases/03-germany-sweden.md
+      - cases/04-anthropic.md
+      - cases/05-costco.md
+      - cases/06-northvolt.md
+      - cases/07-wirecard.md
+      - cases/08-plausible.md
+back:
+  - appendix/metrics.md
+  - appendix/terms.md
+  - changelog.md

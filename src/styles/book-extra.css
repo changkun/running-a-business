@@ -1,0 +1,92 @@
+/* What this book adds to the engine's stylesheet. */
+
+/* The landing page: room between the cover block and the text that follows it. */
+.cover-top { margin-bottom: 1.6em; }
+/* The cover's subtitle keeps to one line, above the drawing. */
+.bc-sub { max-width: none !important; white-space: nowrap; }
+
+/* On a phone the engine lets the name of a figure's control wrap; beside a menu it is one
+   word or two and stays whole. */
+.fig-ctl:has(select) .fig-ctl-name { white-space: nowrap; flex-shrink: 0; }
+
+/* Lines of text. No heading, contents entry, caption or paragraph ends in a line of one
+   character (tools/lastline.ts measures it): running text avoids a short last line, and
+   short texts that wrap (headings, entries of a contents list, captions, labels) are set
+   in lines of about equal length. */
+body { text-wrap: pretty; }
+h1, h2, h3, h4, h5, caption, th, summary, .book-subtitle,
+.nav-title, .nav-part-link, .toc a, .book-toc a > span, .bt-part h3, .xref-title, .path-who,
+.callout-title, .fig-hint { text-wrap: balance; }
+
+figcaption { text-wrap: pretty; }
+/* Set by the build (src/hooks.ts, lines): a block's last characters, and a short table
+   cell, which stays on one line also where a trace table's columns may wrap. */
+.nb, .cell-short { white-space: nowrap !important; }
+
+/* A phrase of a Chinese title (src/hooks.ts, lines): it goes to the next line whole,
+   and breaks inside only when it is longer than the line. */
+.ph { display: inline-block; max-width: 100%; }
+
+/* A source page's title is a file's path: on a phone it is set smaller, so it breaks at
+   a slash and not inside the file's name. */
+@media (max-width: 440px) {
+  .source-title { font-size: 1rem !important; }
+  .source-title code { overflow-wrap: break-word; }
+}
+
+/* A part page's chapter list: a title that wraps continues under its first line, beside
+   the number, as the chapter's summary below it does. */
+.part-chapters a { display: flex; }
+.part-ch-num { flex: none; width: 1.75em; min-width: 0; }
+.part-ch-title { text-wrap: balance; }
+.part-chapters p { margin-top: 5px !important; }
+
+/* The contents of the landing page: the columns stand further apart than the lines of
+   one entry, and an entry that wraps keeps its lines closer together than two entries. */
+.book-toc { column-gap: 44px; line-height: 1.28; }
+.bt-part { margin-bottom: 20px; }
+.bt-part h3 { margin-bottom: 6px; }
+.bt-part li a { padding: 3.5px 0; gap: 9px; }
+
+/* A table of terms, dates or functions: the first column, which names the row, keeps
+   its words on one line where it can and the other columns take the rest. */
+.table-wrap td:first-child { min-width: 5.5em; }
+/* On a phone a table of four columns still shows whole: smaller text, closer columns,
+   and cells that may break anywhere. */
+@media (max-width: 480px) {
+  .table-wrap table { font-size: 13px; }
+  .table-wrap :is(th, td) { padding-inline: 5px; }
+  .table-wrap :is(th, td):first-child { min-width: 4em; padding-left: 0; }
+  .table-wrap :is(th, td):last-child { padding-right: 0; }
+  .table-wrap .cell-short { white-space: normal !important; }
+}
+
+/* The preface above the parts in the landing page's contents, and the closing pages
+   below them, set like a part's heading. */
+.toc-frame { margin: 0 0 14px !important; font: 600 14px/1.3 var(--font-ui); }
+.book-toc + .toc-frame { margin-top: 18px !important; }
+.toc-frame a { color: var(--ink); text-decoration: none; }
+.toc-frame a:hover { color: var(--accent-ink); }
+/* One page to a line: "结语　回看与展望" carries a space of its own, so pages set side by
+   side would read as three. */
+.toc-frame a { display: block; width: fit-content; }
+.toc-frame a + a { margin-top: 7px; }
+/* The conclusion and the appendices fill the same three columns as the parts above. */
+.book-toc + .toc-frame { columns: 3 230px; column-gap: 44px; }
+.book-toc + .toc-frame a { margin: 0 0 7px; break-inside: avoid; }
+
+/* A figure keeps to the column of text, so every block of a page has the same edges. */
+.figure { margin: 1.5em 0; }
+.figure figcaption { margin-inline: 0; }
+
+/* Chinese has no italic: the browser would slant the characters. A quoted passage in
+   the Chinese edition (a sample statement, a press release) stands upright, set off by
+   its indent and colour alone. */
+html[lang="zh"] .article blockquote { font-style: normal; }
+
+/* A chapter's number carries the name of its kind ("原理 3", "Practice 10"), so the columns
+   of numbers are as wide as the longest of them and take no full stop. */
+.nav-num::after { content: none; }
+.nav-num { min-width: 3.4em; margin-right: .5em; color: var(--ink-3); white-space: nowrap; }
+.bt-n, .part-ch-num { width: 3.5em; min-width: 3.5em; text-align: left; white-space: nowrap; }
+html[lang="en"] :is(.nav-num, .bt-n, .part-ch-num) { width: 5.6em; min-width: 5.6em; }
