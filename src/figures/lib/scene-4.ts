@@ -1,5 +1,5 @@
-// Pieces for the scenes of seven chapters: wrapped text at a place, a padlock, a strongbox
-// with bundles of notes, a factory, an envelope, a folder, a stack of coins, a phone.
+// Pieces for the scenes of seven chapters: wrapped text at a place, a padlock, a
+// bundle of notes, a factory, an envelope, a written sheet, a pile of coins.
 import { el, text, wrapText } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "bookkit/figures/lib/theme.ts";
 
