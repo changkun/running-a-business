@@ -179,7 +179,7 @@ synopsis: "欧洲哪些规则统一、哪些要逐国处理：比较德国和瑞
 | 2027 年 12 月 2 日 | 高风险系统的主要义务，包括用于招聘、教育评估和个人信用评分的系统 |
 | 2028 年 8 月 2 日 | 嵌入受监管产品的高风险系统，例如电梯和玩具 |
 
-最后两行已经从原来的日期推迟（[欧盟委员会](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)）。信用评分一项针对自然人，评估公司的信用不在其中（[附件三](https://artificialintelligenceact.eu/annex/3/)）。
+最后两行已经从原来的日期推迟（[欧盟委员会](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)）。信用评分一项针对自然人，评估公司的信用不在其中（[附件三](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3)）。
 
 **EU Inc.** 是欧盟统一公司形式的提案。欧盟理事会 2026 年 10 月 23 日确定了立场，欧洲议会到 12 月初还没有（[进展说明](https://www.igal-network.com/post/eu-inc-28th-company-regime-december-2026)）。理事会的文本规定，从生效到可以注册间隔 21 个月，所以 2027 年还不能用它注册。它只管公司形式，不统一税和劳动法。现在的计划不要等它。
 

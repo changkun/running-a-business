@@ -179,7 +179,7 @@ China’s investment number does not include government guidance funds, and what
 | December 2, 2027 | Main duties for high-risk systems, including those used for hiring, assessment in education and the credit scoring of individuals |
 | August 2, 2028 | High-risk systems built into regulated products, such as elevators and toys |
 
-The last two rows have already been put back from their original dates ([European Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)). The item on credit scoring concerns natural persons; assessing the credit of companies is not included ([Annex III](https://artificialintelligenceact.eu/annex/3/)).
+The last two rows have already been put back from their original dates ([European Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)). The item on credit scoring concerns natural persons; assessing the credit of companies is not included ([Annex III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3)).
 
 **EU Inc.** is a proposal for a company form common to the whole EU. The Council of the EU settled its position on October 23, 2026; the European Parliament had not done so by early December ([progress report](https://www.igal-network.com/post/eu-inc-28th-company-regime-december-2026)). The Council’s text provides for 21 months between entry into force and the first possible registration, so it cannot be used to register a company in 2027. It covers only the company form and does not unify tax or labor law. Do not wait for it in your present plans.
 
