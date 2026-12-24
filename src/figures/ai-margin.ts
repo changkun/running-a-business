@@ -12,7 +12,7 @@ type P = { price: number; unit: number; included: number; extra: number };
 export const OTHER = 10, HI = 12;
 const labels = {
   zh: { x: "每月处理的单据（千份）", y: "每月毛利（欧）", flat: "固定月费", mixed: "超出部分另收费", s: "固定月费下，客户每月用到约 {n} 份，毛利就没有了。", never: "固定月费下，用到 12,000 份仍有毛利。", m: "超出部分另收费时，用到 12,000 份，毛利是 {b} 欧。" },
-  en: { x: "documents a month (thousand)", y: "margin a month (€)", flat: "flat price", mixed: "extra use charged", s: "With a flat price the margin is gone at about {n} documents a month.", never: "With a flat price there is still a margin at 12,000 documents.", m: "With extra use charged, the margin at 12,000 documents is {b} euros." },
+  en: { x: "documents a month (thousand)", y: "gross margin a month (€)", flat: "flat price", mixed: "extra use charged", s: "With a flat price the gross margin is gone at about {n} documents a month.", never: "With a flat price there is still a gross margin at 12,000 documents.", m: "With extra use charged, the gross margin at 12,000 documents is {b} euros." },
 };
 export const flat = (p: P, k: number) => p.price - OTHER - (p.unit / 100) * k * 1000;
 export const mixed = (p: P, k: number) => flat(p, k) + (p.extra / 100) * Math.max(0, k - p.included) * 1000;
@@ -30,7 +30,7 @@ function render(st: State<P>, lang: Lang): string {
 }
 export default defineFigure({
   name: "ai-margin",
-  title: { en: "Use and margin", zh: "用量和毛利" },
+  title: { en: "Use and gross margin", zh: "用量和毛利" },
   labels,
   params: {
     price: { kind: "range", label: { en: "Price a month (€)", zh: "每月价格（欧）" }, min: 20, max: 300, default: 100, step: 10 },

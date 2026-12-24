@@ -24,4 +24,4 @@ function render(W: number, lang: Lang): string {
     ...FIRMS.map((q, i) => curve(f, [-20, 20], [of(q, -20), of(q, 20)], { stroke: color[i], "stroke-width": 2.4 })),
     ...FIRMS.map((q, i) => dots(f, [[(q.fixed / q.margin - 1) * 100, 0]], { fill: color[i], r: 5 })));
 }
-export default defineFigure({ name: "industry-profit", title: { en: "Sales and profit in three trades", zh: "三种行业的销售和利润" }, labels, params: {}, render: (st, lang) => render(st.w, lang), describe: (_st, lang) => `${labels[lang].s} ${labels[lang].note}` });
+export default defineFigure({ name: "industry-profit", title: { en: "Sales and profit in three industries", zh: "三种行业的销售和利润" }, labels, params: {}, render: (st, lang) => render(st.w, lang), describe: (_st, lang) => `${labels[lang].s} ${labels[lang].note}` });
