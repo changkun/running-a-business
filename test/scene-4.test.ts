@@ -9,6 +9,7 @@ import folders from "../src/figures/two-folders.ts";
 import prospectus from "../src/figures/prospectus-page.ts";
 import cart from "../src/figures/costco-cart.ts";
 import boxes from "../src/figures/northvolt-boxes.ts";
+import revenue from "../src/figures/plausible-planner.ts";
 
 const near = (a: number, b: number, tol: number) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 const r1 = (v: number) => Math.round(v * 10) / 10;
@@ -44,7 +45,7 @@ test("Case 8: nine months, 37 months, and 26 from the article", () => {
   assert.deepEqual([monthsBetween("2019-5", "2020-2"), monthsBetween("2019-5", "2022-6"), monthsBetween("2020-4", "2022-6")], [9, 37, 26]);
   assert.equal(Object.keys(PLAUSIBLE).length, 8);
 });
-const figures = [shelf, planner, folders, prospectus, cart, boxes];
+const figures = [shelf, planner, folders, prospectus, cart, boxes, revenue];
 for (const f of figures) for (const lang of ["zh", "en"] as const) for (const w of [332, 690]) test(`${f.name} in ${lang} at ${w}`, () => {
   const p = Object.fromEntries(Object.entries(f.params as Record<string, { default: unknown }>).map(([k, v]) => [k, v.default]));
   const out = f.render({ p: p as never, t: 0, w, uid: "t", lang }, lang);

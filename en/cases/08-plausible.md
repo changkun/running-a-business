@@ -110,6 +110,12 @@ The first step was to explain the product anew: a simple, lightweight alternativ
 
 From the first charge to 1 million dollars a year took 37 months, and the first nine of them brought it only to 403 dollars. The company has not paid for advertising ([about the company](https://plausible.io/about)).
 
+```{figure}
+//| figure: plausible-planner
+//| label: fig-plausible-planner
+//| fig-cap: "Monthly recurring revenue as published by the company, for the months in the two tables of this chapter. Gray months are outside the period. The growth after the article has other reasons too; see the table of evidence below."
+```
+
 The company says that in early 2021 its lowest price was 6 dollars a month, while the closest comparable products began at about 30 dollars ([article of January 2021](https://plausible.io/blog/growing-saas-mrr)).
 
 ### Without investors, who paid

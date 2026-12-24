@@ -110,6 +110,12 @@ Plausible Analytics 是一款统计网站访问量的软件。上线收费九个
 
 从开始收费到每年 100 万美元，用了 37 个月，其中前九个月只到 403 美元。公司没有付过广告费（[公司介绍](https://plausible.io/about)）。
 
+```{figure}
+//| figure: plausible-planner
+//| label: fig-plausible-planner
+//| fig-cap: "公司公布的每月经常性收入，月份和金额来自本章的两张表。灰色的月份在这段时间以外。文章以后的增长还有别的原因，见后面的依据表。"
+```
+
 公司说，2021 年初它最低每月收 6 美元，最接近的同类产品约从 30 美元起（[2021 年 1 月的文章](https://plausible.io/blog/growing-saas-mrr)）。
 
 ### 没有投资人，谁付了钱
