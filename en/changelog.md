@@ -10,9 +10,10 @@ This page lists by date the changes that readers can see, the latest first. If y
 Changes made in the evening, after the first publication:
 
 - **Corrected**: the table of suppliers in [@sec-p-suppliers] used to give 700 euros for the cloud servers, 300 euros for the payment company, 600 euros for the tax adviser and 1,000 euros for office supplies and other, which did not agree with the books of the same company in [@sec-p-books]. The amounts are 800, 200, 400 and 1,200 euros, and the total is unchanged. The cloud servers account for 10% of the payments to suppliers; the text used to say 9%.
-- **Corrected**: [@sec-p-pricing] used to say that the company in the example wins 20 new customers a month. That is its plan; last quarter it won 10 a month.
+- **Corrected**: [@sec-p-pricing] used to say that the company in the example wins 20 new customers a month. That is its plan; last quarter it won 10 a month on average.
 - **Corrected**: [@sec-p-unit] used to say that the cost of a new customer should be back within 12 months because capital is expensive for young companies. The reason given in the source is that a company with a slower payback needs too much capital to grow.
 - **Corrected**: [@sec-basics] used to give equipment for 36,000 euros as its example of capital expenditure, which did not agree with the books of the same company. It bought two computers for 3,600 euros in all.
+- **Corrected**: [@sec-basics] used to say that equity is the money put in by shareholders plus accumulated profit. Dividends already paid to shareholders have to be taken off.
 - **Clarified**: the decision record in [@sec-p-rhythm] gives a loss of 13,000 euros a month, and now says that this is before the cost of winning customers. [@sec-p-financing] recommends having 73,000 euros ready, and now states the condition: a new customer still costs 560 euros.
 - **New**: [+@sec-p-partners], on whether to take a partner, how to turn what each person puts in into shares, what happens to shares and their price when someone leaves, who decides what, and a list to take to a lawyer.
 - **New**: [+@sec-p-form], on trading in your own name or founding a company, the main legal forms and fees in seven countries, how to check a name and register a trademark, and how to make sure that the company owns its rights.
