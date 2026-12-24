@@ -1,4 +1,4 @@
-// What 100 € received later is worth today, at three yearly rates of return.
+// What 100 euros received later is worth today, at three yearly rates of return.
 import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
 import { svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "bookkit/figures/lib/theme.ts";
@@ -10,7 +10,7 @@ import { fill, one } from "./lib/money.ts";
 type P = { years: number; a: number; b: number; c: number };
 const labels = {
   zh: { x: "多少年后收到", y: "今天的价值（欧）", r: "每年 {r}", s: "{n} 年后收到的 100 欧，今天分别值 {a}、{b} 和 {c} 欧。" },
-  en: { x: "years until it is received", y: "value today (€)", r: "{r} a year", s: "100 € received in {n} years is worth {a}, {b} and {c} € today." },
+  en: { x: "years until it is received", y: "value today (€)", r: "{r} a year", s: "100 euros received in {n} years are worth {a}, {b} and {c} euros today." },
 };
 const pct = (v: number) => `${Math.round(v * 100)}%`;
 const now = (r: number, n: number) => 100 / (1 + r) ** n;

@@ -34,7 +34,7 @@ export default defineFigure({
   name: "operating-leverage",
   title: { en: "Two cost structures", zh: "两种成本结构" },
   labels,
-  params: { fa: fixed("A: fixed cost (€ thousand)", "甲的固定成本（千欧）", 20), ma: unit("A: margin per customer (€)", "甲的单客毛利（欧）", 70), fb: fixed("B: fixed cost (€ thousand)", "乙的固定成本（千欧）", 8), mb: unit("B: margin per customer (€)", "乙的单客毛利（欧）", 40) },
+  params: { fa: fixed("A: fixed cost (€ thousand)", "甲的固定成本（千欧）", 20), ma: unit("A: gross margin per customer (€)", "甲的单客毛利（欧）", 70), fb: fixed("B: fixed cost (€ thousand)", "乙的固定成本（千欧）", 8), mb: unit("B: gross margin per customer (€)", "乙的单客毛利（欧）", 40) },
   render: (st, lang) => render(st as State<P>, lang),
   describe: (st, lang) => lines((st as State<P>).p, lang).join(" "),
 });

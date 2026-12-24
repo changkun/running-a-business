@@ -18,8 +18,8 @@ const labels = {
   },
   en: {
     top: "ceiling {v}", low: "short-run floor {v}", long: "long-run floor {v}", price: "price {v}", buyer: "customer gains {v}", seller: "company gains {v}", axis: "price a month (€)",
-    ok: "At {p} € both sides gain: {b} € a month for the customer, {s} € a month of gross margin for the company.", high: "At {p} € the price is above the customer's ceiling of {t} €: no sale.",
-    under: "At {p} € the price is below the variable cost of {l} €: every further customer adds to the loss.", none: "The ceiling of {t} € is below the variable cost of {l} €: no price works.",
+    ok: "At {p} euros both sides gain: {b} euros a month for the customer, {s} euros a month of gross margin for the company.", high: "At {p} euros the price is above the customer's ceiling of {t} euros: no sale.",
+    under: "At {p} euros the price is below the variable cost of {l} euros: every further customer adds to the loss.", none: "The ceiling of {t} euros is below the variable cost of {l} euros: no price works.",
   },
 };
 const ceiling = (p: P) => p.belief * p.saving - SWITCH / p.months;

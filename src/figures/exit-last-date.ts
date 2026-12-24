@@ -11,7 +11,7 @@ type P = { cash: number; loss: number; need: number };
 const END = 12;
 const labels = {
   zh: { x: "今后的月数", y: "千欧", cash: "现金", need: "有序关闭需要的钱", gap: "缺口", s: "最晚在 {m} 个月后开始关闭，还能付清一切。", late: "等到第 {w} 个月，会缺 {g} 欧。", now: "现在的钱已经不够有序关闭。", never: "12 个月内，现金都够有序关闭。" },
-  en: { x: "months from now", y: "€ thousand", cash: "cash", need: "needed for an orderly closure", gap: "gap", s: "Closing can start up to {m} months from now and everything can still be paid.", late: "By month {w}, {g} € would be missing.", now: "The cash is already too little for an orderly closure.", never: "The cash covers an orderly closure for all 12 months." },
+  en: { x: "months from now", y: "€ thousand", cash: "cash", need: "needed for an orderly closure", gap: "gap", s: "Closing can start up to {m} months from now and everything can still be paid.", late: "By month {w}, {g} euros would be missing.", now: "The cash is already too little for an orderly closure.", never: "The cash covers an orderly closure for all 12 months." },
 };
 export const last = (p: P) => (p.cash - p.need) / p.loss;
 const wait = (m: number) => Math.min(END, Math.ceil(m) + 3);

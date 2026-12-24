@@ -12,7 +12,7 @@ import { thirteenWeeks } from "../sim/cash.ts";
 type P = { cash: number; churn: number; arrive: number; late: number; floor: number };
 const labels = {
   zh: { x: "周", y: "周末现金（千欧）", base: "基准", bad: "不利情况", stop: "立即停止获客", floor: "最低线", pay: "发工资", s: "第 13 周末，基准剩 {a} 欧，不利情况剩 {b} 欧，相差 {d} 欧。", low: "不利情况在第 {w} 周低于最低线。", fine: "三种情况在 13 周内都高于最低线。" },
-  en: { x: "week", y: "cash at week's end (€ thousand)", base: "plan", bad: "bad case", stop: "stop acquiring now", floor: "floor", pay: "payday", s: "At the end of week 13 the plan leaves {a} €, the bad case {b} €, {d} € less.", low: "The bad case falls below the floor in week {w}.", fine: "All three stay above the floor for the 13 weeks." },
+  en: { x: "week", y: "cash at week's end (€ thousand)", base: "plan", bad: "bad case", stop: "stop acquiring now", floor: "floor", pay: "payday", s: "At the end of week 13 the plan leaves {a} euros, the bad case {b} euros, {d} euros less.", low: "The bad case falls below the floor in week {w}.", fine: "All three stay above the floor for the 13 weeks." },
 };
 const cases = (p: P) => { const cash = p.cash * 1000, of = (o: object) => [cash, ...thirteenWeeks({ cash, ...o }).map((w) => w.cash)]; return { base: of({}), bad: of({ churn: p.churn, arrive: p.arrive, late: p.late }), stop: of({ perMonth: 0 }) }; };
 const lines = (p: P, lang: Lang) => {

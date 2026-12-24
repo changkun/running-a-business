@@ -21,7 +21,7 @@ const labels = {
   en: {
     x: "months since the customer was won", y: "gross margin so far per customer (€)", cost: "cost of a new customer", limit: "lifetime value",
     loss: "The price does not cover the variable cost: every further customer adds to the loss.",
-    ok: "A customer brings {m} € of gross margin a month and {v} € over its lifetime, {r} times what it cost to find; with churn counted, the cost is back after {n} months.", no: "A customer brings {m} € of gross margin a month and {v} € over its lifetime, {r} times what it cost to find: the cost never comes back.",
+    ok: "A customer brings {m} euros of gross margin a month and {v} euros over its lifetime, {r} times what it cost to find; with churn counted, the cost is back after {n} months.", no: "A customer brings {m} euros of gross margin a month and {v} euros over its lifetime, {r} times what it cost to find: the cost never comes back.",
     more: "Critical churn {c}. Break-even at {b} customers, or {bc} once the cost of replacing those who leave is counted.", never: "no number of",
   },
 };
