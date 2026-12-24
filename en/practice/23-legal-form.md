@@ -92,6 +92,12 @@ Over three years the UG costs 7,750 euros more, about 2,583 euros a year on aver
 
 The first row assumes that only those 5,000 euros are in the company, that he has not guaranteed the money owed for the goods, and that he has not breached the duties of a managing director. Suppliers know that a UG has little capital and may ask for his personal guarantee. Once he signs, the protection in this row is gone, so he should ask his suppliers before he founds a UG.
 
+```{figure}
+//| figure: liability-wall
+//| label: fig-liability-wall
+//| fig-cap: "What the supplier can collect from the kitchen fitter, under his own name and with a UG. Fictional numbers."
+```
+
 The company helps only in the first row, where it holds back 25,000 euros. 25,000 ÷ 2,583 ≈ 9.7, so on the average alone, the extra cost is worth paying only if this happens about once every ten years or more often. That is calculated over three years. The longer the business runs, the thinner the founding cost is spread; the extra cost comes close to 2,100 euros a year, and the line moves to about once in twelve years. But if he has only 10,000 euros of savings, a single case would leave him unable to pay, and then the money is worth spending even if the chance is somewhat smaller.
 
 There is a cheaper way: take a customer deposit before ordering, equal to 80% of the cost of the goods. The money that cannot be recovered falls from 30,000 euros to 6,000 euros, and the UG then holds back only another 1,000 euros.
