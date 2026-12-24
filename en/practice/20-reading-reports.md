@@ -138,6 +138,12 @@ From these, calculate three ratios:
 - Payables have risen by 86%; it is keeping itself going with its suppliers’ money
 - Only 35,000 euros of cash are left, not even enough to pay for your order
 
+```{figure}
+//| figure: wholesaler-stockroom
+//| label: fig-wholesaler-stockroom
+//| fig-cap: "Four items of the balance sheet, drawn as the wholesaler’s stockroom and desk. Equipment and loans are left out. Fictional numbers."
+```
+
 The first ratio of 1.5 does not look bad by itself. The problem is that more than half of the current assets are stock, which has to be sold before it can pay anyone.
 
 ### Decision
