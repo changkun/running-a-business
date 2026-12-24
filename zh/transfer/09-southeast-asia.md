@@ -103,6 +103,12 @@ synopsis: "新加坡、马来西亚、越南和印度尼西亚为什么不能用
 
 **印度尼西亚**扣 20% 时，要实收 1,000 美元，应报 1,250 美元，算法见 @sec-t-markets。合同要写明税由谁承担。有税收协定时，先向本国税务机关申请居民证明，再寄给客户。这份证明要在第一张发票之前办好。
 
+```{figure}
+//| figure: shelf-five-countries
+//| label: fig-shelf-five-countries
+//| fig-cap: "德国每月 100 欧的软件，按价格水平换算到四国以后，客户付的钱去了哪里。印度尼西亚按合同没有写明税由谁承担计算。越南的客户也会扣税，税率没有查清，图里没有计入。虚构数字。"
+```
+
 ## 合同和数据 {#sec-t-sea-contract}
 
 **印尼语**。法律要求印尼方参与的合同使用印尼语，有外国方时可以同时用英语。最高法院 2023 年的一份通函指示法官，缺少印尼语版本一般不能作为撤销合同的理由，除非能证明是一方恶意造成的（[Allen & Gledhill](https://www.allenandgledhill.com/publication/articles/27240/supreme-court-of-indonesia-provides-guidance-on-indonesian-translations-of-agreements)）。做法是准备双语合同，写明以哪一种为准。翻译一次可以用于很多客户，费用按客户数分摊后很小。

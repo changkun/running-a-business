@@ -38,3 +38,27 @@ export function factory(x: number, y: number, w: number, h: number, color: strin
     ...Array.from({ length: n }, (_v, i) => rect(x0 + i * t + t * 0.22, y - wall * 0.68, t * 0.56, wall * 0.3, { fill: color, "fill-opacity": 0.3 })),
   ].join("");
 }
+
+// An envelope, its upper left corner at (x, y).
+export const envelope = (x: number, y: number, w: number, h: number, stroke: string, fill: string = C.paper, op = 1): string =>
+  rect(x, y, w, h, { rx: 1.2, fill, "fill-opacity": op, stroke, "stroke-width": 0.9 }) + el("path", { d: `M${x},${y + 0.6}L${x + w / 2},${y + h * 0.58}L${x + w},${y + 0.6}`, fill: "none", stroke, "stroke-width": 0.9 });
+
+// A sheet with a turned corner and a few lines of writing.
+export function page(x: number, y: number, w: number, h: number, color: string): string {
+  const f = w * 0.3;
+  return el("path", { d: `M${x},${y}H${x + w - f}L${x + w},${y + f}V${y + h}H${x}Z`, fill: C.paper, stroke: color, "stroke-width": 1.2 }) + el("path", { d: `M${x + w - f},${y}V${y + f}H${x + w}`, fill: "none", stroke: color, "stroke-width": 1 }) +
+    [0.45, 0.62, 0.79].map((k) => el("line", { x1: x + w * 0.2, x2: x + w * 0.8, y1: y + h * k, y2: y + h * k, stroke: color, "stroke-width": 1 })).join("");
+}
+
+// Coins lying on each other from `from` to `to` euros above the counter at y, one coin for
+// `unit` euros and `t` px thick. A coin that is cut by either end is drawn thinner.
+export function coins(cx: number, y: number, w: number, t: number, unit: number, from: number, to: number, a: Record<string, string | number>): string {
+  const out: string[] = [];
+  // A pile laid by hand: each coin lies a little to one side.
+  for (let at = from; at < to - 1e-9;) {
+    const next = Math.min(to, (Math.floor(at / unit + 1e-9) + 1) * unit), h = ((next - at) / unit) * t;
+    out.push(rect(cx - w / 2 + [0.9, -0.7, 0.3, -1.1, 1.2][Math.floor(at / unit + 1e-9) % 5], y - (next / unit) * t, w, Math.max(0.8, h - 1), { rx: Math.min(2.4, h / 2), ...a }));
+    at = next;
+  }
+  return out.join("");
+}

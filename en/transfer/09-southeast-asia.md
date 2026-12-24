@@ -103,6 +103,12 @@ No reliable number was found either for how many days companies in the four coun
 
 **Indonesia**: with 20% withheld, quote 1,250 dollars to receive 1,000 dollars; the calculation is in @sec-t-markets. The contract has to state who bears the tax. If there is a tax treaty, first apply to your own tax authority for a certificate of residence and send it to the customer. Have this certificate ready before the first invoice.
 
+```{figure}
+//| figure: shelf-five-countries
+//| label: fig-shelf-five-countries
+//| fig-cap: "Software for 100 euros a month in Germany, converted to the four countries by price level, and where the customer’s money goes. For Indonesia the contract is assumed not to say who bears the tax. Customers in Vietnam withhold tax too; the rate has not been established and is left out. Fictional numbers."
+```
+
 ## Contracts and data {#sec-t-sea-contract}
 
 **Indonesian**. The law requires contracts with an Indonesian party to be in Indonesian; where there is a foreign party, English can be used as well. A 2023 circular of the Supreme Court tells judges that a missing Indonesian version is generally no reason for annulling a contract, unless it can be proved that one party caused this in bad faith ([Allen & Gledhill](https://www.allenandgledhill.com/publication/articles/27240/supreme-court-of-indonesia-provides-guidance-on-indonesian-translations-of-agreements)). The way to do it is to prepare a bilingual contract and state which version prevails. One translation can be used for many customers, and the cost is very small once it is divided by the number of customers.
