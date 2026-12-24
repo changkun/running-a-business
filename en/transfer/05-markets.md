@@ -16,7 +16,7 @@ The details of single countries are in the next five chapters: [+@sec-t-na], [+@
 | The price the customer pays is the money the company receives (@sec-value) | Consumption tax, withholding tax and exchange losses may be taken off on the way | Quotes, cash |
 | Customers have some confidence in you (@sec-value) | They have less confidence in a small foreign company, and are willing to pay less | Sales, contracts |
 | Existing advantages still hold (@sec-competition) | Local companies know the language, the rules and the habits of the industry | Which country to enter first |
-| The way of winning customers can be repeated (@sec-unit) | A cold email that is legal in one country may be illegal in another | Channel, cost of a new customer |
+| The way of winning customers can be repeated (@sec-unit) | A cold email that is legal in one country may be illegal in another | Channel, cost of a new customer (customer acquisition cost) |
 | Fixed cost stays the same (@sec-fixed) | Translation, local advisers and registrations cost extra | How many customers make it worthwhile |
 | The time of payment is known (@sec-cash) | Payment terms and ways of paying differ, and the currency may differ too | Cash forecast |
 
@@ -32,7 +32,7 @@ The world market is divided here into five groups: North America, Europe, East A
 //| fig-cap: "Shares of the world market for information technology and telecommunications in 2026, forecast; the world total is about 5.9 trillion euros. The figures for Germany and for the other countries are compiled in different ways, so they can only be compared roughly. Source: Bitkom, based on IDC data."
 ```
 
-The data come from [Bitkom’s half-year report for 2026](https://www.bitkom.org/sites/main/files/2026-08/bitkom-studienbericht-halbjahreskonjunktur-2026.pdf). The EU and the United Kingdom together have about 18.5%, China and Japan together about 15.5%. The figure does not show South Korea, Canada and Southeast Asia separately; going by the categories, they should be in “rest of the world”. India’s share is only 2.6%, but it is growing by 10.1%, second only to the United States.
+The data come from [Bitkom’s half-year report for 2026](https://www.bitkom.org/sites/main/files/2026-08/bitkom-studienbericht-halbjahreskonjunktur-2026.pdf). The EU and the United Kingdom together have about 18.5%, China and Japan together about 15.5%. The figure does not show South Korea, Canada and Southeast Asia separately; going by the categories, they should be in “all others”. India’s share is only 2.6%, but it is growing by 10.1%, second only to the United States.
 
 For Southeast Asia only an estimate of consumers’ online spending was found. It is measured differently and cannot be compared with the figure above, see @sec-t-sea.
 
@@ -99,7 +99,7 @@ The two countries are only 1 point apart, so the total cannot decide the order. 
 Suppose that entering a country costs 9,000 euros once, for translation, contracts and tax advice, and then an extra 1,500 euros a month for local advisers and support. Both numbers are assumptions; replace them with the quotes you get.
 
 - Without churn, the extra 1,500 euros a month take 1,500 ÷ 70 = 21.4, that is, 22 customers to cover
-- With churn, using the numbers of Case 1, each customer leaves only 42 euros, and it takes 1,500 ÷ 42 = 35.7, that is, 36 customers
+- With churn, using the numbers of [+@sec-c-subscription], each customer leaves only 42 euros, and it takes 1,500 ÷ 42 = 35.7, that is, 36 customers
 - The first year costs 9,000 + 12 × 1,500 = 27,000 euros in all
 
 36 customers is the number this country has to reach on its own. It must not be added together with the customers at home. It only pays the 1,500 euros a month; the 9,000 euros spent once have to be earned back on top.
@@ -198,7 +198,7 @@ A cold email is a sales email to a company you have had no dealings with. The ru
 | France | No for professionals | The content relates to the recipient’s profession, the purpose is stated beforehand, and objecting is simple and free. Shared company addresses such as info@ are not subject to these requirements | [CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique) |
 | Germany | Express consent, also for businesses | There is one narrow exception for customers who have already bought. The local chamber of commerce holds that private messages on platforms need consent too; for calls to businesses, consent must at least be presumable | [Act against Unfair Competition (UWG), Section 7](https://www.gesetze-im-internet.de/uwg_2004/__7.html), [Stuttgart Chamber of Industry and Commerce](https://www.ihk.de/stuttgart/f%C3%BCr-unternehmen/recht-und-steuern/wettbewerbsrecht/richtig-werben/was-ist-erlaubt-684868) |
 | Japan | Yes, with exceptions | Businesses that have published their address as the rules require are an exception; the sender must be named, and sending must stop once the recipient refuses | [English translation of the act, Ministry of Internal Affairs and Communications](https://www.soumu.go.jp/main_sosiki/joho_tsusin/eng/Resources/laws/Specified-E-mail-index.pdf) |
-| South Korea | Express consent | Customers whose contact details were obtained directly in a transaction can receive advertising for similar products within a set period | [Network Act, Article 50](https://www.law.go.kr/LSW/lsBdyPrint.do?joNo=0050%3A00&chrClsCd=010201&efYd=20150421&lsiSeq=167388) |
+| South Korea | Express consent | Customers whose contact details were obtained directly in a transaction can receive advertising for similar products within a set period | [Act on Promotion of Information and Communications Network Utilization and Information Protection, Article 50](https://www.law.go.kr/LSW/lsBdyPrint.do?joNo=0050%3A00&chrClsCd=010201&efYd=20150421&lsiSeq=167388) |
 | China | Express consent | Put the Chinese word for “advertisement” or “AD” at the start of the subject line, and offer a way to refuse | [Measures for the Administration of Internet Email Services, Articles 13 and 14](https://ocac.pku.edu.cn/gzzd/gjzcfg/121574.htm) |
 | Singapore | No | For bulk sending, add `<ADV>` to the subject line and offer a way to opt out. Bulk means more than 100 messages of the same kind in 24 hours, more than 1,000 in 30 days, or more than 10,000 in a year | [Spam Control Act](https://sso.agc.gov.sg/Act/SCA2007), [IMDA](https://www.imda.gov.sg/infocomm-regulation-and-guides/unsolicited-communications/best-practices-for-organisations) |
 | Malaysia | A ban has been enacted; no date of entry into force found | Prepare as if consent were needed | [Report in The Vibes](https://www.thevibes.com/articles/news/111509/mcmc-opens-public-consultation-on-proposed-anti-spam-regulatory-framework) |
