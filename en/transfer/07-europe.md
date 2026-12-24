@@ -119,6 +119,12 @@ At 63 days, a customer paying 100 euros a month owes you about 207 euros at any 
 
 Ways of paying differ too. Of all payments in Germany in 2025, cards made up about 43% by number, direct debit about 30% and bank transfers about 23%; by amount, transfers made up about 90% ([Deutsche Bundesbank](https://www.bundesbank.de/de/presse/pressemitteilungen/kartenzahlungen-stark-nachgefragt-964616)). These numbers cover private persons and companies together. For business customers in Germany, besides credit cards, offer an invoice with a bank transfer, or SEPA direct debit, in which you collect the money from the customer’s euro account after the customer has authorized it.
 
+```{figure}
+//| figure: offer-two-desks
+//| label: fig-offer-two-desks
+//| fig-cap: "The same software offer to a German customer, on the left, and to a Swedish one, on the right. Rules as of December 2026. The price and the fees are fictional numbers."
+```
+
 ### Electronic invoices
 
 Foreign sellers are usually not bound by the rules below themselves, but the rules decide which formats your local customers’ software has to support. If your product has to do with invoices or accounting, this is a feature you must build first.
