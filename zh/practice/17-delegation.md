@@ -37,7 +37,7 @@ synopsis: "写清谁能决定什么、每人负责哪三项结果，用每周谈
 | 质量：有没有用坏办法得到它 | 每个新客户的获客成本不超过 560 欧 | 同一问题重复提出的不超过一成 |
 | 以后：有没有为将来打基础 | 每季度测试一个新渠道，写下结论 | 每月写清三个常见问题的说明 |
 
-只写第一项，人会优先改善它，忽略没有写的部分。第二项专门用来防止这一点。写好以后检查：
+只写第一项，人会优先改善它，忽略没有写的部分。第二项专门用来防止这一点。表中的 560 欧只算花在渠道上的钱，不含市场负责人自己的工资。写好以后检查：
 
 - 数字从哪里来，双方能不能看到同一个数
 - 他能不能影响这个结果。受别人或运气影响很大的，换一个
@@ -186,7 +186,7 @@ synopsis: "写清谁能决定什么、每人负责哪三项结果，用每周谈
 
 先把工资定得合理，再考虑奖金。用奖金之前检查三件事：结果主要由他决定，结果几周内就能看到，有质量指标防止坏办法。
 
-研究里有几种值得参考的做法：
+有两点可以参考研究结果：
 
 - **小组奖金可以有用**。德国一家零售连锁随机选出一部分店发小组奖金，这些店的销售增加 3%，每 1 美元奖金带来 2.10 美元利润（[Friebel 等，2017 年，摘要](https://econpapers.repec.org/RePEc:aea:aecrev:v:107:y:2017:i:8:p:2168-2203)）
 - **季度跳档的提成要小心**。达到某个数以后提成率突然升高，销售人员会移动成交日期、多给折扣，见 @sec-incentives。按每笔成交的毛利发固定比例，再加上折扣审批，更稳妥
@@ -200,12 +200,12 @@ synopsis: "写清谁能决定什么、每人负责哪三项结果，用每周谈
 | 国家 | 要不要理由 | 最低通知期 | 特别留意 |
 | --- | --- | --- | --- |
 | 德国 | 通常员工超过 10 人的企业，且入职满 6 个月，要有个人、行为或经营原因 | 4 周，到 15 日或月底，随年资增加；试用期最长 6 个月，通知 2 周 | 必须纸面签字，电子邮件无效；员工有 3 周时间起诉 |
-| 瑞典 | 要有客观理由，试用期最长 6 个月，期间可以结束 | 双方 1 个月；雇主解雇时随年资增加到 6 个月 | 没有理由的解雇可被宣告无效 |
-| 英国 | 满期限后要有正当理由和公平程序。现在是 2 年，2027 年 1 月 1 日起是 6 个月 | 按合同和法定最低 | 同日起，不公平解雇的赔偿不再有上限 |
-| 美国 | 联邦法没有一般要求；反歧视、报复另有规定，州法和合同可能不同 | 联邦法一般没有 | 雇员满 100 人的企业，大规模裁员要提前 60 天 |
+| 瑞典 | 要有客观理由，试用期最长 6 个月，期间可以不说明客观理由结束 | 双方 1 个月；雇主解雇时随年资增加到 6 个月 | 没有理由的解雇可被宣告无效 |
+| 英国 | 满期限后要有正当理由和公平程序。现在是 2 年，2027 年 1 月 1 日起是 6 个月 | 入职满 1 个月到 2 年：1 周；2 年到 12 年：每满一年 1 周；12 年以上：12 周。合同更长的按合同 | 同日起，不公平解雇的赔偿不再有上限 |
+| 美国 | 联邦法没有一般要求；反歧视、报复另有规定，州法和合同可能不同 | 联邦法一般没有 | 雇员满 100 人的企业，关闭工厂或大规模裁员要提前 60 天通知 |
 | 新加坡 | 双方可以按合同通知解约，不当解雇可以申诉 | 合同没有写时，按年资 1 天到 4 周 | 申诉在最后工作日后 1 个月内 |
 
-来源：德国[《解雇保护法》第 1 条](https://www.gesetze-im-internet.de/kschg/__1.html)、[第 23 条](https://www.gesetze-im-internet.de/kschg/__23.html)、[第 4 条](https://www.gesetze-im-internet.de/kschg/__4.html)，[《民法典》第 622 条](https://www.gesetze-im-internet.de/bgb/__622.html)、[第 623 条](https://www.gesetze-im-internet.de/bgb/__623.html)；瑞典[《雇佣保护法》](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-198280-om-anstallningsskydd_sfs-1982-80/)；英国 [Acas](https://www.acas.org.uk/dismissals/law-changes)；美国[《工人调整和再培训通知法》第 2101 条](https://www.law.cornell.edu/uscode/text/29/2101)、[第 2102 条](https://www.law.cornell.edu/uscode/text/29/2102)；新加坡人力部的[通知期](https://www.mom.gov.sg/employment-practices/termination-of-employment/termination-with-notice)和[不当解雇](https://www.mom.gov.sg/employment-practices/termination-of-employment/wrongful-dismissal)说明。
+来源：德国[《解雇保护法》第 1 条](https://www.gesetze-im-internet.de/kschg/__1.html)、[第 23 条](https://www.gesetze-im-internet.de/kschg/__23.html)、[第 4 条](https://www.gesetze-im-internet.de/kschg/__4.html)，[《民法典》第 622 条](https://www.gesetze-im-internet.de/bgb/__622.html)、[第 623 条](https://www.gesetze-im-internet.de/bgb/__623.html)；瑞典[《雇佣保护法》](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-198280-om-anstallningsskydd_sfs-1982-80/)和[瑞典雇主管理局的说明](https://www.arbetsgivarverket.se/arbetsgivarguiden/avsluta-anstallning)；英国 [Acas](https://www.acas.org.uk/dismissals/law-changes) 和[政府关于通知期的说明](https://www.gov.uk/redundancy-your-rights/notice-periods)；美国[《工人调整和再培训通知法》第 2101 条](https://www.law.cornell.edu/uscode/text/29/2101)、[第 2102 条](https://www.law.cornell.edu/uscode/text/29/2102)；新加坡人力部的[通知期](https://www.mom.gov.sg/employment-practices/termination-of-employment/termination-with-notice)和[不当解雇](https://www.mom.gov.sg/employment-practices/termination-of-employment/wrongful-dismissal)说明。
 
 两个容易误解的地方：
 
@@ -214,7 +214,7 @@ synopsis: "写清谁能决定什么、每人负责哪三项结果，用每周谈
 
 ### 结束的步骤
 
-1. **先问律师**，带上合同、反馈记录和改进约定。怀孕、病假、员工代表等情况常有特别保护
+1. **先问律师**，带上合同、反馈记录和改进约定。怀孕、育儿假、严重残疾的员工和员工代表，在很多国家受特别保护，病假期间能不能解雇，各国也不同。以截至 2026 年 12 月的德国为例，对怀孕和育儿假中的员工，只有主管机关例外批准才能解雇；对严重残疾的员工，一般要先得到主管机关同意（[《母性保护法》第 17 条](https://www.gesetze-im-internet.de/muschg_2018/__17.html)、[《育儿津贴和育儿假法》第 18 条](https://www.gesetze-im-internet.de/beeg/__18.html)、[《社会法典》第九编第 168 条](https://www.gesetze-im-internet.de/sgb_9_2018/__168.html)）；企业职工委员会的成员，一般只能以重大原因解雇（[《解雇保护法》第 15 条](https://www.gesetze-im-internet.de/kschg/__15.html)）
 2. **写好文件**，按当地要求的形式。通知期、剩余假期和最后工资都算清
 3. **当面说，15 分钟以内**。说明决定、原因和最后一天，不争论，不当场谈判细节
 4. **安排交接**。客户、文件、密码和正在做的事各由谁接手
@@ -259,7 +259,7 @@ synopsis: "写清谁能决定什么、每人负责哪三项结果，用每周谈
 
 1. **例如**：每月店面毛利达到 25,000 欧，每月 5 日前能查到上月数字；库存盘点差异不超过库存金额的 1%，每季度盘点一次；新员工入职六周后能独立接待和收款，由店长与 owner 一起检查。第一项是数量，第二项防止为了销售放松管理，第三项为以后准备。数字要按这家店过去一年的结果来定。
 2. **先认可他及时告诉你，再改规则**。超出权限的部分是 180 欧，失去一位老客户的损失可能更大。他做的决定合理，但越过了界限。补上一条：owner 四小时内联系不到时，客服可以决定 500 欧以内的退款，当天书面说明。如果同类情况经常出现，就把 120 欧的界限提高。
-3. **不能当作没有发生**。先算损失：单价 120 欧，毛利 90 欧，打八五折后毛利只剩 72 欧，少了五分之一。再说清三件事：规则是什么，三次的事实，从今天起没有批准的折扣不生效、也不计提成。同时检查提成的算法。如果提成按销售额计算，他多给折扣几乎没有损失，规则本身在鼓励他这样做，应当改成按毛利计算。对他例外，其他人就不会再遵守。
+3. **不能当作没有发生**。先算损失：单价 120 欧，毛利 90 欧，打八五折后毛利只剩 72 欧，少了五分之一。再说清三件事：规则是什么，三次的事实，从今天起没有批准的折扣不能报给客户，违反的那一单不计提成。同时检查提成的算法。如果提成按销售额计算，他多给折扣几乎没有损失，规则本身在鼓励他这样做，应当改成按毛利计算。对他例外，其他人就不会再遵守。
 
 ## 用自己的数字
 
