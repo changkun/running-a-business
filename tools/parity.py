@@ -50,7 +50,7 @@ def main():
         for i, line in enumerate(en.split("\n"), 1):
             if re.search(r"[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]", line): print(f"{p}:{i}: Chinese characters: {line.strip()[:80]}"); bad += 1
             if "—" in line: print(f"{p}:{i}: em dash: {line.strip()[:80]}"); bad += 1
-            if re.search(r"(?<!=)\"(?![^{]*\})", line) and not line.startswith(("//|", ":::", "<", "```")) and "`" not in line: print(f"{p}:{i}: straight quotation mark: {line.strip()[:80]}"); bad += 1
+            if re.search(r"(?<!=)\"(?![^{]*\})", line) and not line.startswith(("//|", ":::", "<", "```", "synopsis:")) and "`" not in line: print(f"{p}:{i}: straight quotation mark: {line.strip()[:80]}"); bad += 1
     print("ok" if not bad else f"{bad} problem(s)")
     sys.exit(bool(bad))
 
