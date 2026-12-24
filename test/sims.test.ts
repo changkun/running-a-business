@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { COMPANY, PLANS, acquisitionCost, breakEven, breakEvenWithChurn, criticalChurn, lifetimeValue, margin, payback, run, summary } from "../src/sim/company.ts";
 import { interval } from "../src/sim/stats.ts";
 import { funnel, ROUND } from "../src/sim/funnel.ts";
+import { growthCash, thirteenWeeks } from "../src/sim/cash.ts";
 
 const near = (a: number, b: number, tol: number) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -53,4 +54,19 @@ test("Case 2: a round of sales and which step to improve first", () => {
   const calls = funnel(120, { ...ROUND.rates, interview: 0.4 }), list = funnel(120, { ...ROUND.rates, qualified: 0.6 });
   near(calls.stages[4], 8, 1e-9); near(calls.hours, 116, 1e-9); near(calls.perCustomer, 14.5, 1e-9);
   near(list.hours, 78.6, 0.05); near(list.perCustomer, 13.6, 0.05);
+});
+test("Practice 11: thirteen weeks", () => {
+  const ends = (o: object) => thirteenWeeks(o).map((w) => Math.round(w.cash));
+  assert.deepEqual(ends({}), [132200, 129900, 127600, 106850, 110475, 108175, 105875, 84698, 90136, 88296, 86456, 84616, 63493]);
+  assert.deepEqual(ends({ churn: interval(5, 100)[1], arrive: 0.5, late: 0.2 }), [129497, 126897, 124297, 103736, 104966, 102416, 99866, 79389, 81036, 79006, 76976, 74946, 56740]);
+  assert.deepEqual(ends({ perMonth: 0 }), [134500, 134500, 134500, 116650, 120675, 120675, 120675, 102968, 106541, 106541, 106541, 106541, 88969]);
+});
+test("Principle 6: growth and terms", () => {
+  const at = (g: number, lag: number) => growthCash(g, lag).map(Math.round);
+  assert.deepEqual([at(0, 2)[6], at(0, 2)[12]], [69_000, 78_000]);
+  assert.deepEqual([at(0.02, 2)[6], at(0.02, 2)[12]], [62_744, 65_172]);
+  assert.deepEqual([at(0.05, 2)[6], at(0.05, 2)[12]], [52_222, 39_884]);
+  assert.deepEqual([at(0.1, 2)[6], at(0.1, 2)[12]], [31_269, -24_462]);
+  assert.equal(at(0.1, 2).findIndex((v) => v < 0), 10);
+  assert.equal(at(0.1, -1)[12], 165_852);
 });
