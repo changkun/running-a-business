@@ -39,7 +39,7 @@ VOICE = [
 ]
 # The book's fixed words: one name for each thing.
 TERMS = [
-    (r'停住|走不动|走出去|学费|老鼠协议', 'clipped colloquial wording; 停滞, 走出停滞, 学习成本'),
+    (r'赛道|打法|痛点|护城河|心智', 'business slang; say what is meant'),
     (r'不是[^，。；]{1,24}，而是', 'the "not X but Y" turn; state Y'),
     (r'赋能|闭环|抓手|底层逻辑|本质上|某种意义上|范式', 'jargon; say what is meant'),
 ]
