@@ -37,3 +37,9 @@ export function tag(x: number, y: number, name: string, amount: string, color: s
     text(x, y + 30, amount, { "font-size": TYPE.body, "text-anchor": "middle", class: "fig-t-strong" }),
   ].join("");
 }
+
+// A speech bubble `w` wide whose tail points down to (tx, ty); its lower edge is at `bottom`.
+export function bubble(x: number, bottom: number, w: number, s: string, tx: number, ty: number, color: string = C.ink3, tint?: string): string {
+  const p = para(0, 0, s, w - 20), h = p.lines * 16 + 14, y = bottom - h, t = Math.min(x + w - 18, Math.max(x + 18, tx)), d = `M${x + 8},${y}H${x + w - 8}q8,0 8,8V${bottom - 8}q0,8 -8,8H${t + 7}L${tx},${ty}L${t - 7},${bottom}H${x + 8}q-8,0 -8,-8V${y + 8}q0,-8 8,-8Z`;
+  return el("path", { d, fill: C.paper, stroke: color, "stroke-width": 1.2 }) + (tint ? el("path", { d, fill: tint, "fill-opacity": 0.16 }) : "") + para(x + 10, y + 19, s, w - 20).svg;
+}

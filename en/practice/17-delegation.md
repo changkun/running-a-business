@@ -72,6 +72,12 @@ Then enter the common decisions one by one. Below is the table of the invented s
 
 Two questions help when you write the table: can the result be measured, and if it goes wrong, how large is the loss and can it be undone? Withdrawing a version is on level B because customers are affected for every minute spent waiting for the owner’s approval.
 
+```{figure}
+//| figure: counter-requests
+//| label: fig-counter-requests
+//| fig-cap: "How the employee replies to a request at the counter, and what arrives on the owner’s phone. The requests come from the table above. Fictional numbers."
+```
+
 Once you have handed the table out, keep to it. If it says that someone else decides, and you then overturn the decision, the table loses its effect. When you disagree and the decision is still within the limit, let them go ahead, and look at the result together afterwards.
 
 ### Keep money matters separate
