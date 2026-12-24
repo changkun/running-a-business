@@ -9,7 +9,7 @@ This page lists by date the changes that readers can see, the latest first. If y
 
 - **New**: first publication of the book, in Chinese and in English.
 
-The Chinese edition came out a little more than an hour before the English one. The Chinese text of that hour was corrected in the places below. The English edition has contained these corrections from the start:
+The Chinese edition came out a little less than half an hour before the English one. Its text was then corrected in the places below. The English edition has contained these corrections from the start:
 
 - **Corrected**: [@sec-p-product] used to say that 150 hours could bring about 8 new customers. At 17 hours per customer it is about 9.
 - **Corrected**: [@sec-c-germany-sweden] used to say that the company contacts 60 Swedish firms with 2 people or more. It contacts firms with 5 to 15 people, the customers chosen earlier in the case.
