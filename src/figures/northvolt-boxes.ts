@@ -9,7 +9,7 @@ import { bundle, factory, padlock, para, rect } from "./lib/scene-4.ts";
 import { bundles, NORTHVOLT } from "../sim/scene-4.ts";
 
 const labels = {
-  zh: { s: "工资和货款要从第一个箱子里付，那里只剩两捆钱，约够一周。", note: "一捆是 1,500 万美元。另外两个箱子里的钱约是它的 20 倍，只能用于德国和加拿大的工厂。", site: "瑞典|德国|加拿大", box: "可用现金|德国项目公司|加拿大项目公司", sum: "约 3,000 万美元|约 3.75 亿美元|约 2.4 亿美元", use: "可以付瑞典工厂的工资和货款|专门用于德国工厂|专门用于加拿大工厂", bills: "工资|货款" },
+  zh: { s: "工资和货款要从第一个箱子里付，那里只剩两捆钱，约够一周。", note: "一捆是 1,500 万美元。另外两个箱子里的钱约是它的 20 倍，只能用于德国和加拿大的工厂。", site: "瑞典|德国|加拿大", box: "可用现金|德国项目公司|加拿大项目公司", sum: "约 3,000 万美元|约 3.75 亿美元|约 2.4 亿美元", use: "能付工资和货款|专门用于德国工厂|专门用于加拿大工厂", bills: "工资|货款" },
   en: { s: "Wages and suppliers have to be paid from the first box, and it holds only two bundles of money, enough for about a week.", note: "One bundle is 15 million dollars. The other two boxes hold about 20 times as much, and only for the factories in Germany and Canada.", site: "Sweden|Germany|Canada", box: "Available cash|Project company in Germany|Project company in Canada", sum: "About $30 million|About $375 million|About $240 million", use: "Can pay wages and bills of the Swedish factory|Only for the German factory|Only for the Canadian factory", bills: "Wages|Bills" },
 };
 function render(W: number, lang: Lang): string {
