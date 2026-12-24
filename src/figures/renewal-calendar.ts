@@ -13,13 +13,13 @@ import { END, day, lastDay, month, reminder } from "../sim/scene-1.ts";
 type P = { notice: number };
 const labels = {
   zh: { s: "合同到 12 月 31 日，最晚 {d} 就要发出取消通知。", note: "涂了颜色的 {n} 天里再通知已经太晚，合同会自动续 12 个月，再付 4,800 欧。", week: "一二三四五六日", wd: "日一二三四五六", months: "9 月|10 月|11 月|12 月", rem: "{d}：提醒自己，开始比较和谈判", last: "{d}，星期{w}：最晚发出通知", end: "{d}：自动续 12 个月", date: "{m} 月 {d} 日" },
-  en: { s: "The contract runs until December 31, but the last day to give notice is {d}.", note: "Notice given in the {n} shaded days is too late. The contract then renews for 12 months and costs another 4,800 euros.", week: "SMTWTFS", wd: "Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday", months: "September|October|November|December", rem: "{d}: reminder, start comparing and negotiating", last: "{d}, a {w}: last day to give notice", end: "{d}: renews for 12 months", date: "{m} {d}" },
+  en: { s: "The contract runs until December 31, but the last day to give notice is {d}.", note: "Notice given in the {n} shaded days is too late. The contract then renews for 12 months and costs another 4,800 euros.", week: "MTWTFSS", wd: "Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday", months: "September|October|November|December", rem: "{d}: reminder, start comparing and negotiating", last: "{d}, a {w}: last day to give notice", end: "{d}: renews for 12 months", date: "{m} {d}" },
 };
 const dated = (t: number, lang: Lang) => { const q = day(t); return fill(labels[lang].date, { m: lang === "zh" ? q.m : labels.en.months.split("|")[q.m - 9], d: q.d }); };
 const says = (n: number, lang: Lang) => [fill(labels[lang].s, { d: dated(lastDay(n), lang) }), fill(labels[lang].note, { n })];
 function render(st: State<P>, lang: Lang): string {
   const W = st.w, n = Number(st.p.notice), L = labels[lang], two = says(n, lang), top = say(two, W), narrow = W < 480, cols = narrow ? 2 : 4, m = narrow ? 6 : 14, pad = narrow ? 8 : 14, gap = narrow ? 12 : 18, w = W - 2 * m, mw = (w - 2 * pad - gap * (cols - 1)) / cols, cell = mw / 7, ch = narrow ? 20 : 22;
-  const y0 = top.bottom + 12, py = y0 + 28, first = lang === "zh" ? 1 : 0, last = lastDay(n), rem = reminder(n), week = [...L.week], months = L.months.split("|"), weekday = lang === "zh" ? [...L.wd] : L.wd.split("|");
+  const y0 = top.bottom + 12, py = y0 + 28, first = 1, last = lastDay(n), rem = reminder(n), week = [...L.week], months = L.months.split("|"), weekday = lang === "zh" ? [...L.wd] : L.wd.split("|");
   const notes = [{ t: rem, s: L.rem, c: R.other }, { t: last, s: L.last, c: R.loss }, { t: END, s: L.end, c: C.ink }].map((q) => ({ ...q, s: fill(q.s, { d: dated(q.t, lang), w: weekday[day(q.t).wd] }), m: day(q.t).m }));
   const skips = [9, 10, 11, 12].map((mo) => (month(2027, mo).first - first + 7) % 7), weeks = Math.max(...skips.map((k, i) => Math.ceil((k + month(2027, i + 9).days) / 7))), grid = 36 + weeks * ch;
   // What is written under each month, and the height a row of months needs for it.
