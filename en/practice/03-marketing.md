@@ -157,6 +157,12 @@ The ranges are 95% confidence intervals. Those of the two channels overlap, so y
 
 Once the ads are stopped, the reason for the low share of qualified leads is also worth passing on to whoever writes the website: the page does not say that the software is only for accounting firms.
 
+```{figure}
+//| figure: channel-scenes
+//| label: fig-channel-scenes
+//| fig-cap: "The two channels after four weeks. Each figure in the talk is one listener, and each dot on the search page is one click. The words in the search box are only an illustration. Fictional numbers."
+```
+
 ## Change only one variable at a time
 
 If you change the audience, the message and the format together and the result improves, you do not know which of them did it.
