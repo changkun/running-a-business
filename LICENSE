@@ -1,11 +1,13 @@
 Running a Business
 Copyright (c) 2026 Changkun Ou, https://changkun.de
 
-This repository holds two kinds of material under two licenses:
+This repository holds three kinds of material, each under its own license:
 
 - The text of the book (zh/, en/): Creative
   Commons Attribution-NonCommercial-ShareAlike 4.0 International
   (CC BY-NC-SA 4.0). See LICENSE-TEXT.
+- The photographs (photos/) belong to the people who took them. Each has its own
+  license, listed in photos/README.md and stated under the picture in the book.
 - Everything else, including the figure modules, the tools, and the tests:
   the MIT License, below.
 

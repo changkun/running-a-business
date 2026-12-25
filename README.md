@@ -52,3 +52,4 @@ make deploy   # build from the last commit, check in a browser, publish
 ## License
 
 The text is under [CC BY-NC-SA 4.0](LICENSE-TEXT), the code under the [MIT License](LICENSE).
+The photographs keep the licenses of their authors, listed in [photos/README.md](photos/README.md).
