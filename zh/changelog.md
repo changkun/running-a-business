@@ -9,6 +9,7 @@ status: done
 
 - **更正**：[@sec-t-na] 原来说各州征收销售税，没有提到五个州没有州销售税：阿拉斯加、特拉华、蒙大拿、新罕布什尔和俄勒冈。现在写明了，并注明来源。
 - **补充**：[@sec-t-europe] 的付款规则表原来只写了瑞典的迟付利息。企业之间迟付时，瑞典法律还规定另付 450 瑞典克朗。
+- **新增**：六个案例加了公司的真实照片：[@sec-c-costco]的店内、[@sec-c-northvolt]扩建中的工厂、[@sec-c-wirecard]的总部、[@sec-c-saizeriya]第一家店的厨房、[@sec-c-dominos]东京一家关掉的店、[@sec-c-pittards]的皮革厂。作者和授权写在图下面。
 - **新增**：原来没有图的 34 章各加了一张图，现在每章至少有一张。多数画的是经营中会看到的东西和场面：
   - 单据和纸页：[@sec-p-books]的银行流水和账本、[@sec-t-others]的巴西账单、[@sec-p-contracts]改过的合同、[@sec-p-positioning]的访谈笔记、[@sec-p-rhythm]的决策记录、[@sec-t-europe]的两份报价、[@sec-c-anthropic]的利润表
   - 日历和计划本：[@sec-p-tax]的付款日、[@sec-p-suppliers]的最晚取消日期、[@sec-c-documents]的 17 小时、[@sec-c-plausible]的四年收入

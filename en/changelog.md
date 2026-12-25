@@ -9,6 +9,7 @@ This page lists by date the changes that readers can see, the latest first. If y
 
 - **Corrected**: [@sec-t-na] used to say that the states levy sales tax, without saying that five states have none of their own: Alaska, Delaware, Montana, New Hampshire and Oregon. The chapter now names them and gives the source.
 - **Clarified**: the table of payment rules in [@sec-t-europe] gave only the interest on late payment for Sweden. Between businesses, Swedish law adds a fixed 450 kronor.
+- **New**: six cases have a photograph of the real company: a store in [@sec-c-costco], the plant under expansion in [@sec-c-northvolt], the headquarters in [@sec-c-wirecard], the kitchen of the first restaurant in [@sec-c-saizeriya], a closed store in Tokyo in [@sec-c-dominos] and the leather works in [@sec-c-pittards]. The photographer and the license stand below each picture.
 - **New**: each of the 34 chapters that had no figure now has one, so every chapter has at least one. Most of them show things and scenes that you meet when you run a company:
   - Documents: the bank statement and the books in [@sec-p-books], the Brazilian invoice in [@sec-t-others], the changed contract in [@sec-p-contracts], the interview notes in [@sec-p-positioning], the decision record in [@sec-p-rhythm], the two offers in [@sec-t-europe] and the income statement in [@sec-c-anthropic]
   - Calendars and planners: the payment days in [@sec-p-tax], the last day to give notice in [@sec-p-suppliers], the 17 hours in [@sec-c-documents] and four years of revenue in [@sec-c-plausible]
