@@ -70,6 +70,13 @@ synopsis: "食材涨价而店里有空位时，餐厅该涨价还是保持低价
 
 2022 年度的客人比 2019 年度少 20%，店数只少 2%，说明有许多空座。
 
+```{figure}
+//| src: images/saizeriya.webp
+//| label: fig-saizeriya-photo
+//| fig-cap: "萨莉亚第一家店的厨房，在千叶县市川市。这家店营业到 2000 年 2 月，后来原样保存下来作纪念馆（[J-CAST 2019 年的报道](https://www.j-cast.com/trend/2019/05/30358763.html?p=all)）。照片摄于 2020 年。摄影：くろふね，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，[原图](https://commons.wikimedia.org/wiki/File:%E3%82%B5%E3%82%A4%E3%82%BC%E3%83%AA%E3%83%A41%E5%8F%B7%E5%BA%97%E6%95%99%E8%82%B2%E8%A8%98%E5%BF%B5%E9%A4%A820200202-IMG_7574.jpg)，已缩小。"
+//| alt: "一间窄长的厨房：左边是操作台，右边是灶台、平底锅和大汤锅。"
+```
+
 ### 不涨价，要多少客人
 
 保本客人数 = 其他费用 ÷ 每位客人的毛利

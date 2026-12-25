@@ -81,6 +81,13 @@ A low gross margin rate leaves a surplus only if expenses take an even smaller s
 
 Why can expenses be so low? The explanation the company gives in its annual report is: few kinds of goods, a large volume of each, goods moved and displayed on whole pallets, and plain buildings. Each of these lets the same staff and space sell more goods. These are the economies of scale of [+@sec-fixed].
 
+```{figure}
+//| src: images/costco.webp
+//| label: fig-costco-photo
+//| fig-cap: "Inside a Costco in South San Francisco, California, in January 2008. Clothes are stacked on tables, and the steel frame of the roof is left bare. Photograph: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [original](https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG), scaled down."
+//| alt: "Inside a Costco: clothes in piles on long tables, a concrete floor and a steel roof."
+```
+
 ### Goods sell fast and tie up little money
 
 In fiscal 2023 stock was sold in 30 days on average. At the end of the year, the company owed its suppliers 1.05 times the value of its stock. So the goods on the shelves were roughly paid for with money that the suppliers had not received yet. The company itself also states that it often sells goods before it has to pay for them.

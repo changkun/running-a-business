@@ -10,6 +10,13 @@ Pittards 是英国一家做皮革的公司，有自己的工厂。2023 年 9 月
 
 公司在英格兰西南部的约维尔，股票在伦敦上市，在埃塞俄比亚也有工厂。它按颜色、厚度和等级生产皮革，卖给做手套、鞋和包的企业。
 
+```{figure}
+//| src: images/pittards.webp
+//| label: fig-pittards-photo
+//| fig-cap: "Pittards 在约维尔的皮革厂，2016 年 12 月。摄影：Chris Allen，[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)，[原图](https://commons.wikimedia.org/wiki/File:Pittards_leather_works,_Yeovil_-_geograph.org.uk_-_5242267.jpg)，已裁切。"
+//| alt: "一排低矮的米色厂房，有红色大门和两根细烟囱，前面是停车场。"
+```
+
 公司买进原料、加工、放在仓库里，再等客户订货。还没有卖掉的东西叫库存，年报里叫存货。买原料的钱已经付了，要等货卖掉、客户付款以后才能收回。
 
 | 千英镑 | 2012 年 | 2013 年 | 2014 年 |

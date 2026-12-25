@@ -22,6 +22,13 @@ The company had its head office near Munich. Its business was to process card pa
 
 The numbers are taken from page 37 of the [review report of November 2020](https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf) by ESMA, the European securities supervisory authority; those for 2017 are the ones the company later adjusted. Later investigations showed that they cannot be relied on. They are given here because this is what people saw at the time.
 
+```{figure}
+//| src: images/wirecard.webp
+//| label: fig-wirecard-photo
+//| fig-cap: "The headquarters of Wirecard in Aschheim near Munich, in February 2019. Sixteen months later the company admitted that 1.9 billion euros of deposits probably did not exist. Photograph: Kaethe17, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [original](https://commons.wikimedia.org/wiki/File:Wirecard-aschheim-2019.jpg), scaled down."
+//| alt: "A four-story office building with the wirecard sign on its front."
+```
+
 ### Where the fees were kept
 
 In countries where it had no license, the company said, local partners processed the payments. According to the company, the money moved like this:

@@ -117,6 +117,13 @@ DPE 自己经营一部分店，叫直营店；另一部分由加盟商经营。�
 
 这不够。2025 年 2 月，它又宣布关闭 205 家亏损的店，日本占 172 家，其中 114 家是直营店，58 家是加盟店。日本部分的一次性费用是 6,180 万澳元，预计每年改善经营利润 1,000 万到 1,200 万。公司给出的原因是：许多店开在疫情销售高峰期间，后来需求下降、成本上升；有的县店太少，分担不了物流和广告的费用；有的店开得太早（[公司公告](https://announcements.asx.com.au/asxpdf/20250207/pdf/06f8m38xb54llb.pdf)）。
 
+```{figure}
+//| src: images/dominos.webp
+//| label: fig-dominos-photo
+//| fig-cap: "东京台场一家关掉的 Domino’s，2025 年 4 月。地上的通知写着，这家店在 2025 年 3 月 2 日关门。它是不是上面 172 家中的一家，没有查到。摄影：Syced，[CC0](https://creativecommons.org/publicdomain/zero/1.0/)，[原图](https://commons.wikimedia.org/wiki/File:Garbage_outside_a_former_Domino%27s_pizza_shop.jpg)，已裁切并缩小。"
+//| alt: "贴着塑料膜的店面玻璃，前面的木地板上放着一张闭店通知。"
+```
+
 ### 考核也变了
 
 - **2022 年度**：新开店仍占 20%。结果略低于目标，董事会考虑到疫情和涨价的困难，行使了自行调整的权力

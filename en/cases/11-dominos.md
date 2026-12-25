@@ -117,6 +117,13 @@ In April 2024 the company said that it had expanded too fast in Japan during the
 
 This was not enough. In February 2025 it announced the closing of another 205 stores that were losing money, 172 of them in Japan: 114 corporate stores and 58 franchised stores. The one-time cost for Japan was 61.8 million Australian dollars, and the company expected operating profit to improve by 10 to 12 million a year. The reasons it gave were: many stores had been opened at the peak of sales during the pandemic, after which demand fell and costs rose; some prefectures had too few stores to share the cost of logistics and advertising; and some stores had been opened too early ([company announcement](https://announcements.asx.com.au/asxpdf/20250207/pdf/06f8m38xb54llb.pdf)).
 
+```{figure}
+//| src: images/dominos.webp
+//| label: fig-dominos-photo
+//| fig-cap: "A closed Domino’s in Odaiba, Tokyo, in April 2025. The notice on the ground says that the store closed on March 2, 2025. Whether it is one of the 172 above could not be established. Photograph: Syced, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [original](https://commons.wikimedia.org/wiki/File:Garbage_outside_a_former_Domino%27s_pizza_shop.jpg), cropped and scaled down."
+//| alt: "A shop window covered with plastic film, and a closing notice lying on the boards in front of it."
+```
+
 ### The targets changed too
 
 - **Fiscal 2022**: new stores still counted for 20%. The result was slightly below target, and the board used its power to make its own adjustment, considering the difficulties of the pandemic and rising prices

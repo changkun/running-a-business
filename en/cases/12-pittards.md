@@ -10,6 +10,13 @@ Pittards was a British company that made leather in factories of its own. On Sep
 
 The company was based in Yeovil in the southwest of England, was listed in London, and also had a factory in Ethiopia. It produced leather by color, thickness and grade and sold it to makers of gloves, shoes and bags.
 
+```{figure}
+//| src: images/pittards.webp
+//| label: fig-pittards-photo
+//| fig-cap: "The Pittards leather works in Yeovil, in December 2016. Photograph: Chris Allen, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [original](https://commons.wikimedia.org/wiki/File:Pittards_leather_works,_Yeovil_-_geograph.org.uk_-_5242267.jpg), cropped."
+//| alt: "A row of low cream-colored factory buildings with red doors and two thin chimneys, with a parking lot in front."
+```
+
 The company buys raw materials, processes them, puts them in the warehouse and waits for customers to order. What has not been sold yet is called stock; the annual reports call it inventories. The money for the raw materials has already been paid, and it comes back only when the goods have been sold and the customers have paid.
 
 | £ thousand | 2012 | 2013 | 2014 |

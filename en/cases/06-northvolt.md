@@ -125,6 +125,13 @@ The company chose to go ahead with everything.
 
 A convertible loan is a loan whose lender can later be repaid or can exchange it for shares as agreed. Sources: for the loan and the events from August on, pages 33 to 38 of the declaration; for the German funds, page 18 and the chronology of the state audit office’s report; for BMW’s cancellation, a [Reuters report](https://www.aol.com/news/exclusive-crisis-hit-ev-battery-082034011.html); for the late payments, Norran; for the Swedish bankruptcy, the [company’s announcement](https://www.mynewsdesk.com/se/northvolt/pressreleases/northvolt-files-for-bankruptcy-in-sweden-3374738).
 
+```{figure}
+//| src: images/northvolt.webp
+//| label: fig-northvolt-photo
+//| fig-cap: "The second phase of the plant in Skellefteå, in June 2024. The ground in front has no buildings yet. About three months later the company stopped the expansion. Photograph: Spisen, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [original](https://commons.wikimedia.org/wiki/File:Northvolt_Ett_juni_2024_fas_2.jpg), scaled down."
+//| alt: "The plant from the air: several gray buildings, and in front of them ground without buildings yet."
+```
+
 ### More output did not reduce the loss
 
 In 2023 revenue rose to 128 million dollars, but the cost of sales was 691 million. Each dollar of revenue took 5.4 dollars of direct cost. The net loss for the year was 1.168 billion dollars, after 285 million the year before (extract of the annual report).

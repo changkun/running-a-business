@@ -81,6 +81,13 @@ Costco 是一家美国的会员制零售公司。顾客先付年费，才能进�
 
 费用为什么能低？公司在年报里的解释是：商品种类少、每种卖得多、按整托盘运输和陈列、店面简单。每一项都让同样的员工和场地卖出更多的货。这是[+@sec-fixed]的规模效应。
 
+```{figure}
+//| src: images/costco.webp
+//| label: fig-costco-photo
+//| fig-cap: "美国加利福尼亚州南旧金山一家 Costco 的店内，2008 年 1 月。衣服叠放在桌上，屋顶的钢架没有遮盖。摄影：BrokenSphere，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，[原图](https://commons.wikimedia.org/wiki/File:Costco_SSF_interior.JPG)，已缩小。"
+//| alt: "Costco 店内，衣服一叠叠放在长桌上，水泥地面，钢架屋顶。"
+```
+
 ### 货卖得快，占用的钱少
 
 2023 财年，库存平均 30 天卖完。年末欠供应商的货款是库存的 1.05 倍。也就是说，货架上的货大致是用供应商还没有收到的钱买的。公司自己也写明，它常常在需要付款之前就把货卖掉。

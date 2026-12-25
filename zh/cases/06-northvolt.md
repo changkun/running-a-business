@@ -125,6 +125,13 @@ Northvolt 是一家瑞典电池制造商。它在七年里筹到 80 多亿美元
 
 可转换债是一种借款，出借人以后可以得到还款，也可以按约定换成股份。来源：贷款和 8 月以后的事见声明第 33 到 38 页，德国的资金见州审计署报告第 18 页和大事记，宝马取消合同见[路透社报道](https://www.aol.com/news/exclusive-crisis-hit-ev-battery-082034011.html)，推迟付款见《Norran》，瑞典破产见[公司公告](https://www.mynewsdesk.com/se/northvolt/pressreleases/northvolt-files-for-bankruptcy-in-sweden-3374738)。
 
+```{figure}
+//| src: images/northvolt.webp
+//| label: fig-northvolt-photo
+//| fig-cap: "谢莱夫特奥工厂的第二期，2024 年 6 月，前面的空地还没有盖厂房。约三个月后，公司停止扩建。摄影：Spisen，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，[原图](https://commons.wikimedia.org/wiki/File:Northvolt_Ett_juni_2024_fas_2.jpg)，已缩小。"
+//| alt: "从空中看工厂：几座灰色厂房，前面是还没有盖厂房的空地。"
+```
+
 ### 增加产量没有减少亏损
 
 2023 年收入增加到 1.28 亿美元，销售成本却是 6.91 亿美元。每收入 1 美元，直接成本就要 5.4 美元。全年净亏损 11.68 亿美元，上一年是 2.85 亿（年报摘录）。
