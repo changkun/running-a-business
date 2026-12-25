@@ -120,7 +120,7 @@ DPE 自己经营一部分店，叫直营店；另一部分由加盟商经营。�
 ```{figure}
 //| src: images/dominos.webp
 //| label: fig-dominos-photo
-//| fig-cap: "东京台场一家关掉的 Domino’s，2025 年 4 月。地上的通知写着，这家店在 2025 年 3 月 2 日关门。它是不是上面 172 家中的一家，没有查到。摄影：Syced，[CC0](https://creativecommons.org/publicdomain/zero/1.0/)，[原图](https://commons.wikimedia.org/wiki/File:Garbage_outside_a_former_Domino%27s_pizza_shop.jpg)，已裁切并缩小。"
+//| fig-cap: "东京台场一家关掉的 Domino’s，2025 年 4 月。地上的通知写着，这家店在 2025 年 3 月 2 日关门。从照片看不出它是不是上面 172 家中的一家。摄影：Syced，[CC0](https://creativecommons.org/publicdomain/zero/1.0/)，[原图](https://commons.wikimedia.org/wiki/File:Garbage_outside_a_former_Domino%27s_pizza_shop.jpg)，已裁切并缩小。"
 //| alt: "贴着塑料膜的店面玻璃，前面的木地板上放着一张闭店通知。"
 ```
 

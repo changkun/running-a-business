@@ -120,7 +120,7 @@ This was not enough. In February 2025 it announced the closing of another 205 st
 ```{figure}
 //| src: images/dominos.webp
 //| label: fig-dominos-photo
-//| fig-cap: "A closed Domino’s in Odaiba, Tokyo, in April 2025. The notice on the ground says that the store closed on March 2, 2025. Whether it is one of the 172 above could not be established. Photograph: Syced, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [original](https://commons.wikimedia.org/wiki/File:Garbage_outside_a_former_Domino%27s_pizza_shop.jpg), cropped and scaled down."
+//| fig-cap: "A closed Domino’s in Odaiba, Tokyo, in April 2025. The notice on the ground says that the store closed on March 2, 2025. The photograph does not show whether it is one of the 172 above. Photograph: Syced, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [original](https://commons.wikimedia.org/wiki/File:Garbage_outside_a_former_Domino%27s_pizza_shop.jpg), cropped and scaled down."
 //| alt: "A shop window covered with plastic film, and a closing notice lying on the boards in front of it."
 ```
 

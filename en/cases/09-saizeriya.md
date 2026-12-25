@@ -73,7 +73,7 @@ In fiscal 2022 there were 20% fewer guests than in fiscal 2019 and only 2% fewer
 ```{figure}
 //| src: images/saizeriya.webp
 //| label: fig-saizeriya-photo
-//| fig-cap: "The kitchen of the first Saizeriya, in Ichikawa in Chiba Prefecture. The restaurant was open until February 2000 and has been kept as it was, as a museum ([J-CAST report of 2019](https://www.j-cast.com/trend/2019/05/30358763.html?p=all)). The photograph is from 2020. Photograph: くろふね, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [original](https://commons.wikimedia.org/wiki/File:%E3%82%B5%E3%82%A4%E3%82%BC%E3%83%AA%E3%83%A41%E5%8F%B7%E5%BA%97%E6%95%99%E8%82%B2%E8%A8%98%E5%BF%B5%E9%A4%A820200202-IMG_7574.jpg), scaled down."
+//| fig-cap: "The kitchen of the first Saizeriya, in Ichikawa in Chiba Prefecture. The restaurant was open until February 2000 and has been kept as it was, as a museum ([J-CAST report of 2019](https://www.j-cast.com/trend/2019/05/30358763.html?p=all)). The photograph is from 2020. Photograph: Kurofune, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [original](https://commons.wikimedia.org/wiki/File:%E3%82%B5%E3%82%A4%E3%82%BC%E3%83%AA%E3%83%A41%E5%8F%B7%E5%BA%97%E6%95%99%E8%82%B2%E8%A8%98%E5%BF%B5%E9%A4%A820200202-IMG_7574.jpg), scaled down."
 //| alt: "A long, narrow kitchen: a counter on the left, and a stove, pans and large pots on the right."
 ```
 
