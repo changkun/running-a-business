@@ -2,6 +2,7 @@
 // head tags of pages without a synopsis, the author's name in the English footer, line
 // breaks, and the numbers of the chapters.
 
+import { copyFileSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
 import type { EditionRender, Hooks } from "bookkit/config.ts";
 import type { Page } from "bookkit/pipeline/book.ts";
 
@@ -199,4 +200,29 @@ export function kinds(names: Record<string, Record<string, string>>): Hooks {
 // The Chinese edition calls its parts volumes: 第一卷, 第二卷, 第三卷.
 export function volumes(): Hooks {
   return { html: (html, _p, ed) => (ed.lang === "zh" ? html.replace(/第([一二三])部分/g, "第$1卷") : html) };
+}
+
+// The photographs of the companies are kept once, in photos/. Each edition gets its own
+// copy in <lang>/images, where a figure block with `src: images/<name>` looks for it, so
+// that a reader who saves one edition has its pictures too. The page states their size,
+// and the text below does not move when they load.
+export function photos(folder = "photos"): Hooks {
+  const size = (name: string) => {
+    const b = readFileSync(`${folder}/${name}`); // a lossy WebP states its size after the start code of its frame
+    if (b.toString("latin1", 12, 16) !== "VP8 ") throw new Error(`${folder}/${name}: expected a lossy WebP`);
+    return { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
+  };
+  return {
+    html: (html) => html.replace(/(<img class="fig-img" src="[^"]*images\/([\w-]+\.webp)")/g, (_m, img, name) => {
+      const { w, h } = size(name);
+      return `${img} width="${w}" height="${h}"`;
+    }),
+    write(ctx, editions) {
+      for (const ed of editions) {
+        const to = `${ctx.out}/${ed.lang}/images`;
+        mkdirSync(to, { recursive: true });
+        for (const name of readdirSync(folder).filter((f) => f.endsWith(".webp"))) copyFileSync(`${folder}/${name}`, `${to}/${name}`);
+      }
+    },
+  };
 }

@@ -4,7 +4,7 @@
 
 import { existsSync } from "node:fs";
 import { defineBook } from "bookkit/config.ts";
-import { footerAuthor, frameInContents, head, kinds, lines, volumes } from "./src/hooks.ts";
+import { footerAuthor, frameInContents, head, kinds, lines, photos, volumes } from "./src/hooks.ts";
 
 // A chapter's number carries the name of its kind ("原理 3"), see kinds in src/hooks.ts. The
 // figures and tables of a chapter show the number alone.
@@ -60,7 +60,7 @@ export default defineBook({
       zh: { ground: "预备章", principles: "原理", practice: "实践", transfer: "迁移", cases: "案例" },
       en: { ground: "Groundwork", principles: "Principle", practice: "Practice", transfer: "Transfer", cases: "Case" },
     }),
-    footerAuthor({ en: "Changkun Ou" }), lines(), frameInContents(), volumes(), head({
+    footerAuthor({ en: "Changkun Ou" }), lines(), frameInContents(), volumes(), photos(), head({
       zh: "写给企业 owner 的经营入门：用少数原理判断定价、获客、现金、融资和用人的问题，再变成可以照做的步骤，并用公司的案例检验。",
       en: "Running a business for owners without a background in finance: a few principles, the steps that follow from them, and the companies that put them to the test.",
     })],
