@@ -104,7 +104,7 @@ def marks(path):
 if not [a for a in args if a.endswith('.md')]:
     for f in sorted(glob.glob('en/**/*.md', recursive=True)):
         for i, line in enumerate(open(f, encoding='utf8').read().split('\n'), 1):
-            for pat, msg in [(r'[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]', 'Chinese character in the English edition'),
+            for pat, msg in [(r'[\u3000-\u30ff\u4e00-\u9fff\uff00-\uffef]', 'Chinese or Japanese character in the English edition'),
                              ('\u2014', 'em dash'), (VOICE_EN, 'filler, or the writing process showing')]:
                 m = re.search(pat, line)
                 if m:
