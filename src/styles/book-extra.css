@@ -20,8 +20,9 @@ h1, h2, h3, h4, h5, caption, th, summary, .book-subtitle,
 
 figcaption { text-wrap: pretty; }
 
-/* A photograph is as wide as the text. */
+/* A photograph is as wide as the text and opens on its own. */
 .fig-img { width: 100%; height: auto; }
+.fig-photo, .fig-photo:hover { display: block; border: 0; background: none; text-decoration: none; cursor: zoom-in; }
 /* Set by the build (src/hooks.ts, lines): a block's last characters, and a short table
    cell, which stays on one line also where a trace table's columns may wrap. */
 .nb, .cell-short { white-space: nowrap !important; }

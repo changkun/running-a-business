@@ -205,7 +205,8 @@ export function volumes(): Hooks {
 // The photographs of the companies are kept once, in photos/. Each edition gets its own
 // copy in <lang>/images, where a figure block with `src: images/<name>` looks for it, so
 // that a reader who saves one edition has its pictures too. The page states their size,
-// and the text below does not move when they load.
+// and the text below does not move when they load. A click opens the picture on its own,
+// where a phone can enlarge it.
 export function photos(folder = "photos"): Hooks {
   const size = (name: string) => {
     const b = readFileSync(`${folder}/${name}`); // a lossy WebP states its size after the start code of its frame
@@ -213,9 +214,9 @@ export function photos(folder = "photos"): Hooks {
     return { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
   };
   return {
-    html: (html) => html.replace(/(<img class="fig-img" src="[^"]*images\/([\w-]+\.webp)")/g, (_m, img, name) => {
-      const { w, h } = size(name);
-      return `${img} width="${w}" height="${h}"`;
+    html: (html, _p, ed) => html.replace(/<img class="fig-img" src="([^"]*images\/([\w-]+\.webp))"([^>]*)>/g, (_m, src, name, rest) => {
+      const { w, h } = size(name), open = ed.lang === "zh" ? "打开大图" : "Open the photograph large";
+      return `<a class="fig-photo" href="${src}" title="${open}"><img class="fig-img" src="${src}" width="${w}" height="${h}"${rest}></a>`;
     }),
     write(ctx, editions) {
       for (const ed of editions) {
